@@ -5,3 +5,4 @@
 # Saídas de teste da ferramenta de montagem
 relatorio/ferramenta/teste.*
 relatorio/ferramenta/conteudo_teste.json
+relatorio/ferramenta/run.out

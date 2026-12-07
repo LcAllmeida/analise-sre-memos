@@ -19,7 +19,7 @@
 | SLI 2 (Latência / Desempenho) | % de requisições válidas a ListMemos, GetMemo e CreateMemo (REST e Connect) respondidas com sucesso em **< 300 ms**, medidas no proxy reverso, em janela de 30 dias. |
 | SLO Interno (Meta da Equipe) | Disponibilidade **≥ 99,9%** em 30 dias; latência: **≥ 95%** das requisições de memo em < 300 ms (equivale a p95 < 300 ms). SLO ≥ SLA. |
 | SLA Contratual (Clientes) | Disponibilidade **≥ 99,5%** mensal. Se violado, crédito na fatura: 10% (99,0% a < 99,5%), 25% (95,0% a < 99,0%), 50% (< 95,0%). |
-| Por que 100% é a meta errada? | O usuário acessa por Wi-Fi doméstico, 4G, ISP, DNS e provedor de nuvem, que falham mais de 0,1% do tempo; ele não perceberia a diferença entre 99,99% e 100%. Cada "9" a mais custa muito mais (redundância, plantão, lentidão de mudanças), e 100% zera o error budget, travando qualquer release. |
+| Por que 100% é a meta errada? | O usuário acessa por Wi-Fi doméstico, 4G, ISP, DNS e provedor de nuvem, que falham com mais frequência do que 0,01% do tempo; ele não perceberia a diferença entre 99,99% e 100%. Cada "9" a mais custa muito mais (redundância, plantão, lentidão de mudanças), e 100% zera o error budget, travando qualquer release. |
 
 ### Quadro no formato do modelo 03
 

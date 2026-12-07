@@ -1,0 +1,2448 @@
+{
+ "ops": [
+  {
+   "op": "delete_instruction_box"
+  },
+  {
+   "op": "replace_header",
+   "find": "Modelo Completo de Entrega",
+   "replace": "Relatório Técnico"
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_paragraph": "Etapa 1 — Visão Geral"
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "Projeto: **usememos/memos** — https://github.com/usememos/memos. Data da coleta: 06/12/2026. Arquivos citados no commit [`16bcfc31`](https://github.com/usememos/memos/tree/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6) (06/12/2026). Evidência visual: Figura {{fig:f_repo}}."
+    }
+   ]
+  },
+  {
+   "op": "insert_image",
+   "target": {
+    "after_table": 3
+   },
+   "path": "../evidencias/01_repositorio.png",
+   "width_cm": 16,
+   "id": "f_repo",
+   "caption": "Página inicial do repositório usememos/memos em 06/12/2026 (recorte da parte superior): arquivos, descrição, tags, releases e linguagens.",
+   "source": "https://github.com/usememos/memos",
+   "source_label": "github.com/usememos/memos",
+   "crop": {
+    "x0": 100,
+    "x1": 1340,
+    "y0": 180,
+    "y1": 1520
+   },
+   "max_height_cm": 18
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_table": 4
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "**Síntese.** Beyer et al. (2016) resumem a relação entre as duas abordagens como *\"class SRE implements interface DevOps\"*: DevOps define princípios (quebrar silos, aceitar falhas como normais, mudanças pequenas e frequentes, automação, medição), e SRE é uma implementação concreta desses princípios, com engenheiros de software fazendo operação, limite de 50% de toil e decisões guiadas por SLO e error budget. O memos já está, em boa parte, do lado DevOps: o deploy é declarativo (imagem Docker imutável publicada pelo [release.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/release.yml)), há entrega contínua de builds de desenvolvimento (`canary` a cada push na `main`) e testes automáticos de migração e upgrade antes de cada release. O que falta para uma operação SRE 24/7 é a camada de produção que um projeto auto-hospedado deixa para quem instala: SLIs medidos, SLOs, alertas e plantão — tema da Etapa 4. Como o trabalho repetitivo está codificado em workflows, a equipe cresce de forma **sublinear** em relação ao número de instâncias e de releases, o oposto do modelo de sysadmin, em que cada servidor novo é mais trabalho manual."
+    }
+   ]
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_paragraph": "Etapa 2 — Mapeamento"
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "Fonte: pasta [.github/workflows](https://github.com/usememos/memos/tree/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows) no commit `16bcfc31` (8 arquivos YAML; a aba Actions, no print 03, lista também workflows dinâmicos do GitHub que não têm arquivo no repositório: Copilot, Copilot cloud agent, Copilot code review, Dependency Graph e um AppPort bridge desativado. Eles não entram no inventário abaixo), aba [Actions](https://github.com/usememos/memos/actions) e [Releases](https://github.com/usememos/memos/releases), coletados em 06/12/2026. Prints: Figura {{fig:f_pasta}} (os 8 arquivos), Figura {{fig:f_actions}} (execuções recentes), Figuras {{fig:f_wrel}} a {{fig:f_wcanary}} (código dos workflows)."
+    }
+   ]
+  },
+  {
+   "op": "delete_paragraph",
+   "match": "Liste pelo menos 4 workflows"
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_paragraph": "2.1 Inventário"
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "Workflows do GitHub Actions (todos os 8 do repositório):"
+    }
+   ]
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_table": 5
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "Automações fora de `.github/workflows`:",
+     "keep_with_next": true
+    }
+   ]
+  },
+  {
+   "op": "clone_table",
+   "from": 5,
+   "as": 16,
+   "target": {
+    "after_table": 5
+   },
+   "rows": 5
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_table": 5
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "Não existem no clone: `Makefile`, `.goreleaser*`, `dependabot.yml` ou `renovate.json`, nem template de PR ([dados/COLETA.md](https://github.com/LcAllmeida/analise-sre-memos/blob/main/dados/COLETA.md), seção 1). A ausência de bot de dependências significa que atualizações como [#6558](https://github.com/usememos/memos/pull/6558) (golang.org/x/net) e [#6453](https://github.com/usememos/memos/pull/6453) (Go 1.27.2 e CVEs) são PRs abertos manualmente."
+    }
+   ]
+  },
+  {
+   "op": "insert_image",
+   "target": {
+    "after_table": 5
+   },
+   "path": "../evidencias/02_workflows_pasta.png",
+   "width_cm": 16,
+   "id": "f_pasta",
+   "caption": "Pasta .github/workflows no commit 16bcfc31: os 8 arquivos de workflow analisados.",
+   "source": "https://github.com/usememos/memos/tree/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows",
+   "source_label": "github.com/usememos/memos/tree/16bcfc31/.github/workflows",
+   "crop": {
+    "x0": 325,
+    "x1": 1430,
+    "y0": 180,
+    "y1": 712
+   }
+  },
+  {
+   "op": "insert_image",
+   "target": {
+    "after_table": 5
+   },
+   "path": "../evidencias/08_workflow_release.png",
+   "width_cm": 10.5,
+   "id": "f_wrel",
+   "caption": "Trecho inicial do workflow release.yml (gatilhos (`on:`), gate `upgrade-smoke` e início dos jobs). O arquivo completo está no link da fonte.",
+   "source": "https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/release.yml",
+   "source_label": "github.com/usememos/memos/blob/16bcfc31/.github/workflows/release.yml",
+   "crop": {
+    "x0": 330,
+    "x1": 1000,
+    "y0": 170,
+    "y1": 850
+   }
+  },
+  {
+   "op": "insert_image",
+   "target": {
+    "after_table": 5
+   },
+   "path": "../evidencias/08_workflow_upgrade-smoke.png",
+   "width_cm": 10.5,
+   "id": "f_wsmoke",
+   "caption": "Trecho inicial do workflow upgrade-smoke.yml (propósito, gatilhos (`on:`) e parte dos caminhos monitorados). O arquivo completo está no link da fonte.",
+   "source": "https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/upgrade-smoke.yml",
+   "source_label": "github.com/usememos/memos/blob/16bcfc31/.github/workflows/upgrade-smoke.yml",
+   "crop": {
+    "x0": 330,
+    "x1": 1000,
+    "y0": 170,
+    "y1": 770
+   }
+  },
+  {
+   "op": "insert_image",
+   "target": {
+    "after_table": 5
+   },
+   "path": "../evidencias/08_workflow_backend-tests.png",
+   "width_cm": 10.5,
+   "id": "f_wback",
+   "caption": "Trecho inicial do workflow backend-tests.yml (gatilhos (`on:`) e início do job Static Checks). O arquivo completo está no link da fonte.",
+   "source": "https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/backend-tests.yml",
+   "source_label": "github.com/usememos/memos/blob/16bcfc31/.github/workflows/backend-tests.yml",
+   "crop": {
+    "x0": 330,
+    "x1": 1000,
+    "y0": 170,
+    "y1": 810
+   }
+  },
+  {
+   "op": "insert_image",
+   "target": {
+    "after_table": 5
+   },
+   "path": "../evidencias/08_workflow_build-canary-image.png",
+   "width_cm": 10.5,
+   "id": "f_wcanary",
+   "caption": "Trecho inicial do workflow build-canary-image.yml (gatilhos (`on:`) e início dos jobs). O arquivo completo está no link da fonte.",
+   "source": "https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/build-canary-image.yml",
+   "source_label": "github.com/usememos/memos/blob/16bcfc31/.github/workflows/build-canary-image.yml",
+   "crop": {
+    "x0": 330,
+    "x1": 1000,
+    "y0": 170,
+    "y1": 830
+   }
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_table": 6
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "**Tarefas que ainda dependem de intervenção humana.**",
+     "keep_with_next": true
+    }
+   ]
+  },
+  {
+   "op": "clone_table",
+   "from": 3,
+   "as": 18,
+   "target": {
+    "after_table": 6
+   },
+   "rows": 9
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_table": 6
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "**Leitura SRE.** O toil de construção, teste e publicação está bem automatizado (CI em 4 bancos, gate de upgrade antes da release, imagens imutáveis, canary). O trabalho humano restante está concentrado em **decisões de release** (quando cortar a tag, o que vai nela) e em **triagem**. É justamente nesse ponto que o [#6603](https://github.com/usememos/memos/issues/6603) aconteceu: uma correção crítica pronta na `main` sem um gatilho para gerar um patch."
+    }
+   ]
+  },
+  {
+   "op": "insert_image",
+   "target": {
+    "after_table": 6
+   },
+   "path": "../evidencias/03_actions.png",
+   "width_cm": 16,
+   "id": "f_actions",
+   "caption": "Aba Actions com as execuções recentes dos workflows; várias aguardam aprovação (`action_required`).",
+   "source": "https://github.com/usememos/memos/actions",
+   "source_label": "github.com/usememos/memos/actions",
+   "crop": {
+    "x0": 0,
+    "x1": 1420,
+    "y0": 80,
+    "y1": 800
+   }
+  },
+  {
+   "op": "insert_image",
+   "target": {
+    "after_table": 6
+   },
+   "path": "../evidencias/04_releases.png",
+   "width_cm": 16,
+   "id": "f_rel",
+   "caption": "Aba Releases: versão 26.12.0-rc.1 marcada como Pre-release, com o início das notas (as versões anteriores estão na Figura {{fig:f_tags}}).",
+   "source": "https://github.com/usememos/memos/releases",
+   "source_label": "github.com/usememos/memos/releases",
+   "crop": {
+    "x0": 300,
+    "x1": 1430,
+    "y0": 160,
+    "y1": 760
+   }
+  },
+  {
+   "op": "insert_image",
+   "target": {
+    "after_table": 6
+   },
+   "path": "../evidencias/05_tags.png",
+   "width_cm": 14,
+   "id": "f_tags",
+   "caption": "Aba Tags do repositório (versões por calendário YY.MM.N e candidatas rc).",
+   "source": "https://github.com/usememos/memos/tags",
+   "source_label": "github.com/usememos/memos/tags",
+   "crop": {
+    "x0": 300,
+    "x1": 1420,
+    "y0": 160,
+    "y1": 1000
+   }
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_paragraph": "Etapa 3 — Carga Operacional"
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "Base: os **248 itens** (85 issues e 163 PRs) criados entre 07/10/2026 e 06/12/2026 no repositório, coletados pela API do GitHub em 06/12/2026 ([dados/itens_60dias.json](https://github.com/LcAllmeida/analise-sre-memos/blob/main/dados/itens_60dias.json); resumo em [dados/COLETA.md](https://github.com/LcAllmeida/analise-sre-memos/blob/main/dados/COLETA.md), seção 4). Arquivo com a amostra classificada: [analise/amostra.json](https://github.com/LcAllmeida/analise-sre-memos/blob/main/analise/amostra.json)."
+    }
+   ]
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_paragraph": "Etapa 3 — Carga Operacional"
+   },
+   "paragraphs": [
+    {
+     "style": "h3",
+     "text": "3.0 Método de amostragem",
+     "keep_with_next": true
+    }
+   ]
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_paragraph": "Etapa 3 — Carga Operacional"
+   },
+   "paragraphs": [
+    {
+     "style": "bullet",
+     "text": "**População:** os 248 itens dos últimos 60 dias, ordenados por data de criação crescente (desempate pelo número); posição 1 = [#6439](https://github.com/usememos/memos/pull/6439) (07/10), posição 248 = item mais recente."
+    },
+    {
+     "style": "bullet",
+     "text": "**Técnica:** amostragem **sistemática** de n = 30. Passo k = 248 ÷ 30 = **8,2667**. Ponto inicial **4** (centro do primeiro intervalo, arredonda(k ÷ 2) = 4), fixado antes de ver os itens. Posição do i-ésimo item: arredonda(4 + (i − 1) × 8,2667), para i = 1…30. Resultado: posições 4, 12, 21, 29, 37, … , 235, 244. O passo fracionário espalha a amostra pelos 60 dias inteiros (primeiro item em 07/10, último em 05/12) sem escolher itens \"interessantes\"."
+    },
+    {
+     "style": "bullet",
+     "text": "**Substituições:** a regra era trocar pelo item seguinte se o sorteado fosse spam ou duplicata sem conteúdo. **Nenhuma troca foi necessária.** O caso mais próximo, o PR [#6486](https://github.com/usememos/memos/pull/6486) (sem descrição), tem 3 commits de código e continua o PR [#6473](https://github.com/usememos/memos/pull/6473) (bridge AppPort). Por isso foi mantido."
+    },
+    {
+     "style": "bullet",
+     "text": "**Composição obtida:** 23 PRs e 7 issues (23 ÷ 30 = 76,7% PR; na população, 163 ÷ 248 = 65,7% são PRs)."
+    }
+   ]
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_paragraph": "Etapa 3 — Carga Operacional"
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "**Regra de classificação (definida antes de classificar)**"
+    }
+   ]
+  },
+  {
+   "op": "clone_table",
+   "from": 4,
+   "as": 17,
+   "target": {
+    "after_paragraph": "Etapa 3 — Carga Operacional"
+   },
+   "rows": 4
+  },
+  {
+   "op": "delete_paragraph",
+   "match": "Preencha 20 a 30 itens reais"
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_paragraph": "3.1 Amostragem Real"
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "Amostra sistemática de 30 itens (23 PRs e 7 issues) dos 248 criados em 07/10/2026–06/12/2026, classificados pela regra da seção 3.0. Dados estruturados: [analise/amostra.json](https://github.com/LcAllmeida/analise-sre-memos/blob/main/analise/amostra.json)."
+    }
+   ]
+  },
+  {
+   "op": "insert_image",
+   "target": {
+    "after_table": 7
+   },
+   "path": "../evidencias/06_issues.png",
+   "width_cm": 16,
+   "id": "f_issues",
+   "caption": "Aba Issues (itens abertos) em 06/12/2026, com rótulos Bug e Feature, origem de parte da amostra.",
+   "source": "https://github.com/usememos/memos/issues",
+   "source_label": "github.com/usememos/memos/issues",
+   "crop": {
+    "x0": 262,
+    "x1": 1430,
+    "y0": 160,
+    "y1": 1000
+   }
+  },
+  {
+   "op": "insert_image",
+   "target": {
+    "after_table": 7
+   },
+   "path": "../evidencias/07_pulls.png",
+   "width_cm": 16,
+   "id": "f_pulls",
+   "caption": "Aba Pull requests em 06/12/2026, origem de parte da amostra.",
+   "source": "https://github.com/usememos/memos/pulls",
+   "source_label": "github.com/usememos/memos/pulls",
+   "crop": {
+    "x0": 95,
+    "x1": 1345,
+    "y0": 160,
+    "y1": 1000
+   }
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_paragraph": "3.2 Cálculo da Regra"
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "Contagem: Ops/Bug = itens 2, 3, 5, 7, 8, 10, 12, 13, 14, 15, 16, 17, 19, 20, 22, 23, 25, 27, 29, 30 = **20**; Engenharia = itens 1, 4, 6, 9, 11, 18, 21, 24, 26, 28 = **10**."
+    },
+    {
+     "style": "bullet",
+     "text": "Ops (%) = (20 ÷ 30) × 100 = **66,67%**"
+    },
+    {
+     "style": "bullet",
+     "text": "Engenharia (%) = (10 ÷ 30) × 100 = **33,33%**"
+    },
+    {
+     "style": "bullet",
+     "text": "Teste do limite: 66,67% > 50% → **limite ultrapassado em 16,67 pontos percentuais**."
+    }
+   ]
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_table": 8
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "**Sensibilidade às decisões ambíguas.** Se as duas traduções (#6523, #6541) fossem Engenharia, Ops = 18 ÷ 30 = 60,00%. Se, além delas, a correção de teste (#6584) e o bump de dependência (#6558) também fossem, Ops = 16 ÷ 30 = 53,33%. Há ainda o [#6711](https://github.com/usememos/memos/issues/6711): foi aberto no modelo de bug, mas o PR ligado ([#6714](https://github.com/usememos/memos/pull/6714)) acrescenta uma configuração nova de User-Agent. Reclassificado sozinho como Engenharia, Ops = 19 ÷ 30 = 63,33%. Só no cenário extremo de inverter **as cinco** decisões ambíguas ao mesmo tempo (#6523, #6541, #6584, #6558 e #6711) Ops chegaria a 15 ÷ 30 = 50,00%, exatamente no limite (Cenário 3 limítrofe). Em qualquer combinação menor, Ops fica acima de 50%. A conclusão (Cenário 2) se sustenta pela regra definida antes da classificação, e a margem não é folgada."
+    }
+   ]
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_table": 8
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "**Verificação complementar sobre os 248 itens (não substitui a amostra oficial).** Critério automático simples aplicado a todos os itens: issue com Issue Type `Bug` = Ops; issue `Feature` = Engenharia; issue sem tipo = indeterminado. PR cujo título começa com `fix`, `hotfix`, `revert`, `chore(i18n)`, `chore(deps)` ou contém \"bump\" = Ops; PR que começa com `feat`, `refactor`, `perf`, `ci`, `build`, `test`, `docs` ou outro `chore` = Engenharia; o resto = indeterminado."
+    }
+   ]
+  },
+  {
+   "op": "clone_table",
+   "from": 7,
+   "as": 19,
+   "target": {
+    "after_table": 8
+   },
+   "rows": 4
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_table": 8
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "Entre os itens classificáveis: Ops = 114 ÷ 195 = **58,46%**; Engenharia = 81 ÷ 195 = **41,54%**. Sobre os 248: 114 ÷ 248 = 45,97% Ops, 81 ÷ 248 = 32,66% Engenharia, 53 ÷ 248 = 21,37% indeterminados. A verificação confirma a **direção** da amostra (mais Ops que Engenharia entre o que dá para classificar), com intensidade menor, porque o critério por prefixo conta como Engenharia alguns `chore` e `test`. Só ficaria abaixo de 50% se quase todos os 53 indeterminados fossem Engenharia; na amostra, as 4 issues sem tipo se dividiram 2 a 2 (#6659 e #6711 são bugs; #6640 e #6702 são pedidos de funcionalidade), sem sinal de que os indeterminados sejam majoritariamente Engenharia. A conclusão oficial continua sendo a da amostra: **66,67% Ops**."
+    }
+   ]
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_table": 8
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "**Válvula de segurança: o que fazer.** Num projeto aberto não existe um time de Ops separado. A válvula aqui significa devolver a carga de correção a quem produz a mudança, em vez de deixar os poucos mantenedores (um único time em [CODEOWNERS](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/CODEOWNERS)) absorverem tudo:"
+    }
+   ]
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_table": 8
+   },
+   "paragraphs": [
+    {
+     "style": "num",
+     "text": "1. O autor de uma funcionalidade fica responsável pelos bugs dela por um período após o merge (ex.: bugs de editor após [#6466](https://github.com/usememos/memos/pull/6466), como [#6480](https://github.com/usememos/memos/issues/6480))."
+    },
+    {
+     "style": "num",
+     "text": "2. PRs de nova funcionalidade só são aceitos se trouxerem testes de regressão e, quando mexem em banco, passarem no [upgrade-smoke.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/upgrade-smoke.yml)."
+    },
+    {
+     "style": "num",
+     "text": "3. Parte do tempo de engenharia vai para eliminar as fontes de toil vistas na amostra: plataforma de tradução para os PRs de i18n (#6523, #6541), Dependabot/Renovate para bumps (#6558) e triagem automática por label para os 41 itens sem Issue Type."
+    }
+   ]
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_table": 8
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "Quando a fração de Ops cair abaixo de 50%, a válvula é desligada."
+    }
+   ]
+  },
+  {
+   "op": "delete_paragraph",
+   "match": "Preencha os cartões abaixo"
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_paragraph": "3.3 Quadro Kanban"
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "Imagem: Figura {{fig:f_kanban}} (gerada de [analise/kanban.html](https://github.com/LcAllmeida/analise-sre-memos/blob/main/analise/kanban.html)). Regra objetiva de coluna, baseada no estado real em 06/12/2026:"
+    },
+    {
+     "style": "bullet",
+     "text": "**Backlog** = issue aberta sem PR aberto ligado a ela."
+    },
+    {
+     "style": "bullet",
+     "text": "**Em Progresso** = issue aberta com PR aberto que a referencia (verificado na página da issue)."
+    },
+    {
+     "style": "bullet",
+     "text": "**Em Revisão** = PR aberto."
+    },
+    {
+     "style": "bullet",
+     "text": "**Concluído** = PR mesclado ou issue fechada como *completed*. Para não passar de 16 cartões, entram os **8 concluídos mais recentes** da amostra. Itens fechados sem merge ou *not planned* (#6443, #6470, #6486, #6668) foram descartados e não aparecem no quadro."
+    }
+   ]
+  },
+  {
+   "op": "insert_image",
+   "target": {
+    "after_table": 9
+   },
+   "path": "../evidencias/13_kanban_sre.png",
+   "width_cm": 15,
+   "id": "f_kanban",
+   "caption": "Quadro Kanban SRE ilustrativo com 16 cartões da amostra (12 [OPS] e 4 [ENG]), estado real em 06/12/2026.",
+   "source": "https://github.com/LcAllmeida/analise-sre-memos/blob/main/analise/kanban.html",
+   "source_label": "analise/kanban.html (repositório do trabalho)",
+   "crop": {
+    "x0": 12,
+    "x1": 1588,
+    "y0": 10,
+    "y1": 1170
+   }
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_table": 9
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "Total: 16 cartões (12 [OPS], 4 [ENG]). O quadro repete o diagnóstico da Regra dos 50%: o fluxo recente, sobretudo a coluna Concluído (7 de 8 cartões são OPS), é dominado por correções."
+    }
+   ]
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_paragraph": "Etapa 4 — Contrato"
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "**Cenário:** a organização passa a operar o memos 24/7 como serviço para usuários reais: uma instância (imagem `neosmemo/memos:stable`) atrás de um proxy reverso/load balancer com TLS, banco PostgreSQL ou MySQL gerenciado e volume persistente para anexos. Janela de medição: **30 dias corridos (720 h = 43.200 min)**, móvel. Serviço: [usememos/memos](https://github.com/usememos/memos). Data: 06/12/2026."
+    },
+    {
+     "style": "body",
+     "text": "**Endpoints reais usados nos SLIs** (conferidos no clone, commit `16bcfc31`):"
+    },
+    {
+     "style": "bullet",
+     "text": "API REST (gRPC-Gateway, anotações `google.api.http` em [proto/api/memo_service.proto](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/proto/api/memo_service.proto)): `GET /api/memos` (ListMemos), `GET /api/memos/{id}` (GetMemo), `POST /api/memos` (CreateMemo), `PATCH /api/memos/{id}` (UpdateMemo). Desde o [#6447](https://github.com/usememos/memos/pull/6447) as rotas não têm mais o prefixo `/v1`."
+    },
+    {
+     "style": "bullet",
+     "text": "Autenticação ([proto/api/auth_service.proto](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/proto/api/auth_service.proto)): `POST /api/auth/signin`, `POST /api/auth/refresh`, `GET /api/auth/me`."
+    },
+    {
+     "style": "bullet",
+     "text": "Os mesmos serviços via Connect RPC, usado pelo frontend: `POST /memos.api.MemoService/<Método>` e `POST /memos.api.AuthService/<Método>` (pacote `memos.api`, registrados em [server/api/connect_handler.go](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/server/api/connect_handler.go))."
+    },
+    {
+     "style": "bullet",
+     "text": "Arquivos: `GET /file/attachments/{uid}` e `GET /file/attachments/{uid}/{filename}` ([server/fileserver/fileserver.go](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/server/fileserver/fileserver.go))."
+    },
+    {
+     "style": "bullet",
+     "text": "Saúde: `GET /healthz`, que responde 200 \"Service ready.\" só se o banco responder ao ping em até 2 s, e 503 \"Database unavailable.\" caso contrário ([server/server.go](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/server/server.go), linhas 84–94)."
+    }
+   ]
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_table": 10
+   },
+   "paragraphs": [
+    {
+     "style": "h3",
+     "text": "Detalhamento das definições (SLI, SLO e SLA)",
+     "keep_with_next": true
+    }
+   ]
+  },
+  {
+   "op": "clone_table",
+   "from": 4,
+   "as": 20,
+   "target": {
+    "after_table": 10
+   },
+   "rows": 5
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_table": 10
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "**Por que 100% de disponibilidade é a meta errada.** Beyer et al. (2016, cap. 3, *Embracing Risk*) argumentam que 100% é a meta errada para quase tudo. Primeiro, pela **cadeia de dependências do usuário**: entre ele e o memos estão o Wi-Fi doméstico ou o 4G do celular, o ISP, o DNS, o provedor de nuvem, o proxy com TLS e o banco de dados. Cada elo falha com mais frequência do que 0,01% do tempo, então o usuário não distingue 99,99% de 100%; o esforço extra não melhora sua experiência. Segundo, pelo **custo exponencial de cada \"9\"**: passar de 99,9% (43,2 min/mês) para 99,99% (4,32 min/mês) e 99,999% (0,43 min/mês) exige redundância geográfica, failover automático de banco, plantão maior e mudanças cada vez mais lentas e caras. Terceiro, pelo **travamento da inovação**: com meta de 100%, o error budget é zero e qualquer release (cada tag que dispara o [release.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/release.yml)) passa a ser um risco proibido. O error budget funciona como **orçamento de inovação**: os 0,1% de falha permitida são \"gastos\" com releases, experimentos e migrações; quando acabam, a prioridade passa a ser confiabilidade."
+    }
+   ]
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_table": 11
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "**Interpretação.** Com 40% consumido, o serviço ainda está na zona saudável (0–50%). Mas um burn rate de 1,71x indica que, sem mudança, o SLO de 99,9% será violado por volta do 18º dia. A resposta correta é agir já, abrindo um ticket de investigação do burn rate e reforçando a revisão de mudanças, sem esperar o budget acabar. Para o SLA (budget de 0,5% = 216 min), os 17,28 min equivalem a apenas 8% do limite contratual, o que mostra a função da margem entre SLO e SLA."
+    }
+   ]
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_table": 11
+   },
+   "paragraphs": [
+    {
+     "style": "h3",
+     "text": "Política por faixa de consumo (ações no pipeline real do memos)",
+     "keep_with_next": true
+    }
+   ]
+  },
+  {
+   "op": "clone_table",
+   "from": 3,
+   "as": 21,
+   "target": {
+    "after_table": 11
+   },
+   "rows": 4
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_paragraph": "4.3 Matriz de Alertas"
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "Regra de ouro do pager (Beyer et al., 2016, cap. 6): **só acorda alguém o que exige ação humana imediata e afeta, ou vai afetar logo, o usuário**. O resto vira ticket (ação em horário comercial) ou log (registro sem ação)."
+    }
+   ]
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_paragraph": "Etapa 5 — Relatório Postmortem"
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "Incidente escolhido: **#6603**, o candidato recomendado em [dados/candidatos_postmortem.md](https://github.com/LcAllmeida/analise-sre-memos/blob/main/dados/candidatos_postmortem.md). A escolha foi mantida porque os dados não mostram falha: issue, PRs, tags e release conferem entre si, e no clone a tag `26.11.1` (commit [`938ceae`](https://github.com/usememos/memos/tree/938ceae84223a0a7be77720359f2dabdacf97bb8)) contém a migração com `IS_VISIBLE`, enquanto o intervalo `26.11.1..26.11.2` contém os commits do [#6571](https://github.com/usememos/memos/pull/6571) e do [#6572](https://github.com/usememos/memos/pull/6572). Horários em Brasília (BRT = UTC−3), convertidos dos timestamps UTC da API. Prints: Figuras {{fig:f_pm_issue}} e {{fig:f_pm_issue2}}, Figura {{fig:f_pm_pr}}, Figura {{fig:f_pm_pr2}}, Figura {{fig:f_pm_rel}}."
+    }
+   ]
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_table": 15
+   },
+   "paragraphs": [
+    {
+     "style": "h3",
+     "text": "Cronologia detalhada (3)",
+     "keep_with_next": true
+    }
+   ]
+  },
+  {
+   "op": "clone_table",
+   "from": 3,
+   "as": 22,
+   "target": {
+    "after_table": 15
+   },
+   "rows": 12
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_table": 15
+   },
+   "paragraphs": [
+    {
+     "style": "h3",
+     "text": "Ações corretivas e preventivas (5)",
+     "keep_with_next": true
+    }
+   ]
+  },
+  {
+   "op": "clone_table",
+   "from": 7,
+   "as": 23,
+   "target": {
+    "after_table": 15
+   },
+   "rows": 5
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_table": 15
+   },
+   "paragraphs": [
+    {
+     "style": "h3",
+     "text": "Lições aprendidas (6)",
+     "keep_with_next": true
+    }
+   ]
+  },
+  {
+   "op": "clone_table",
+   "from": 4,
+   "as": 24,
+   "target": {
+    "after_table": 15
+   },
+   "rows": 4
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_table": 15
+   },
+   "paragraphs": [
+    {
+     "style": "h3",
+     "text": "Evidências do incidente",
+     "keep_with_next": true
+    }
+   ]
+  },
+  {
+   "op": "insert_image",
+   "target": {
+    "after_table": 15
+   },
+   "path": "../evidencias/09_postmortem_issue.png",
+   "width_cm": 16,
+   "id": "f_pm_issue",
+   "caption": "Issue #6603: título, descrição do defeito, passos para reproduzir e logs (parte superior da página).",
+   "source": "https://github.com/usememos/memos/issues/6603",
+   "source_label": "github.com/usememos/memos/issues/6603",
+   "crop": {
+    "x0": 95,
+    "x1": 1030,
+    "y0": 170,
+    "y1": 1600
+   },
+   "max_height_cm": 19
+  },
+  {
+   "op": "insert_image",
+   "target": {
+    "after_table": 15
+   },
+   "path": "../evidencias/09_postmortem_issue.png",
+   "width_cm": 14,
+   "id": "f_pm_issue2",
+   "caption": "Issue #6603: comentário do mantenedor confirmando a correção na 26.11.2 e fechamento da issue em 22/11/2026.",
+   "source": "https://github.com/usememos/memos/issues/6603",
+   "source_label": "github.com/usememos/memos/issues/6603",
+   "crop": {
+    "x0": 95,
+    "x1": 1030,
+    "y0": 2755,
+    "y1": 2995
+   }
+  },
+  {
+   "op": "insert_image",
+   "target": {
+    "after_table": 15
+   },
+   "path": "../evidencias/10_postmortem_pr.png",
+   "width_cm": 16,
+   "id": "f_pm_pr",
+   "caption": "PR #6571: correção de uma linha que remove a coluna `IS_VISIBLE` da migração (aberto em 16/11/2026).",
+   "source": "https://github.com/usememos/memos/pull/6571",
+   "source_label": "github.com/usememos/memos/pull/6571",
+   "crop": {
+    "x0": 95,
+    "x1": 1340,
+    "y0": 180
+   }
+  },
+  {
+   "op": "insert_image",
+   "target": {
+    "after_table": 15
+   },
+   "path": "../evidencias/11_postmortem_pr_6572.png",
+   "width_cm": 14.5,
+   "id": "f_pm_pr2",
+   "caption": "PR #6572: migração vira `CREATE INDEX` simples e MariaDB 11.4.13 entra no CI (store e Upgrade Smoke).",
+   "source": "https://github.com/usememos/memos/pull/6572",
+   "source_label": "github.com/usememos/memos/pull/6572",
+   "crop": {
+    "x0": 100,
+    "x1": 1345,
+    "y0": 190,
+    "y1": 965
+   }
+  },
+  {
+   "op": "insert_image",
+   "target": {
+    "after_table": 15
+   },
+   "path": "../evidencias/12_release_26.11.2.png",
+   "width_cm": 14,
+   "id": "f_pm_rel",
+   "caption": "Release 26.11.2, que contém a correção do #6603 (publicada em 22/11/2026).",
+   "source": "https://github.com/usememos/memos/releases/tag/26.11.2",
+   "source_label": "github.com/usememos/memos/releases/tag/26.11.2",
+   "crop": {
+    "x0": 100,
+    "x1": 1340,
+    "y0": 190,
+    "y1": 1190
+   }
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_table": 15
+   },
+   "paragraphs": [
+    {
+     "style": "h2",
+     "text": "Referências",
+     "page_break_before": true
+    }
+   ]
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_table": 15
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "BEYER, Betsy; JONES, Chris; PETOFF, Jennifer; MURPHY, Niall Richard (org.). **Site Reliability Engineering**: how Google runs production systems. Sebastopol: O'Reilly Media, 2016. Disponível em: https://sre.google/sre-book/table-of-contents/. Acesso em: 6 dez. 2026. (Capítulos usados: 1 *Introduction*; 3 *Embracing Risk*; 4 *Service Level Objectives*; 5 *Eliminating Toil*; 6 *Monitoring Distributed Systems*; 11 *Being On-Call*; 15 *Postmortem Culture: Learning from Failure*.)",
+     "size": 9.5,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_table": 15
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "BEYER, Betsy; MURPHY, Niall Richard; RENSIN, David K.; KAWAHARA, Kent; THORNE, Stephen (org.). **The Site Reliability Workbook**: practical ways to implement SRE. Sebastopol: O'Reilly Media, 2018. Disponível em: https://sre.google/workbook/table-of-contents/. Acesso em: 6 dez. 2026. (Capítulo 5 *Alerting on SLOs*: limiar de burn rate de 14,4x em 1 hora usado na matriz de alertas.)",
+     "size": 9.5,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_table": 15
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "NOVAK, Sergio Souza. **Aula 8**: DevOps e Google SRE. Notas de aula da disciplina Processo de Software. Rio Verde: Universidade de Rio Verde (UniRV), 2026.",
+     "size": 9.5,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_table": 15
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "NOVAK, Sergio Souza. **Trabalho Prático N3**: análise DevOps e Google SRE em projeto real do GitHub. Enunciado e modelos de relatório da disciplina Processo de Software. Rio Verde: Universidade de Rio Verde (UniRV), 2026.",
+     "size": 9.5,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_table": 15
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "USEMEMOS. **memos**: an open-source, self-hosted note-taking app. GitHub, 2026. Repositório de código-fonte, commit 16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6. Disponível em: https://github.com/usememos/memos. Acesso em: 6 dez. 2026.",
+     "size": 9.5,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_table": 15
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "USEMEMOS. **memos — Issue #6603**: 26.11.1 release still fails the 26.11 MySQL/MariaDB migration with `Unknown column 'IS_VISIBLE'`. GitHub, 22 nov. 2026. Disponível em: https://github.com/usememos/memos/issues/6603. Acesso em: 6 dez. 2026.",
+     "size": 9.5,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_table": 15
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "USEMEMOS. **memos — Releases**. GitHub, 2026. Disponível em: https://github.com/usememos/memos/releases. Acesso em: 6 dez. 2026.",
+     "size": 9.5,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_table": 15
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "GITHUB. **REST API endpoints for issues, pull requests, releases and workflow runs**. GitHub Docs, 2026. Disponível em: https://docs.github.com/en/rest. Acesso em: 6 dez. 2026. (Fonte dos dados coletados em `dados/`.)",
+     "size": 9.5,
+     "align": "left"
+    }
+   ]
+  },
+  {
+   "op": "set_cell",
+   "table": 2,
+   "row": 2,
+   "col": 2,
+   "text": "Lucas Ribeiro de Almeida Marques — RA ==[RA]=="
+  },
+  {
+   "op": "set_cell",
+   "table": 2,
+   "row": 3,
+   "col": 2,
+   "text": "Processo de Software — Turma ==[Turma]== — 2º semestre/2026"
+  },
+  {
+   "op": "set_cell",
+   "table": 2,
+   "row": 4,
+   "col": 2,
+   "text": "usememos/memos"
+  },
+  {
+   "op": "set_cell",
+   "table": 2,
+   "row": 5,
+   "col": 2,
+   "text": "https://github.com/usememos/memos"
+  },
+  {
+   "op": "set_cell",
+   "table": 2,
+   "row": 6,
+   "col": 2,
+   "text": "06/12/2026"
+  },
+  {
+   "op": "fill_rows",
+   "table": 3,
+   "start_row": 2,
+   "rows": [
+    [
+     null,
+     "Aplicativo de anotações de código aberto e **auto-hospedado**: reúne notas curtas (\"memos\") em Markdown numa linha do tempo pessoal, com tags, e o próprio usuário decide o que fica privado e o que é compartilhado. \"Your data stays yours\" ([README.md](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/README.md))."
+    ],
+    [
+     null,
+     "Pessoas e pequenos grupos (família, amigos, equipes em \"Spaces\" compartilhados) que hospedam o serviço no próprio servidor. O início rápido é um único `docker run … neosmemo/memos:stable`; há também Compose, Kubernetes e binário ([README.md](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/README.md)). Integradores usam a API e o servidor MCP."
+    ],
+    [
+     null,
+     "O README não lista a stack; ela está no [AGENTS.md](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/AGENTS.md): backend **Go 1.27.4** (net/http, Connect RPC, gRPC-Gateway, Protocol Buffers); frontend **React 19, TypeScript 7, Vite 8, Tailwind CSS v4**; bancos **SQLite, MySQL, PostgreSQL** (MariaDB 11.4.13 testado pelo driver MySQL). Distribuição em imagem **Docker** multi-stage (golang:1.27.4-alpine → alpine:3.21, usuário não-root, porta 5230) ([scripts/Dockerfile](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/scripts/Dockerfile)); CI/CD em GitHub Actions ([.github/workflows](https://github.com/usememos/memos/tree/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows))."
+    ],
+    [
+     null,
+     "Média para o indivíduo, alta para quem depende das notas no dia a dia: fora do ar, o usuário não consegue registrar nem consultar suas notas, e integrações (Web Clipper, bot do Telegram, scripts pela API) falham. Como os dados ficam numa única pasta/banco do próprio servidor, o maior risco é **perda ou corrupção de dados** em upgrade ou migração de banco — o caso real do [#6603](https://github.com/usememos/memos/issues/6603) (instância MariaDB que não iniciava após upgrade) mostra que uma migração com defeito torna a instância totalmente indisponível."
+    ]
+   ],
+   "trim": false
+  },
+  {
+   "op": "fill_rows",
+   "table": 4,
+   "start_row": 2,
+   "rows": [
+    [
+     null,
+     "O sysadmin compila (ou baixa) o binário Go, copia por **SSH/SCP** para cada servidor, edita à mão o arquivo de serviço (systemd) e as variáveis de banco, para o processo, troca o binário e reinicia. Antes, faz backup e confere manualmente se a migração do banco vai rodar; se algo falha, o rollback é refazer tudo ao contrário. Cada versão exige repetir os passos em cada máquina.",
+     "O push de uma tag `YY.MM.N` dispara o [release.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/release.yml): roda o gate [upgrade-smoke.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/upgrade-smoke.yml) (migração e upgrade em SQLite, MySQL, MariaDB e PostgreSQL), compila 7 binários, gera checksums e publica **imagem Docker imutável** multi-arquitetura com tags `<versão>`, `YY.MM` e `stable`. Cada push na `main` gera a imagem `canary` ([build-canary-image.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/build-canary-image.yml)). Rollback = apontar para a tag de imagem anterior."
+    ],
+    [
+     null,
+     "**Linear**: cada nova instância ou servidor exige mais horas de sysadmin (instalar, atualizar, aplicar migração, verificar). Dobrar o número de instâncias ≈ dobrar a equipe de operação.",
+     "**Sublinear**: o mesmo pipeline publica a mesma imagem para qualquer número de instâncias, porque o trabalho repetitivo virou código. A API informa 5.975 execuções de Actions retidas no repositório ([Actions](https://github.com/usememos/memos/actions); a interface mostra \"2500+\", valor truncado) e 14 releases em 6 meses ([Releases](https://github.com/usememos/memos/releases)) mantidas por uma equipe pequena de mantenedores (`CODEOWNERS` define um único time dono de tudo — [CODEOWNERS](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/CODEOWNERS))."
+    ],
+    [
+     null,
+     "Servidores **snowflake**: cada máquina tem versão de SO, de Go, de banco e de configuração ligeiramente diferentes, ajustadas à mão ao longo do tempo; ninguém consegue recriá-la igual. Um upgrade que funciona num servidor quebra em outro (ex.: MySQL 8 em um, MariaDB em outro).",
+     "Infraestrutura **padronizada e reproduzível**: o [Dockerfile](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/scripts/Dockerfile) fixa versões (Go 1.27.4, Alpine 3.21), usuário não-root e volume `/var/opt/memos`; [compose.yaml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/scripts/compose.yaml) e o `entrypoint.sh` testado ([entrypoint_test.sh](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/scripts/entrypoint_test.sh)) estão versionados no Git; as versões de ferramentas do CI ficam em composite actions ([.github/actions](https://github.com/usememos/memos/tree/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/actions))."
+    ],
+    [
+     null,
+     "**Muralha da confusão**: o desenvolvedor entrega o código e \"joga por cima do muro\"; Ops, medido por estabilidade, resiste a mudanças e cria gates burocráticos; Dev, medido por features, procura atalhos. Uma migração que só falha em MariaDB vira briga sobre \"de quem é a culpa\".",
+     "**Responsabilidade compartilhada**: os testes, o gate de upgrade e a publicação estão no mesmo repositório e são mantidos pelos mesmos desenvolvedores; a correção do [#6603](https://github.com/usememos/memos/issues/6603) veio acompanhada de **novo alvo MariaDB no CI** ([#6572](https://github.com/usememos/memos/pull/6572)). No modelo SRE, o conflito é resolvido por dados: o **error budget** (100% − SLO) diz quando se pode lançar features e quando se deve congelar e estabilizar (ver Etapa 4)."
+    ]
+   ],
+   "trim": false
+  },
+  {
+   "op": "set_col_widths",
+   "table": 4,
+   "widths": [
+    84,
+    193,
+    194
+   ]
+  },
+  {
+   "op": "fill_rows",
+   "table": 5,
+   "start_row": 2,
+   "rows": [
+    [
+     "1",
+     "[backend-tests.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/backend-tests.yml) — \"Backend Tests\"",
+     "`push` na `main`; `pull_request` para `main` quando mudam `**.go`, `go.mod/go.sum`, `store/migration/**`, `.golangci.yaml` ou o próprio workflow",
+     "**O que executa:** Job *Static Checks*: `go mod tidy` + `git diff --exit-code`, `go fix -diff`, golangci-lint v2.14.0. Job *tests* em matriz (store, server, internal, other): `go test` (com `-race` exceto store); a suíte store roda em SQLite, MySQL, MariaDB e PostgreSQL; cobertura enviada ao Codecov só em push na `main`\n**Toil eliminado:** Rodar à mão testes unitários e de integração em 4 bancos a cada PR, revisar dependências sujas e estilo Go linha a linha. Print: Figura {{fig:f_wback}}"
+    ],
+    [
+     "2",
+     "[frontend-tests.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/frontend-tests.yml) — \"Frontend Tests\"",
+     "`push` na `main`; `pull_request` para `main` com mudanças em `web/**`, `server/frontend/**` ou na action `setup-web`",
+     "**O que executa:** Jobs *Lint* (`pnpm lint` + `pnpm test`), *Build* (`pnpm build`) e *Offline* (compila o binário Go e roda `pnpm test:offline` com Playwright/Chromium)\n**Toil eliminado:** Instalar dependências, rodar lint, testes e build do frontend manualmente e abrir o navegador para testar o modo offline"
+    ],
+    [
+     "3",
+     "[proto-linter.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/proto-linter.yml) — \"Proto Linter\"",
+     "`push` na `main`; `pull_request` com mudanças em `proto/**`",
+     "**O que executa:** `buf lint` e `buf format -d` nos arquivos `.proto` da API\n**Toil eliminado:** Revisar à mão o contrato da API (nomes, formatação, regras de estilo dos Protocol Buffers) em cada PR"
+    ],
+    [
+     "4",
+     "[upgrade-smoke.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/upgrade-smoke.yml) — \"Upgrade Smoke\"",
+     "`pull_request` para `main` com mudanças em migrações, `store/db/**`, Dockerfile, scripts de release etc.; `workflow_call` (chamado pelo release.yml); `workflow_dispatch` (manual)",
+     "**O que executa:** Matriz *Upgrade from previous stable* em **sqlite, mysql, mariadb, postgres** (`TestMigration`, `TestUpgrade`, `TestFreshInstall`); *release-smoke* (instalação nova e upgrade pela imagem de release, `release_smoke_test.sh`); teste do `entrypoint.sh`\n**Toil eliminado:** Subir manualmente uma instância da versão estável anterior em cada banco, atualizar e conferir se a migração roda — exatamente a verificação que faltou para MariaDB no [#6603](https://github.com/usememos/memos/issues/6603). Print: Figura {{fig:f_wsmoke}}"
+    ],
+    [
+     "5",
+     "[release.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/release.yml) — \"Release\"",
+     "`push` de tag `[1-9][0-9].*` (ex.: `26.11.2`); `workflow_dispatch` (só build, sem publicar)",
+     "**O que executa:** Gate `upgrade-smoke` (instalação nova e upgrade da estável anterior; roda antes de toda release, estável ou rc) → `prepare` (versão e tag anterior) → build do frontend → **7 binários** (linux amd64/arm64/armv7, darwin amd64/arm64, windows amd64/arm64) → `checksums.txt` → GitHub Release (notas geradas, `prerelease` para rc, `make_latest` só estável) → imagens Docker linux/amd64, arm/v7, arm64 → tags `<versão>`, `YY.MM` e `stable` no Docker Hub (`neosmemo/memos`) e GHCR\n**Toil eliminado:** Compilar para 7 plataformas, calcular hashes, criar a página de release, construir e enviar imagens multi-arquitetura e retaguear `stable` à mão a cada versão. Print: Figura {{fig:f_wrel}}"
+    ],
+    [
+     "6",
+     "[build-canary-image.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/build-canary-image.yml) — \"Build Canary Image\"",
+     "`push` na `main`",
+     "**O que executa:** Build do frontend e imagem linux/amd64 + arm64 com versão de desenvolvimento pela data do commit; publica `neosmemo/memos:canary` e `ghcr.io/usememos/memos:canary`\n**Toil eliminado:** Gerar e publicar manualmente builds de teste para quem quer validar a `main` antes da release. Print: Figura {{fig:f_wcanary}}"
+    ],
+    [
+     "7",
+     "[stale.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/stale.yml) — \"Manage Stale Issues and Pull Requests\"",
+     "`schedule` cron `17 2 * * *` (diário, 02:17 UTC); `workflow_dispatch`",
+     "**O que executa:** `actions/stale` v11: marca issues/PRs com label `Stale` após 30 dias sem atividade e fecha após mais 7; remove o label se houver atualização; até 100 operações por execução\n**Toil eliminado:** Triagem manual de itens abandonados (ler, comentar e fechar um a um). Ex.: [#6470](https://github.com/usememos/memos/issues/6470) recebeu `Stale` e foi fechada como *not planned*"
+    ],
+    [
+     "8",
+     "[demo-deploy.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/demo-deploy.yml) — \"Demo Deploy\"",
+     "Somente `workflow_dispatch` (manual)",
+     "**O que executa:** `curl -X POST` no deploy hook do Render (segredo `RENDER_DEPLOY_HOOK`)\n**Toil eliminado:** Entrar no painel do provedor para reimplantar a demo. Automação parcial: o disparo continua humano (3 execuções manuais entre 02 e 06/12/2026 na página de runs coletada)"
+    ]
+   ],
+   "trim": true
+  },
+  {
+   "op": "set_col_widths",
+   "table": 5,
+   "widths": [
+    24,
+    116,
+    98,
+    233
+   ]
+  },
+  {
+   "op": "set_cell",
+   "table": 5,
+   "row": 1,
+   "col": 4,
+   "text": "O que executa e toil eliminado (o que evita fazer manualmente)"
+  },
+  {
+   "op": "set_col_widths",
+   "table": 16,
+   "widths": [
+    24,
+    116,
+    98,
+    233
+   ]
+  },
+  {
+   "op": "repeat_header",
+   "tables": [
+    16
+   ]
+  },
+  {
+   "op": "fill_rows",
+   "table": 16,
+   "start_row": 2,
+   "rows": [
+    [
+     "9",
+     "[scripts/Dockerfile](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/scripts/Dockerfile)",
+     "Usado pelo release.yml e pelo build-canary-image.yml",
+     "**O que executa:** Build multi-stage (golang:1.27.4-alpine → alpine:3.21), binário estático, usuário não-root UID 10001, `VOLUME /var/opt/memos`, porta 5230, `entrypoint.sh`\n**Toil eliminado:** Instalar Go/dependências e configurar servidor à mão (fim do servidor *snowflake*)"
+    ],
+    [
+     "10",
+     "[CODEOWNERS](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/CODEOWNERS)",
+     "Abertura de PR",
+     "**O que executa:** Atribui o time de moderadores como revisor padrão de todo o repositório\n**Toil eliminado:** Escolher manualmente quem revisa cada PR"
+    ],
+    [
+     "11",
+     "[.github/ISSUE_TEMPLATE](https://github.com/usememos/memos/tree/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/ISSUE_TEMPLATE)",
+     "Abertura de issue",
+     "**O que executa:** Formulários `bug_report.yml` e `feature_request.yml`; issue em branco desativada; dúvidas redirecionadas para Discussions/docs\n**Toil eliminado:** Pedir ao relator versão, passos e logs em cada issue; separar suporte de bug"
+    ],
+    [
+     "12",
+     "[.github/actions](https://github.com/usememos/memos/tree/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/actions) (`setup-go`, `setup-web`)",
+     "Reutilizadas pelos workflows",
+     "**O que executa:** Instalação padronizada de Go (versão do `go.mod`, cache) e de pnpm/Node 24 com `--frozen-lockfile`\n**Toil eliminado:** Manter a mesma configuração de ambiente copiada em vários workflows"
+    ]
+   ],
+   "trim": true
+  },
+  {
+   "op": "set_cell",
+   "table": 16,
+   "row": 1,
+   "col": 4,
+   "text": "O que executa e toil eliminado"
+  },
+  {
+   "op": "set_cell",
+   "table": 6,
+   "row": 1,
+   "col": 1,
+   "text": "**Frequência.** De 06/06/2026 a 06/12/2026 foram publicadas **14 releases**: 7 estáveis e 7 *pre-releases* (rc) ([Releases](https://github.com/usememos/memos/releases)). O intervalo médio entre releases consecutivas é de **10,8 dias** (13 intervalos); só entre estáveis, **20,8 dias** (intervalos de 55,0; 41,9; 0,9; 14,5; 6,3 e 5,9 dias). A cadência acelerou após a troca para versionamento por calendário `YY.MM.N` ([#6469](https://github.com/usememos/memos/pull/6469); notas da [26.10.0](https://github.com/usememos/memos/releases/tag/26.10.0)): só em novembro saíram [26.11.0](https://github.com/usememos/memos/releases/tag/26.11.0) (01/11), [26.11.1](https://github.com/usememos/memos/releases/tag/26.11.1) (15/11, 22:12 BRT), [26.11.2](https://github.com/usememos/memos/releases/tag/26.11.2) (22/11) e [26.11.3](https://github.com/usememos/memos/releases/tag/26.11.3) (28/11). Conclusão: **sim, entregas frequentes**. Prints: Figura {{fig:f_rel}} e Figura {{fig:f_tags}}.\n**Pre-releases e canary.** O projeto usa rc como *pre-release* antes das versões de mês: [26.10-rc.1](https://github.com/usememos/memos/releases/tag/26.10-rc.1) → [26.10.0-rc.2](https://github.com/usememos/memos/releases/tag/26.10.0-rc.2) → [26.10.0](https://github.com/usememos/memos/releases/tag/26.10.0) (a `26.10-rc.1` ainda não seguia o padrão `YY.MM.N-rc.K` documentado no README), e a mais recente é [26.12.0-rc.1](https://github.com/usememos/memos/releases/tag/26.12.0-rc.1) (02/12, marcada *Pre-release* em Figura {{fig:f_rel}}). O release.yml marca `prerelease` e só faz `make_latest`/tag `stable` em versões estáveis. Além disso existe **canary contínuo**: não é uma release do GitHub, e sim a imagem Docker `canary` reconstruída a cada push na `main` pelo [build-canary-image.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/build-canary-image.yml) (4 execuções com sucesso entre 02 e 06/12/2026 na página de runs coletada; o README documenta que \"`canary` follows development builds\").\n**Hotfixes.** Não há um padrão de hotfix isolado na janela. As versões de patch 26.11.1, 26.11.2 e 26.11.3 **misturam funcionalidades e correções**: a 26.11.1 traz Markup/desenhos ([#6533](https://github.com/usememos/memos/pull/6533)); a 26.11.2 contém a correção de MariaDB ([#6571](https://github.com/usememos/memos/pull/6571), [#6572](https://github.com/usememos/memos/pull/6572)), mas também comentários em listas, largura total da timeline e reordenação de Views, além de uma mudança incompatível de API (26 commits entre as tags 26.11.1 e 26.11.2 no clone); a 26.11.3 traz sugestão de tags por IA e mudanças em Spaces. Nenhuma das 26.11.x é, portanto, um hotfix. O caso [#6603](https://github.com/usememos/memos/issues/6603) mostra a consequência: a correção de uma falha que impedia instâncias MariaDB de iniciar ficou **mesclada na main sem tag por cerca de 6 dias** (#6572 mesclado em 16/11 12:03 BRT; 26.11.2 publicada em 22/11 06:22 BRT), e nesse intervalo entraram 22 outros commits na `main`. Ou seja, não existe um fluxo de hotfix (branch de manutenção ou patch só com a correção); a correção espera a próxima release de patch. Hotfix rápido só aparece antes da janela (v0.27.0 → v0.27.1 em ~9 h, abril/2026)."
+  },
+  {
+   "op": "set_col_widths",
+   "table": 18,
+   "widths": [
+    250,
+    221
+   ]
+  },
+  {
+   "op": "repeat_header",
+   "tables": [
+    18
+   ]
+  },
+  {
+   "op": "set_cell",
+   "table": 18,
+   "row": 1,
+   "col": 1,
+   "text": "Tarefa manual"
+  },
+  {
+   "op": "set_cell",
+   "table": 18,
+   "row": 1,
+   "col": 2,
+   "text": "Evidência"
+  },
+  {
+   "op": "fill_rows",
+   "table": 18,
+   "start_row": 2,
+   "rows": [
+    [
+     "Decidir **quando** lançar e criar/enviar a tag (o release.yml só publica em push de tag; o `workflow_dispatch` não publica)",
+     "[release.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/release.yml), jobs `release`/`build-push` com `if: github.event_name != 'workflow_dispatch'`; atraso de ~6 dias no [#6603](https://github.com/usememos/memos/issues/6603)"
+    ],
+    [
+     "Promover rc para estável (não há critério automático; é nova tag manual)",
+     "Sequência 26.10-rc.1 → 26.10.0-rc.2 → 26.10.0 ([Releases](https://github.com/usememos/memos/releases))"
+    ],
+    [
+     "Redigir as notas de versão: o workflow usa `generate_release_notes: true`, mas as notas publicadas têm texto editorial (\"Highlights\", \"Fixes and polish\"), o que indica edição humana",
+     "Notas da [26.11.2](https://github.com/usememos/memos/releases/tag/26.11.2) (Figura {{fig:f_pm_rel}})"
+    ],
+    [
+     "Aprovar a execução de workflows em PRs de colaboradores externos: na página de 100 execuções coletada (01 a 06/12/2026), **43 ficaram em action_required** (Backend Tests 16, Frontend Tests 15, Proto Linter 7, Upgrade Smoke 5)",
+     "[Actions](https://github.com/usememos/memos/actions), Figura {{fig:f_actions}}"
+    ],
+    [
+     "Triagem de issues: só existem os labels `Stale` e `PR welcome` na janela; 41 das 85 issues dos últimos 60 dias estão sem Issue Type (Bug/Feature)",
+     "[Issues](https://github.com/usememos/memos/issues), Figura {{fig:f_issues}}"
+    ],
+    [
+     "Revisão e merge de PRs (163 PRs em 60 dias)",
+     "[Pull requests](https://github.com/usememos/memos/pulls), Figura {{fig:f_pulls}}"
+    ],
+    [
+     "Atualização de dependências e traduções (sem Dependabot/Renovate nem plataforma de tradução)",
+     "[#6558](https://github.com/usememos/memos/pull/6558); traduções [#6541](https://github.com/usememos/memos/pull/6541)–[#6545](https://github.com/usememos/memos/pull/6545)"
+    ],
+    [
+     "Reimplantar a demo (disparo manual do Demo Deploy)",
+     "[demo-deploy.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/demo-deploy.yml)"
+    ]
+   ],
+   "trim": true
+  },
+  {
+   "op": "set_col_widths",
+   "table": 17,
+   "widths": [
+    95,
+    215,
+    161
+   ]
+  },
+  {
+   "op": "repeat_header",
+   "tables": [
+    17
+   ]
+  },
+  {
+   "op": "set_cell",
+   "table": 17,
+   "row": 1,
+   "col": 1,
+   "text": "Categoria"
+  },
+  {
+   "op": "set_cell",
+   "table": 17,
+   "row": 1,
+   "col": 2,
+   "text": "Entra aqui"
+  },
+  {
+   "op": "set_cell",
+   "table": 17,
+   "row": 1,
+   "col": 3,
+   "text": "Por quê (conceito SRE)"
+  },
+  {
+   "op": "fill_rows",
+   "table": 17,
+   "start_row": 2,
+   "rows": [
+    [
+     "**Ops / Bug / Suporte (Toil)**",
+     "Relato de bug (issue); PR de correção (`fix`); pergunta de suporte; bump de dependência ou correção de segurança reativa; correção de teste/CI quebrado; correção de tradução; tradução manual de strings já existentes (`chore(i18n)`)",
+     "Trabalho reativo e tático, que mantém o serviço como está: é repetitivo, não deixa valor duradouro e cresce com o tamanho do produto. Tradução manual por idioma escala linearmente e poderia ser automatizada"
+    ],
+    [
+     "**Engenharia / Automação / Novas funcionalidades**",
+     "Pedido de funcionalidade (issue); PR `feat`; refatoração estrutural; `perf`; melhoria de CI, testes ou automação (nova capacidade, não conserto); nova integração; documentação nova",
+     "Trabalho proativo, que muda o sistema de forma duradoura ou reduz toil futuro"
+    ],
+    [
+     "**Desempate**",
+     "Vale o **conteúdo** do item, não só o prefixo. Issue sem Issue Type é classificada pelo texto (bug ou pedido). Item fechado sem merge mantém a classe do trabalho que propunha",
+     "Evita viés do título"
+    ]
+   ],
+   "trim": true
+  },
+  {
+   "op": "add_column",
+   "table": 7,
+   "after_col": 4,
+   "header": "Justificativa"
+  },
+  {
+   "op": "set_col_widths",
+   "table": 7,
+   "widths": [
+    20,
+    172,
+    30,
+    70,
+    112,
+    67
+   ]
+  },
+  {
+   "op": "fill_rows",
+   "table": 7,
+   "start_row": 2,
+   "rows": [
+    [
+     "1",
+     "[#6443](https://github.com/usememos/memos/pull/6443) — Adicionar campo de filtro `has_attachment` aos memos",
+     "PR",
+     "Engenharia",
+     "Nova funcionalidade (`feat`)",
+     "Fechado sem merge"
+    ],
+    [
+     "2",
+     "[#6452](https://github.com/usememos/memos/pull/6452) — API: token de página só quando há mais resultados",
+     "PR",
+     "Ops/Bug (Toil)",
+     "Correção de bug de paginação",
+     "Mesclado"
+    ],
+    [
+     "3",
+     "[#6461](https://github.com/usememos/memos/pull/6461) — Auth: expor falhas do store de PAT em vez de 401 silencioso",
+     "PR",
+     "Ops/Bug (Toil)",
+     "Corrige o bug da issue #6458",
+     "Mesclado"
+    ],
+    [
+     "4",
+     "[#6470](https://github.com/usememos/memos/issues/6470) — Controles centralizados de Spaces para administradores",
+     "Issue",
+     "Engenharia",
+     "Pedido de funcionalidade (Issue Type Feature)",
+     "Fechada (*not planned*, após `Stale`)"
+    ],
+    [
+     "5",
+     "[#6478](https://github.com/usememos/memos/pull/6478) — Store: um PAT corrompido não deve invalidar todos os tokens",
+     "PR",
+     "Ops/Bug (Toil)",
+     "Correção de defeito (`fix`)",
+     "Aberto"
+    ],
+    [
+     "6",
+     "[#6486](https://github.com/usememos/memos/pull/6486) — Atributos de manifesto do bridge AppPort",
+     "PR",
+     "Engenharia",
+     "Nova integração externa (continuação do #6473)",
+     "Fechado sem merge"
+    ],
+    [
+     "7",
+     "[#6497](https://github.com/usememos/memos/pull/6497) — Servidor: tirar 404 de *well-known* da política de cache",
+     "PR",
+     "Ops/Bug (Toil)",
+     "Correção complementar ao bug #6495",
+     "Mesclado"
+    ],
+    [
+     "8",
+     "[#6506](https://github.com/usememos/memos/pull/6506) — Web: codificar nomes de arquivo nas URLs de anexos",
+     "PR",
+     "Ops/Bug (Toil)",
+     "Correção (download dava HTTP 400 com \"%\" no nome)",
+     "Mesclado"
+    ],
+    [
+     "9",
+     "[#6514](https://github.com/usememos/memos/pull/6514) — Exportação de memos como download em streaming, só admin",
+     "PR",
+     "Engenharia",
+     "Mudança estrutural de API e nova rota (`feat`)",
+     "Mesclado"
+    ],
+    [
+     "10",
+     "[#6523](https://github.com/usememos/memos/pull/6523) — i18n: traduzir textos de limites de uso para turco",
+     "PR",
+     "Ops/Bug (Toil)",
+     "Tradução manual de 47 strings existentes (regra: i18n manual = toil)",
+     "Mesclado"
+    ],
+    [
+     "11",
+     "[#6533](https://github.com/usememos/memos/pull/6533) — Adicionar desenhos com `@usememos/canvas`",
+     "PR",
+     "Engenharia",
+     "Nova funcionalidade (entrou na 26.11.1)",
+     "Mesclado"
+    ],
+    [
+     "12",
+     "[#6541](https://github.com/usememos/memos/pull/6541) — i18n: traduzir textos de limites de uso para espanhol",
+     "PR",
+     "Ops/Bug (Toil)",
+     "Mesmo trabalho do #6523 em outro idioma",
+     "Mesclado"
+    ],
+    [
+     "13",
+     "[#6550](https://github.com/usememos/memos/issues/6550) — Listas numeradas acima de 10 quebram de linha",
+     "Issue",
+     "Ops/Bug (Toil)",
+     "Relato de bug (Issue Type Bug)",
+     "Fechada (*completed*)"
+    ],
+    [
+     "14",
+     "[#6558](https://github.com/usememos/memos/pull/6558) — Atualizar golang.org/x/net para v0.62.0 (DoS no parse de HTML)",
+     "PR",
+     "Ops/Bug (Toil)",
+     "Bump de dependência por vulnerabilidade",
+     "Mesclado"
+    ],
+    [
+     "15",
+     "[#6567](https://github.com/usememos/memos/pull/6567) — Editor: preservar código inline ao colar URL",
+     "PR",
+     "Ops/Bug (Toil)",
+     "Correção via bump do editor + testes de regressão",
+     "Mesclado"
+    ],
+    [
+     "16",
+     "[#6576](https://github.com/usememos/memos/pull/6576) — Web: copiar link de compartilhamento sem a Clipboard API",
+     "PR",
+     "Ops/Bug (Toil)",
+     "Corrige o bug #6575",
+     "Mesclado"
+    ],
+    [
+     "17",
+     "[#6584](https://github.com/usememos/memos/pull/6584) — Teste web: fixtures de estatísticas ao meio-dia local",
+     "PR",
+     "Ops/Bug (Toil)",
+     "Conserta teste que falhava em fusos a oeste de UTC (teste quebrado, não automação nova)",
+     "Mesclado"
+    ],
+    [
+     "18",
+     "[#6594](https://github.com/usememos/memos/issues/6594) — Abrir o menu de contexto com clique direito",
+     "Issue",
+     "Engenharia",
+     "Pedido de funcionalidade (Issue Type Feature)",
+     "Fechada (*completed*)"
+    ],
+    [
+     "19",
+     "[#6608](https://github.com/usememos/memos/pull/6608) — Servidor: InvalidArgument para áudio que o Gemini não aceita",
+     "PR",
+     "Ops/Bug (Toil)",
+     "Correção: erro do cliente saía como HTTP 500",
+     "Mesclado"
+    ],
+    [
+     "20",
+     "[#6623](https://github.com/usememos/memos/pull/6623) — Fileserver: cookie de sessão expirado vira anônimo, não 500",
+     "PR",
+     "Ops/Bug (Toil)",
+     "Correção de bug com HTTP 500",
+     "Mesclado"
+    ],
+    [
+     "21",
+     "[#6640](https://github.com/usememos/memos/issues/6640) — Anexos Excalidraw editáveis com prévia PNG",
+     "Issue",
+     "Engenharia",
+     "Pedido de funcionalidade (sem Issue Type; decidido pelo texto)",
+     "Aberta"
+    ],
+    [
+     "22",
+     "[#6651](https://github.com/usememos/memos/pull/6651) — SSO: plural da contagem de escopos por idioma e traduções erradas",
+     "PR",
+     "Ops/Bug (Toil)",
+     "Correção de tradução (`fix`)",
+     "Mesclado"
+    ],
+    [
+     "23",
+     "[#6659](https://github.com/usememos/memos/issues/6659) — Assunto ASCII longo de e-mail passa de 998 caracteres",
+     "Issue",
+     "Ops/Bug (Toil)",
+     "Relato de bug (limite da RFC 5322)",
+     "Aberta"
+    ],
+    [
+     "24",
+     "[#6668](https://github.com/usememos/memos/pull/6668) — Docs: GIF de demonstração no README",
+     "PR",
+     "Engenharia",
+     "Documentação nova (não é correção)",
+     "Fechado sem merge"
+    ],
+    [
+     "25",
+     "[#6676](https://github.com/usememos/memos/pull/6676) — Web: traduzir título do diálogo de usuário e Quick Find como frases",
+     "PR",
+     "Ops/Bug (Toil)",
+     "Correção de tradução invertida (parte do #6672)",
+     "Mesclado"
+    ],
+    [
+     "26",
+     "[#6685](https://github.com/usememos/memos/pull/6685) — Spaces: admins podem editar memos compartilhados",
+     "PR",
+     "Engenharia",
+     "Nova funcionalidade (`feat`)",
+     "Aberto"
+    ],
+    [
+     "27",
+     "[#6693](https://github.com/usememos/memos/pull/6693) — Markdown: manter autolinks `www` como escritos nos snippets",
+     "PR",
+     "Ops/Bug (Toil)",
+     "Correção de exibição (`fix`)",
+     "Aberto"
+    ],
+    [
+     "28",
+     "[#6702](https://github.com/usememos/memos/issues/6702) — Reordenar Spaces no seletor",
+     "Issue",
+     "Engenharia",
+     "Pedido de funcionalidade (sem Issue Type; decidido pelo texto)",
+     "Aberta"
+    ],
+    [
+     "29",
+     "[#6711](https://github.com/usememos/memos/issues/6711) — OAuth2 do SSO não define User-Agent e quebra provedores",
+     "Issue",
+     "Ops/Bug (Toil)",
+     "Relato de bug (login SSO falha)",
+     "Aberta"
+    ],
+    [
+     "30",
+     "[#6721](https://github.com/usememos/memos/pull/6721) — Exportação deve funcionar com media type inválido de anexo",
+     "PR",
+     "Ops/Bug (Toil)",
+     "Corrige o bug #6720",
+     "Aberto"
+    ]
+   ],
+   "trim": true
+  },
+  {
+   "op": "fill_rows",
+   "table": 8,
+   "start_row": 2,
+   "rows": [
+    [
+     "Total de itens amostrados",
+     "30 itens (23 PRs, 7 issues)",
+     "Período observado: últimos 60 dias (07/10 a 06/12/2026); amostra sistemática sobre 248 itens"
+    ],
+    [
+     "Itens de Ops / Bugs / Suporte (Toil)",
+     "20 itens = 20 ÷ 30 = **66,67%**",
+     "Regra SRE: no máximo 50% → **ultrapassado**"
+    ],
+    [
+     "Itens de Engenharia / Automação",
+     "10 itens = 10 ÷ 30 = **33,33%**",
+     "Regra SRE: no mínimo 50% → **abaixo**"
+    ],
+    [
+     "Cenário de enquadramento",
+     "**Cenário 2 — Sobrecarga de Ops**",
+     "Regra: < 20% Ops = Cenário 1; ≈ 50/50 = Cenário 3; > 50% Ops = Cenário 2. Com 66,67%, o projeto está fora da faixa de equilíbrio e longe do Cenário 1"
+    ],
+    [
+     "Acionar válvula de segurança?",
+     "**Sim**",
+     "Com Ops acima de 50%, o Google SRE manda devolver o excesso de trabalho operacional aos desenvolvedores do produto até a carga voltar ao limite. Detalhe abaixo"
+    ]
+   ],
+   "trim": false
+  },
+  {
+   "op": "set_col_widths",
+   "table": 19,
+   "widths": [
+    110,
+    75,
+    90,
+    100,
+    96
+   ]
+  },
+  {
+   "op": "repeat_header",
+   "tables": [
+    19
+   ]
+  },
+  {
+   "op": "set_cell",
+   "table": 19,
+   "row": 1,
+   "col": 1,
+   "text": "Grupo"
+  },
+  {
+   "op": "set_cell",
+   "table": 19,
+   "row": 1,
+   "col": 2,
+   "text": "Ops"
+  },
+  {
+   "op": "set_cell",
+   "table": 19,
+   "row": 1,
+   "col": 3,
+   "text": "Engenharia"
+  },
+  {
+   "op": "set_cell",
+   "table": 19,
+   "row": 1,
+   "col": 4,
+   "text": "Indeterminado"
+  },
+  {
+   "op": "set_cell",
+   "table": 19,
+   "row": 1,
+   "col": 5,
+   "text": "Total"
+  },
+  {
+   "op": "fill_rows",
+   "table": 19,
+   "start_row": 2,
+   "rows": [
+    [
+     "Issues",
+     "23",
+     "21",
+     "41",
+     "85"
+    ],
+    [
+     "PRs",
+     "91",
+     "60",
+     "12",
+     "163"
+    ],
+    [
+     "**Total**",
+     "**114**",
+     "**81**",
+     "**53**",
+     "**248**"
+    ]
+   ],
+   "trim": true
+  },
+  {
+   "op": "fill_rows",
+   "table": 9,
+   "start_row": 2,
+   "rows": [
+    [
+     "[ENG] [#6702](https://github.com/usememos/memos/issues/6702) — Reordenar Spaces no seletor",
+     "[ENG] [#6640](https://github.com/usememos/memos/issues/6640) — Anexos Excalidraw editáveis (PR aberto [#6663](https://github.com/usememos/memos/pull/6663))",
+     "[OPS] [#6478](https://github.com/usememos/memos/pull/6478) — PAT corrompido invalida todos os tokens",
+     "[OPS] [#6567](https://github.com/usememos/memos/pull/6567) — Preservar código inline ao colar URL"
+    ],
+    [
+     "",
+     "[OPS] [#6659](https://github.com/usememos/memos/issues/6659) — Assunto de e-mail > 998 caracteres (PR aberto [#6661](https://github.com/usememos/memos/pull/6661))",
+     "[ENG] [#6685](https://github.com/usememos/memos/pull/6685) — Admins editam memos compartilhados",
+     "[OPS] [#6576](https://github.com/usememos/memos/pull/6576) — Copiar link sem Clipboard API"
+    ],
+    [
+     "",
+     "[OPS] [#6711](https://github.com/usememos/memos/issues/6711) — User-Agent no OAuth2 do SSO (PR aberto [#6714](https://github.com/usememos/memos/pull/6714))",
+     "[OPS] [#6693](https://github.com/usememos/memos/pull/6693) — Autolinks `www` nos snippets",
+     "[OPS] [#6584](https://github.com/usememos/memos/pull/6584) — Teste de estatísticas dependente de fuso"
+    ],
+    [
+     "",
+     "",
+     "[OPS] [#6721](https://github.com/usememos/memos/pull/6721) — Exportação com media type inválido",
+     "[ENG] [#6594](https://github.com/usememos/memos/issues/6594) — Menu de contexto com clique direito"
+    ],
+    [
+     "",
+     "",
+     "",
+     "[OPS] [#6608](https://github.com/usememos/memos/pull/6608) — Áudio não suportado pelo Gemini dava 500"
+    ],
+    [
+     "",
+     "",
+     "",
+     "[OPS] [#6623](https://github.com/usememos/memos/pull/6623) — Cookie expirado dava 500"
+    ],
+    [
+     "",
+     "",
+     "",
+     "[OPS] [#6651](https://github.com/usememos/memos/pull/6651) — Plural e traduções do SSO"
+    ],
+    [
+     "",
+     "",
+     "",
+     "[OPS] [#6676](https://github.com/usememos/memos/pull/6676) — Traduções como frases inteiras"
+    ]
+   ],
+   "trim": true
+  },
+  {
+   "op": "fill_rows",
+   "table": 10,
+   "start_row": 2,
+   "rows": [
+    [
+     "SLI 1 (Disponibilidade)",
+     "% de requisições válidas à API (`/api/*`, `/memos.api.*/*`) e a `/file/attachments/*` respondidas **sem erro 5xx nem timeout**, medidas no proxy reverso, em janela de 30 dias. Exclui 4xx (erros do cliente), `/healthz` e o stream `/api/sse`."
+    ],
+    [
+     "SLI 2 (Latência / Desempenho)",
+     "% de requisições válidas a ListMemos, GetMemo e CreateMemo (REST e Connect) respondidas com sucesso em **< 300 ms**, medidas no proxy reverso, em janela de 30 dias."
+    ],
+    [
+     "SLO Interno (Meta da Equipe)",
+     "Disponibilidade **≥ 99,9%** em 30 dias; latência: **≥ 95%** das requisições de memo em < 300 ms (equivale a p95 < 300 ms). SLO ≥ SLA."
+    ],
+    [
+     "SLA Contratual (Clientes)",
+     "Disponibilidade **≥ 99,5%** mensal. Se violado, crédito na fatura: 10% (99,0% a < 99,5%), 25% (95,0% a < 99,0%), 50% (< 95,0%)."
+    ],
+    [
+     "Por que 100% é a meta errada?",
+     "O usuário acessa por Wi-Fi doméstico, 4G, ISP, DNS e provedor de nuvem, que falham com mais frequência do que 0,01% do tempo; ele não perceberia a diferença entre 99,99% e 100%. Cada \"9\" a mais custa muito mais (redundância, plantão, lentidão de mudanças), e 100% zera o error budget, travando qualquer release."
+    ]
+   ],
+   "trim": false
+  },
+  {
+   "op": "set_col_widths",
+   "table": 20,
+   "widths": [
+    88,
+    240,
+    143
+   ]
+  },
+  {
+   "op": "repeat_header",
+   "tables": [
+    20
+   ]
+  },
+  {
+   "op": "set_cell",
+   "table": 20,
+   "row": 1,
+   "col": 1,
+   "text": "Nível"
+  },
+  {
+   "op": "set_cell",
+   "table": 20,
+   "row": 1,
+   "col": 2,
+   "text": "Indicador / meta definida"
+  },
+  {
+   "op": "set_cell",
+   "table": 20,
+   "row": 1,
+   "col": 3,
+   "text": "Justificativa para o domínio do projeto"
+  },
+  {
+   "op": "fill_rows",
+   "table": 20,
+   "start_row": 2,
+   "rows": [
+    [
+     "SLI 1 — Disponibilidade",
+     "**SLI₁ = eventos bons ÷ eventos válidos × 100**, em 30 dias. *Válidos*: requisições HTTP a `/api/*`, `/memos.api.*/*` e `/file/attachments/*` registradas no log de acesso do proxy reverso (Nginx/Caddy/Traefik) ou do load balancer, **excluindo** respostas 4xx (400, 401, 403, 404, 429: erro ou limite do cliente; ex.: token inválido como no [#6461](https://github.com/usememos/memos/pull/6461)), o `/healthz` (tráfego sintético) e o stream de longa duração `/api/sse`. *Bons*: válidos com status 1xx/2xx/3xx e resposta antes de 30 s. Um 502/503/504 gerado pelo próprio proxy porque a instância não respondeu conta como **ruim**.",
+     "Medir no proxy capta o que o usuário vê, inclusive quando o processo do memos nem está de pé: no [#6603](https://github.com/usememos/memos/issues/6603) o memos \"exits during startup — before it serves any HTTP\", e uma métrica interna da aplicação não registraria nada. Ler, criar memos e abrir anexos é o uso real do app de notas."
+    ],
+    [
+     "SLI 2 — Latência",
+     "**SLI₂ = requisições válidas de ListMemos, GetMemo e CreateMemo (REST GET/POST /api/memos, GET /api/memos/{id} e Connect /memos.api.MemoService/ListMemos, GetMemo, CreateMemo) com status 2xx e duração < 300 ms ÷ total de requisições válidas desses métodos × 100**, em 30 dias, pelo tempo de resposta registrado no proxy. Fora do cálculo: upload/download de anexos, exportação em streaming, busca semântica e transcrição por IA, que dependem do tamanho do arquivo ou de provedores externos.",
+     "Listar e salvar notas são ações interativas. O limiar de 300 ms é uma **decisão de projeto** desta proposta, escolhida para que a timeline e o botão Salvar respondam sem espera perceptível, com folga para a ida e volta da rede do usuário (a instância e o banco ficam no mesmo provedor). Não é um dado medido do memos; deve ser revisto depois dos primeiros 30 dias de medição real do p95."
+    ],
+    [
+     "SLO Interno",
+     "**Disponibilidade ≥ 99,9%** (error budget de 43,2 min/mês) e **latência: ≥ 95% abaixo de 300 ms** em 30 dias.",
+     "99,9% permite manter o ritmo atual de releases (14 em 6 meses, intervalo médio de 10,8 dias — [Releases](https://github.com/usememos/memos/releases)) e absorver uma migração malsucedida curta com rollback. 99,99% (4,32 min/mês) exigiria failover automático e banco replicado, caros para um app de notas."
+    ],
+    [
+     "SLA Contratual",
+     "**Disponibilidade ≥ 99,5%** mensal (até 216 min de indisponibilidade). Crédito: 10% da mensalidade entre 99,0% e < 99,5%; 25% entre 95,0% e < 99,0%; 50% abaixo de 95,0%. Latência não entra no SLA.",
+     "Margem de 0,4 ponto entre SLO e SLA (43,2 min × 5 = 216 min): a equipe é alertada e congela releases muito antes de dever crédito ao cliente. SLO 99,9% ≥ SLA 99,5%."
+    ]
+   ],
+   "trim": true
+  },
+  {
+   "op": "fill_rows",
+   "table": 11,
+   "start_row": 2,
+   "rows": [
+    [
+     "Error Budget (%)",
+     "**Fórmula:** 100% − SLO\n**Desenvolvimento:** 100% − 99,9% = **0,1%**"
+    ],
+    [
+     "Downtime mensal permitido (min)",
+     "**Fórmula:** 43.200 min × (Error Budget %)\n**Desenvolvimento:** 43.200 × 0,001 = **43,2 min** em 30 dias (≈ 43 min 12 s)"
+    ],
+    [
+     "Simulação semana 1 (40% gasto)",
+     "**Fórmula:** 0,40 × Downtime mensal permitido\n**Desenvolvimento:** 0,40 × 43,2 = **17,28 min consumidos em 7 dias** (≈ 17 min 17 s)"
+    ],
+    [
+     "Taxa de queima (Burn Rate)",
+     "**Fórmula:** 40% ÷ (7/30 × 100%) = 40% ÷ 23,33%\n**Desenvolvimento:** 7 ÷ 30 = 0,2333 → esperado 23,33%. 40 ÷ 23,33 = **1,714 ≈ 1,71x** (acima do ritmo sustentável de 1,0x)"
+    ],
+    [
+     "Projeção de esgotamento",
+     "**Fórmula:** 30 dias ÷ Burn Rate\n**Desenvolvimento:** 30 ÷ 1,714 = **17,5 dias** (conferência: 7 dias ÷ 0,40 = 17,5 dias). Mantido o ritmo, o budget acaba no dia 17,5, faltando 12,5 dias para fechar a janela"
+    ],
+    [
+     "Saldo após a semana 1",
+     "**Fórmula:** Budget − consumido\n**Desenvolvimento:** 43,2 − 17,28 = **25,92 min (60%)** para os 23 dias restantes = 25,92 ÷ 23 = **1,127 min/dia**, contra 17,28 ÷ 7 = **2,469 min/dia** gastos na semana 1 e 43,2 ÷ 30 = 1,44 min/dia do ritmo nominal"
+    ],
+    [
+     "Política de Release Freeze",
+     "**Ao esgotar 100% do budget:** Congelamento: nenhuma tag nova com funcionalidade; rc pendentes (ex.: [26.12.0-rc.1](https://github.com/usememos/memos/releases/tag/26.12.0-rc.1)) **não** são promovidas a estável nem a `stable`; na `main` só entram PRs de correção, testes e confiabilidade (`fix`, `test`, `ci`); release só de patch com correção, após upgrade-smoke verde; rollback para o digest da imagem estável anterior se a versão atual for a causa. 100% do esforço vai para confiabilidade e automação, até a janela móvel de 30 dias voltar abaixo de 100% **e** as ações de prevenção do postmortem estarem concluídas.\n**Política por faixa de consumo (0–50%, 51–99%, 100%):** ver tabela a seguir."
+    ]
+   ],
+   "trim": true
+  },
+  {
+   "op": "set_col_widths",
+   "table": 21,
+   "widths": [
+    120,
+    351
+   ]
+  },
+  {
+   "op": "repeat_header",
+   "tables": [
+    21
+   ]
+  },
+  {
+   "op": "set_cell",
+   "table": 21,
+   "row": 1,
+   "col": 1,
+   "text": "Consumo do Error Budget"
+  },
+  {
+   "op": "set_cell",
+   "table": 21,
+   "row": 1,
+   "col": 2,
+   "text": "Ação obrigatória no pipeline de lançamentos"
+  },
+  {
+   "op": "fill_rows",
+   "table": 21,
+   "start_row": 2,
+   "rows": [
+    [
+     "**0% a 50% (Zona Saudável)**",
+     "Fluxo normal: tags `YY.MM.N` e rc disparam o [release.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/release.yml); a imagem `canary` do [build-canary-image.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/build-canary-image.yml) roda em homologação a cada push; promoção de rc para estável permitida; experimentos controlados."
+    ],
+    [
+     "**51% a 99% (Zona de Alerta)**",
+     "Revisão reforçada: só cortar tag depois que [backend-tests.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/backend-tests.yml) e [upgrade-smoke.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/upgrade-smoke.yml) (disparado por `workflow_dispatch` no commit a ser lançado, nos 4 bancos) estiverem verdes; no máximo uma release por semana; upgrade aplicado primeiro numa réplica com cópia do banco de produção; investigação do burn rate com prioridade sobre features; postmortem de todo incidente que consumiu budget."
+    ],
+    [
+     "**100% esgotado (Release Freeze)**",
+     "Congelamento: nenhuma tag nova com funcionalidade; rc pendentes (ex.: [26.12.0-rc.1](https://github.com/usememos/memos/releases/tag/26.12.0-rc.1)) **não** são promovidas a estável nem a `stable`; na `main` só entram PRs de correção, testes e confiabilidade (`fix`, `test`, `ci`); release só de patch com correção, após upgrade-smoke verde; rollback para o digest da imagem estável anterior se a versão atual for a causa. 100% do esforço vai para confiabilidade e automação, até a janela móvel de 30 dias voltar abaixo de 100% **e** as ações de prevenção do postmortem estarem concluídas."
+    ]
+   ],
+   "trim": true
+  },
+  {
+   "op": "fill_rows",
+   "table": 12,
+   "start_row": 2,
+   "rows": [
+    [
+     "1",
+     "Após um upgrade, o memos sai na inicialização com `failed to migrate database` e o contêiner reinicia em loop; `/healthz` não responde e o proxy só devolve 502 (caso real do [#6603](https://github.com/usememos/memos/issues/6603): `Error 1054 … Unknown column 'IS_VISIBLE'`).",
+     "Pager",
+     "Indisponibilidade total: 100% das requisições falham e o budget de 43,2 min acaba em menos de uma hora. Exige ação humana imediata (rollback para a imagem anterior, que não tenta a migração, como a issue sugeriu com `26.11.0`). Não se resolve sozinho."
+    ],
+    [
+     "2",
+     "Taxa de 5xx em `/api/*` acima de 2% por 5 min, ou burn rate rápido do SLI 1 (≥ 14,4x em 1 h, que gastaria 2% do budget mensal em uma hora), incluindo `/healthz` respondendo 503 \"Database unavailable.\"",
+     "Pager",
+     "Usuários já recebem erro ao listar ou salvar notas, e nesse ritmo o budget acaba em cerca de 2 dias. Exige diagnóstico imediato (banco, disco, release recente)."
+    ],
+    [
+     "3",
+     "Volume de anexos (`/var/opt/memos` ou bucket de armazenamento) atinge 80% da capacidade, crescendo devagar.",
+     "Ticket",
+     "Ainda não afeta o usuário; há dias de folga. Ação planejada em horário comercial (ampliar volume, revisar limites de uso por usuário, recurso do [#6456](https://github.com/usememos/memos/pull/6456)). Acordar alguém seria fadiga de alerta."
+    ],
+    [
+     "4",
+     "O workflow [Build Canary Image](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/build-canary-image.yml) falha na `main`.",
+     "Ticket",
+     "Produção roda a imagem `stable`; o canary quebrado não afeta usuários, mas bloqueia a validação da próxima release e precisa ser corrigido antes do próximo corte de tag. Ação em horário comercial. Caso análogo: certificado TLS do proxy vencendo em 15 dias (manutenção preventiva programada, também Ticket)."
+    ],
+    [
+     "5",
+     "Pico de respostas 401/429 em `POST /api/auth/signin` (senha errada, token expirado, limite de tentativas do rate limiter de [server/api/ratelimit.go](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/server/api/ratelimit.go)) sem aumento de 5xx.",
+     "Log",
+     "Comportamento esperado de defesa: o próprio serviço já bloqueia, e 4xx estão fora do SLI. Fica registrado para auditoria de segurança; vira ticket só se uma análise posterior mostrar ataque persistente."
+    ],
+    [
+     "6",
+     "Backup diário do banco e do volume de anexos concluído com sucesso.",
+     "Log",
+     "Rotina sem ação humana e sem impacto ao usuário; fica como histórico para auditoria e investigação. Só a **falha** do backup viraria Ticket. Outros exemplos de Log: login bem-sucedido e `/healthz` 200 \"Service ready.\"."
+    ]
+   ],
+   "trim": true
+  },
+  {
+   "op": "set_col_widths",
+   "table": 12,
+   "widths": [
+    20,
+    185,
+    60,
+    206
+   ]
+  },
+  {
+   "op": "set_cell",
+   "table": 12,
+   "row": 1,
+   "col": 3,
+   "text": "Destino (Pager / Ticket / Log)"
+  },
+  {
+   "op": "set_cell",
+   "table": 12,
+   "row": 1,
+   "col": 4,
+   "text": "Ação esperada e justificativa SRE (regra de ouro do pager)"
+  },
+  {
+   "op": "set_cell",
+   "table": 13,
+   "row": 1,
+   "col": 1,
+   "text": "**Plantão sustentável.** O Google SRE limita a carga a **no máximo 2 incidentes graves por turno de 12 horas** (Beyer et al., 2016, cap. 11): 12 h ÷ 2 incidentes = **6 h por incidente**. Cada incidente consome em média **cerca de 6 horas** entre mitigação, investigação da causa, postmortem e ações de prevenção. Com mais de dois, não sobra tempo para fazer nenhum deles direito: o plantonista passa a só \"apagar incêndios\", pula o postmortem e a mesma falha volta. Por isso a matriz manda para o pager apenas os eventos 1 e 2. Paginar disco a 80%, canary quebrado ou picos de 401 geraria **fadiga de alertas**: o plantonista aprende a ignorar o pager e um alerta real (como uma migração que derruba a instância) pode passar despercebido. Somam-se interrupções de sono e estresse contínuo, que levam a **burnout**, erros humanos durante a resposta e saída de pessoas da equipe. Quando o limite é excedido de forma recorrente (por exemplo, mais de 2 páginas por turno em várias semanas), a resposta é estrutural: (1) revisar os alertas e rebaixar para ticket ou log os que não exigiram ação imediata; (2) acionar a **válvula de segurança** da Etapa 3, devolvendo parte da carga operacional aos desenvolvedores do produto; (3) congelar releases pela política de error budget até a causa ser eliminada; (4) automatizar a mitigação recorrente (ex.: rollback automático quando o `/healthz` não fica pronto após o upgrade). Também vale a regra de que no máximo 50% do tempo da equipe SRE vai para operação; o resto é engenharia."
+  },
+  {
+   "op": "fill_rows",
+   "table": 14,
+   "start_row": 5,
+   "rows": [
+    [
+     "Severidade estimada",
+     "**Sev-2 (Alto)**. Para cada instância afetada o impacto é total (o serviço não sobe), mas o incidente atingiu só o subconjunto MariaDB que atualizou para 26.11.1, não houve perda de dados e existia contorno (manter `26.11.0`). Numa operação 24/7 sobre MariaDB, o mesmo evento seria Sev-1"
+    ]
+   ],
+   "trim": false
+  },
+  {
+   "op": "set_cell",
+   "table": 14,
+   "row": 2,
+   "col": 2,
+   "text": "#6603 — \"26.11.1 release still fails the 26.11 MySQL/MariaDB migration with `Unknown column 'IS_VISIBLE'` — the fix is merged but not in any tagged release\" (a release 26.11.1 ainda falha na migração 26.11 de MySQL/MariaDB; a correção está mesclada, mas em nenhuma release)"
+  },
+  {
+   "op": "set_cell",
+   "table": 14,
+   "row": 3,
+   "col": 2,
+   "text": "Issue: https://github.com/usememos/memos/issues/6603\nPRs de correção: https://github.com/usememos/memos/pull/6571 e https://github.com/usememos/memos/pull/6572\nRelease: https://github.com/usememos/memos/releases/tag/26.11.2"
+  },
+  {
+   "op": "set_cell",
+   "table": 14,
+   "row": 4,
+   "col": 2,
+   "text": "**Abertura:** 22/11/2026 — 03:05 BRT (2026-11-22T06:05:09Z)\n**Fechamento:** 22/11/2026 — 22:14 BRT (2026-11-23T01:14:05Z)\n**MTTR estimado:** Métrica usada: abertura → fechamento da issue. Fechamento − abertura = 01:14:05 de 23/11 − 06:05:09 de 22/11 (UTC) = **19 h 08 min 56 s ≈ 19,15 h**. Abertura até a release com a correção (26.11.2, 09:22:22Z): **3 h 17 min 13 s**. Exposição total (26.11.1 publicada em 15/11 22:12 BRT até 26.11.2 em 22/11 06:22 BRT): **6 d 8 h 9 min 57 s**"
+  },
+  {
+   "op": "set_cell",
+   "table": 15,
+   "row": 2,
+   "col": 2,
+   "text": "A release [26.11.1](https://github.com/usememos/memos/releases/tag/26.11.1) (15/11/2026, 22:12 BRT) incluiu a migração `store/migration/mysql/26.11/00__add_attachment_memo_index.sql`, vinda do PR [#6536](https://github.com/usememos/memos/pull/6536). Para saber se o índice já existia, a migração consultava a coluna `information_schema.STATISTICS.IS_VISIBLE`, que, segundo a issue e o PR #6571, existe no MySQL 8 mas não no MariaDB. Em instâncias MariaDB 11.x, que usam o mesmo driver `mysql`, a migração abortava com `Error 1054 (42S22): Unknown column 'IS_VISIBLE'` e o memos encerrava na inicialização, antes de servir HTTP. A correção foi mesclada na `main` em 16/11 ([#6571](https://github.com/usememos/memos/pull/6571) e [#6572](https://github.com/usememos/memos/pull/6572), que também colocou MariaDB no CI), mas só foi publicada em release na [26.11.2](https://github.com/usememos/memos/releases/tag/26.11.2), em 22/11 06:22 BRT, 3 h 17 min depois da abertura do [#6603](https://github.com/usememos/memos/issues/6603). Um mantenedor reproduziu a falha no MariaDB 11.4.13, validou o upgrade para 26.11.2 sem reparo manual e fechou a issue em 22/11 22:14 BRT."
+  },
+  {
+   "op": "set_cell",
+   "table": 15,
+   "row": 3,
+   "col": 2,
+   "text": "• **Quem:** instâncias com banco **MariaDB 11.x** (driver `mysql`; a versão exata do relator não consta, o alvo de compatibilidade citado é 11.4.13) no schema 26.10.x que atualizaram para 26.11.1. As tags de imagem `neosmemo/memos:26.11.1`, `:26.11` e `:stable` apontavam para o mesmo digest, segundo a issue. Quem usa a tag `stable` recebeu a versão com defeito ao atualizar. MySQL 8.x não foi afetado, porque a coluna existe lá. **Os dados coletados não informam o número de instâncias afetadas**: a issue tem 1 comentário e 0 reações.\n• **Efeito:** **indisponibilidade total** da instância. O processo sai durante a migração (\"exits during startup — before it serves any HTTP\"), então nenhuma nota pode ser lida ou escrita e as integrações pela API param. Também ficou **bloqueado o caminho de upgrade**: até 22/11 não havia nenhuma imagem lançada capaz de aplicar a migração 26.11 em MariaDB; só a `canary`, gerada a partir da `main`, tinha a correção.\n• **Duração:** a imagem com defeito ficou publicada como `stable` por 6 d 8 h 9 min 57 s. Para cada instância, a indisponibilidade durava do upgrade até o operador voltar para `26.11.0` ou atualizar para 26.11.2.\n• **Risco a dados:** baixo. A falha ocorre no primeiro comando do arquivo, antes de qualquer DDL, e o marcador de schema permanece em 26.10.1, deixando o banco limpo (análise da própria issue). A issue alerta para um risco residual: como a `main` trocou a instrução protegida por um `CREATE INDEX` simples, uma migração parcialmente aplicada falharia com \"Duplicate key name\". Esse caso não é alcançável a partir desta falha.\n• **Relação com o SLO da Etapa 4:** o SLI 1, medido no proxy, conta todos os 502 desse período como eventos ruins. Considerando só o intervalo entre o log de falha do relator (22/11 02:40:30 BRT) e a publicação da 26.11.2 (06:22:22 BRT), são 3 h 41 min 52 s = **221,87 min** de indisponibilidade. Isso equivale a 221,87 ÷ 43,2 = **5,14 vezes o error budget mensal** do SLO de 99,9% e supera os 216 min do SLA. A disponibilidade do mês cairia para 1 − 221,87 ÷ 43.200 = **99,486%** (< 99,5%), o que daria crédito de 10% ao cliente e **Release Freeze** imediato pela política da Etapa 4."
+  },
+  {
+   "op": "set_cell",
+   "table": 15,
+   "row": 4,
+   "col": 2,
+   "text": "Linha do tempo com 11 eventos (08/11 a 22/11/2026): da abertura do PR da migração à confirmação da correção. Tabela **Cronologia detalhada** logo abaixo."
+  },
+  {
+   "op": "set_cell",
+   "table": 15,
+   "row": 5,
+   "col": 2,
+   "text": "1. **Migração dependente de um dialeto específico num caminho compartilhado.** O MariaDB usa o mesmo driver e o mesmo diretório de migrações do MySQL (`driver=mysql`). A migração da 26.11 usava um recurso exclusivo do MySQL 8 (`information_schema.STATISTICS.IS_VISIBLE`; segundo a issue, o MariaDB expõe `IGNORED` no lugar) para uma verificação de idempotência. O código foi revisado e testado contra MySQL 8.4, onde funciona; o processo não tinha regra nem teste que impedisse metadados específicos de versão nas migrações compartilhadas ([diff do #6571](https://github.com/usememos/memos/pull/6571/files); arquivo na tag [26.11.1](https://github.com/usememos/memos/blob/938ceae84223a0a7be77720359f2dabdacf97bb8/store/migration/mysql/26.11/00__add_attachment_memo_index.sql)).\n2. **Matriz de CI sem MariaDB.** O pipeline permitiu o merge e a release porque nenhum job exercitava MariaDB. Na tag 26.11.1, o gate que roda antes de toda release, estável ou rc ([upgrade-smoke.yml](https://github.com/usememos/memos/blob/938ceae84223a0a7be77720359f2dabdacf97bb8/.github/workflows/upgrade-smoke.yml), chamado pelo release.yml) rodava `driver: [sqlite, mysql, postgres]`, e o `store/test` subia só `mysql:8.4`. O design doc, criado no próprio #6572 para descrever a situação anterior à correção, registra o mesmo: \"Upgrade Smoke has a three-driver matrix\" ([docs/design/mariadb-compatibility-testing.md](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/docs/design/mariadb-compatibility-testing.md)). O gate estava verde e mesmo assim deixava passar uma falha num banco usado por parte dos operadores.\n3. **Corte de release sem verificar correções pendentes e sem trilha de hotfix.** A criação da tag é manual (o release.yml só publica em push de tag) e não existe passo automático que bloqueie ou dispare uma release quando uma correção de migração/inicialização entra na `main`. Por isso a correção ficou 5 d 18 h 19 min na `main` enquanto `stable` seguia com o defeito, e acabou saindo numa release de patch junto com funcionalidades novas (26 commits entre 26.11.1 e 26.11.2). As versões 26.11.x também não passaram por rc.\n4. **Detecção dependente de usuários.** Não havia sinal automático (telemetria opcional, teste de upgrade num ambiente MariaDB real) que avisasse os mantenedores. A detecção chegou por um PR de contribuidor 3 h 28 min após a release, mas esse sinal não virou aviso aos operadores nem patch imediato."
+  },
+  {
+   "op": "set_cell",
+   "table": 15,
+   "row": 6,
+   "col": 2,
+   "text": "4 ações de engenharia, detecção, mitigação e processo, com tipo, papel responsável e prioridade. Tabela **Ações corretivas e preventivas** logo abaixo."
+  },
+  {
+   "op": "set_cell",
+   "table": 15,
+   "row": 7,
+   "col": 2,
+   "text": "O que funcionou bem, o que precisa melhorar e onde houve sorte. Tabela **Lições aprendidas** logo abaixo."
+  },
+  {
+   "op": "set_col_widths",
+   "table": 22,
+   "widths": [
+    105,
+    366
+   ]
+  },
+  {
+   "op": "repeat_header",
+   "tables": [
+    22
+   ]
+  },
+  {
+   "op": "set_cell",
+   "table": 22,
+   "row": 1,
+   "col": 1,
+   "text": "Data / hora (BRT)"
+  },
+  {
+   "op": "set_cell",
+   "table": 22,
+   "row": 1,
+   "col": 2,
+   "text": "Evento registrado (com base na issue, nos PRs e nas releases)"
+  },
+  {
+   "op": "fill_rows",
+   "table": 22,
+   "start_row": 2,
+   "rows": [
+    [
+     "08/11 07:16",
+     "Aberto o PR [#6536](https://github.com/usememos/memos/pull/6536) \"perf(store): index attachments by memo\", que cria a migração `mysql/26.11/00__add_attachment_memo_index.sql`"
+    ],
+    [
+     "15/11 00:44",
+     "#6536 mesclado na `main`. Nesse momento, o [upgrade-smoke.yml](https://github.com/usememos/memos/blob/938ceae84223a0a7be77720359f2dabdacf97bb8/.github/workflows/upgrade-smoke.yml) testava `driver: [sqlite, mysql, postgres]` (MySQL = contêiner `mysql:8.4`), sem MariaDB"
+    ],
+    [
+     "15/11 22:01 / 22:12",
+     "Tag `26.11.1` criada e release [26.11.1](https://github.com/usememos/memos/releases/tag/26.11.1) publicada pelo release.yml (imagens `26.11.1`, `26.11` e `stable`); não houve rc para 26.11.x"
+    ],
+    [
+     "16/11 01:40",
+     "**Detecção:** um contribuidor abre o PR [#6571](https://github.com/usememos/memos/pull/6571) com o erro `Unknown column 'IS_VISIBLE'` reproduzido no MariaDB e a correção de 1 linha (remove `IS_VISIBLE <> 'YES'`), cerca de 3 h 28 min após a publicação"
+    ],
+    [
+     "16/11 10:13",
+     "#6571 mesclado na `main` (commit [`bdc41c23`](https://github.com/usememos/memos/commit/bdc41c2362b6e77eba49602018c081154243a50a))"
+    ],
+    [
+     "16/11 10:46 → 12:03",
+     "PR [#6572](https://github.com/usememos/memos/pull/6572) aberto e mesclado (28 arquivos, +532/−185): migração vira `CREATE INDEX` simples, correções de JSON e `ONLY_FULL_GROUP_BY`, e **MariaDB 11.4.13 entra nas suítes de store e no Upgrade Smoke** (4 alvos)"
+    ],
+    [
+     "16/11 a 22/11",
+     "A correção fica na `main` sem tag: 26.11.1 continua sendo a `stable`; entram mais 22 commits até a próxima tag (intervalo de 5 d 18 h 19 min entre o merge do #6572 e a 26.11.2)"
+    ],
+    [
+     "22/11 02:40",
+     "Log de falha do relator: `start migration currentSchemaVersion=26.10.1 targetSchemaVersion=26.11.1` → `memos failed … Error 1054`"
+    ],
+    [
+     "22/11 03:05",
+     "Aberta a issue [#6603](https://github.com/usememos/memos/issues/6603), já com causa raiz, verificação das imagens publicadas (26.11.1 contém `IS_VISIBLE`; `canary` não) e o contorno (fixar `26.11.0`)"
+    ],
+    [
+     "22/11 06:02 / 06:22",
+     "Tag `26.11.2` criada e release [26.11.2](https://github.com/usememos/memos/releases/tag/26.11.2) publicada, com a nota \"The 26.11.1 attachment index migration failed on MariaDB … MariaDB 11.4 is part of the store and upgrade test suites\""
+    ],
+    [
+     "22/11 22:14",
+     "Mantenedor confirma: reproduziu no MariaDB 11.4.13, validou o upgrade para 26.11.2 sem reparo manual e fecha a issue (*completed*)"
+    ]
+   ],
+   "trim": true
+  },
+  {
+   "op": "set_col_widths",
+   "table": 23,
+   "widths": [
+    18,
+    245,
+    55,
+    95,
+    58
+   ]
+  },
+  {
+   "op": "repeat_header",
+   "tables": [
+    23
+   ]
+  },
+  {
+   "op": "set_cell",
+   "table": 23,
+   "row": 1,
+   "col": 1,
+   "text": "#"
+  },
+  {
+   "op": "set_cell",
+   "table": 23,
+   "row": 1,
+   "col": 2,
+   "text": "Ação de engenharia / automação proposta"
+  },
+  {
+   "op": "set_cell",
+   "table": 23,
+   "row": 1,
+   "col": 3,
+   "text": "Tipo"
+  },
+  {
+   "op": "set_cell",
+   "table": 23,
+   "row": 1,
+   "col": 4,
+   "text": "Responsável (papel)"
+  },
+  {
+   "op": "set_cell",
+   "table": 23,
+   "row": 1,
+   "col": 5,
+   "text": "Prioridade"
+  },
+  {
+   "op": "fill_rows",
+   "table": 23,
+   "start_row": 2,
+   "rows": [
+    [
+     "1",
+     "Tornar obrigatórios (*required status check*) os jobs MariaDB do Upgrade Smoke e do Backend Tests para todo PR que toque `store/migration/**` (o alvo já existe desde o [#6572](https://github.com/usememos/memos/pull/6572)) e adicionar um teste/lint que rejeite referências a colunas de `information_schema` exclusivas de uma versão nas migrações `mysql/`",
+     "Prevenção",
+     "Dev / QA (mantenedores do store)",
+     "Alta"
+    ],
+    [
+     "2",
+     "Alerta pós-upgrade: no ambiente operado, readiness probe em `/healthz` com pager se a instância não ficar pronta em 5 min após trocar a imagem; no projeto, um job agendado que suba a imagem `stable` contra cada banco suportado e abra issue automaticamente se ela não iniciar",
+     "Detecção",
+     "SRE",
+     "Alta"
+    ],
+    [
+     "3",
+     "Rollout com rollback automático: nos exemplos de deploy (Compose/Kubernetes), fixar a imagem por digest, fazer backup do banco antes da migração e voltar para o digest anterior quando a migração falhar (a issue mostra que `26.11.0` era um alvo seguro)",
+     "Mitigação",
+     "DevOps / SRE",
+     "Média"
+    ],
+    [
+     "4",
+     "Política de release: correção de falha de inicialização ou migração recebe label `release-blocker` e exige release de patch em até 24 h, só com a correção; checklist de corte de tag pergunta \"há `fix` em `store/migration/**` mesclado e ainda não lançado?\"; enquanto o patch não sai, publicar aviso na página da release afetada; versões com migração nova passam por rc",
+     "Processo",
+     "Equipe de mantenedores (papel de release manager)",
+     "Alta"
+    ]
+   ],
+   "trim": true
+  },
+  {
+   "op": "set_col_widths",
+   "table": 24,
+   "widths": [
+    157,
+    157,
+    157
+   ]
+  },
+  {
+   "op": "repeat_header",
+   "tables": [
+    24
+   ]
+  },
+  {
+   "op": "set_cell",
+   "table": 24,
+   "row": 1,
+   "col": 1,
+   "text": "O que funcionou bem"
+  },
+  {
+   "op": "set_cell",
+   "table": 24,
+   "row": 1,
+   "col": 2,
+   "text": "O que precisa melhorar"
+  },
+  {
+   "op": "set_cell",
+   "table": 24,
+   "row": 1,
+   "col": 3,
+   "text": "Onde tivemos sorte"
+  },
+  {
+   "op": "fill_rows",
+   "table": 24,
+   "start_row": 2,
+   "rows": [
+    [
+     "A comunidade detectou e corrigiu rápido: o PR #6571 chegou cerca de 3 h 28 min após a release e foi mesclado em 8 h 33 min",
+     "A matriz de CI não cobria MariaDB, embora o driver `mysql` seja compartilhado; a lacuna só foi fechada depois do incidente (#6572)",
+     "A falha ocorre no primeiro comando da migração, antes de qualquer DDL: o banco ficou limpo e no schema 26.10.1, sem perda ou corrupção de dados"
+    ],
+    [
+     "A correção veio com engenharia, não só com remendo: o #6572 colocou MariaDB 11.4.13 nas suítes de store e no gate de release (Upgrade Smoke com 4 alvos)",
+     "Correção crítica pronta ficou ~6 dias sem tag; não há trilha de hotfix nem gatilho de release para falhas de inicialização",
+     "Existia contorno simples: `26.11.0` não tinha o diretório `26.11/` e iniciava sem tentar a migração; a imagem `canary` já trazia a correção"
+    ],
+    [
+     "A issue trouxe causa raiz, logs, passos de reprodução e inspeção das imagens publicadas; a 26.11.2 saiu 3 h 17 min depois, com nota explícita, e o mantenedor validou o upgrade em MariaDB antes de fechar",
+     "Releases de patch misturam funcionalidades e correções (26 commits entre 26.11.1 e 26.11.2), o que aumenta o risco de cada patch; a detecção depende de usuários",
+     "MySQL 8.x, o alvo principal, não foi afetado porque a coluna existe nele"
+    ]
+   ],
+   "trim": true
+  },
+  {
+   "op": "page_break_before",
+   "match": "1.2 Comparação",
+   "value": false
+  },
+  {
+   "op": "page_break_before",
+   "match": "2.2 Análise",
+   "value": false
+  },
+  {
+   "op": "page_break_before",
+   "match": "3.1 Amostragem",
+   "value": false
+  },
+  {
+   "op": "page_break_before",
+   "match": "3.2 Cálculo",
+   "value": false
+  },
+  {
+   "op": "page_break_before",
+   "match": "3.3 Quadro",
+   "value": false
+  },
+  {
+   "op": "page_break_before",
+   "match": "4.2 Cálculo",
+   "value": false
+  },
+  {
+   "op": "page_break_before",
+   "match": "4.3 Matriz",
+   "value": false
+  },
+  {
+   "op": "page_break_before",
+   "match": "Etapa 2 — Mapeamento",
+   "value": true
+  },
+  {
+   "op": "page_break_before",
+   "match": "Etapa 3 — Carga",
+   "value": true
+  },
+  {
+   "op": "page_break_before",
+   "match": "Etapa 4 — Contrato",
+   "value": true
+  },
+  {
+   "op": "page_break_before",
+   "match": "Etapa 5 — Relatório Postmortem",
+   "value": true
+  },
+  {
+   "op": "allow_row_break",
+   "tables": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  {
+   "op": "repeat_header",
+   "tables": [
+    5,
+    7
+   ]
+  }
+ ]
+}
