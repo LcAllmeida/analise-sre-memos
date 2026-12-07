@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Kanban SRE — usememos/memos</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 22px 28px; font-family: "Segoe UI", Arial, sans-serif; background: #f4f5f7; color: #1f2328; width: 1600px; }
+  h1 { font-size: 26px; margin: 0 0 4px; }
+  .sub { font-size: 15px; color: #57606a; margin-bottom: 12px; }
+  .legend { display: flex; gap: 22px; align-items: center; font-size: 15px; margin-bottom: 14px; }
+  .sw { display: inline-block; width: 22px; height: 16px; border-radius: 3px; vertical-align: middle; margin-right: 6px; }
+  .board { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .col { background: #e9ebee; border-radius: 8px; padding: 10px; min-height: 760px; }
+  .col h2 { font-size: 19px; margin: 2px 4px 10px; display: flex; justify-content: space-between; }
+  .col h2 span { font-weight: normal; color: #57606a; font-size: 15px; }
+  .rule { font-size: 12.5px; color: #57606a; margin: -4px 4px 10px; }
+  .card { border-radius: 6px; padding: 9px 11px; margin-bottom: 9px; font-size: 15px; line-height: 1.3; box-shadow: 0 1px 2px rgba(0,0,0,.15); }
+  .ops { background: #ffd8c2; border-left: 6px solid #d9480f; }
+  .eng { background: #cdeccf; border-left: 6px solid #2b8a3e; }
+  .tag { font-weight: 700; font-size: 13px; margin-right: 4px; }
+  .ops .tag { color: #b23a06; }
+  .eng .tag { color: #1f6f30; }
+  .num { font-weight: 700; }
+  .meta { display: block; font-size: 12.5px; color: #444; margin-top: 3px; }
+  .foot { margin-top: 10px; font-size: 13px; color: #57606a; }
+</style>
+</head>
+<body>
+<h1>Quadro Kanban SRE — usememos/memos</h1>
+<div class="sub">16 itens reais da amostra sistemática (30 de 248 issues/PRs criados de 07/10 a 06/12/2026). Estado real em 06/12/2026.</div>
+<div class="legend">
+  <span><span class="sw" style="background:#ffd8c2;border-left:6px solid #d9480f"></span>[OPS] Ops / Bug / Suporte (Toil) — 12 cartões</span>
+  <span><span class="sw" style="background:#cdeccf;border-left:6px solid #2b8a3e"></span>[ENG] Engenharia / Automação / Funcionalidade — 4 cartões</span>
+</div>
+<div class="board">
+  <div class="col">
+    <h2>Backlog <span>1</span></h2>
+    <div class="rule">Issue aberta sem PR aberto ligado</div>
+    <div class="card eng"><span class="tag">[ENG]</span><span class="num">#6702</span> Reordenar Spaces no seletor<span class="meta">Issue aberta</span></div>
+  </div>
+  <div class="col">
+    <h2>Em Progresso <span>3</span></h2>
+    <div class="rule">Issue aberta com PR aberto ligado</div>
+    <div class="card eng"><span class="tag">[ENG]</span><span class="num">#6640</span> Anexos Excalidraw editáveis com prévia PNG<span class="meta">Issue aberta · PR #6663 aberto</span></div>
+    <div class="card ops"><span class="tag">[OPS]</span><span class="num">#6659</span> Assunto de e-mail passa de 998 caracteres<span class="meta">Issue aberta · PR #6661 aberto</span></div>
+    <div class="card ops"><span class="tag">[OPS]</span><span class="num">#6711</span> OAuth2 do SSO sem User-Agent quebra provedores<span class="meta">Issue aberta · PR #6714 aberto</span></div>
+  </div>
+  <div class="col">
+    <h2>Em Revisão <span>4</span></h2>
+    <div class="rule">PR aberto aguardando revisão/merge</div>
+    <div class="card ops"><span class="tag">[OPS]</span><span class="num">#6478</span> PAT corrompido invalida todos os tokens<span class="meta">PR aberto</span></div>
+    <div class="card eng"><span class="tag">[ENG]</span><span class="num">#6685</span> Admins editam memos compartilhados em Spaces<span class="meta">PR aberto</span></div>
+    <div class="card ops"><span class="tag">[OPS]</span><span class="num">#6693</span> Autolinks www alterados nos snippets<span class="meta">PR aberto</span></div>
+    <div class="card ops"><span class="tag">[OPS]</span><span class="num">#6721</span> Exportação falha com media type inválido<span class="meta">PR aberto · corrige #6720</span></div>
+  </div>
+  <div class="col">
+    <h2>Concluído <span>8</span></h2>
+    <div class="rule">PR mesclado / issue fechada como completed (8 mais recentes)</div>
+    <div class="card ops"><span class="tag">[OPS]</span><span class="num">#6567</span> Preservar código inline ao colar URL<span class="meta">PR mesclado</span></div>
+    <div class="card ops"><span class="tag">[OPS]</span><span class="num">#6576</span> Copiar link sem Clipboard API (HTTP)<span class="meta">PR mesclado</span></div>
+    <div class="card ops"><span class="tag">[OPS]</span><span class="num">#6584</span> Teste de estatísticas dependente de fuso<span class="meta">PR mesclado</span></div>
+    <div class="card eng"><span class="tag">[ENG]</span><span class="num">#6594</span> Menu de contexto com clique direito<span class="meta">Issue fechada (completed)</span></div>
+    <div class="card ops"><span class="tag">[OPS]</span><span class="num">#6608</span> Áudio não suportado pelo Gemini dava 500<span class="meta">PR mesclado</span></div>
+    <div class="card ops"><span class="tag">[OPS]</span><span class="num">#6623</span> Cookie de sessão expirado dava 500<span class="meta">PR mesclado</span></div>
+    <div class="card ops"><span class="tag">[OPS]</span><span class="num">#6651</span> Plural e traduções do SSO<span class="meta">PR mesclado</span></div>
+    <div class="card ops"><span class="tag">[OPS]</span><span class="num">#6676</span> Traduções como frases inteiras<span class="meta">PR mesclado</span></div>
+  </div>
+</div>
+<div class="foot">Fonte: github.com/usememos/memos (issues e pull requests). Amostra completa e regra de classificação: analise/etapa3.md e analise/amostra.json.</div>
+</body>
+</html>

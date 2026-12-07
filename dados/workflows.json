@@ -1,0 +1,357 @@
+{
+ "sha": "16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6",
+ "workflows": [
+  {
+   "arquivo": "backend-tests.yml",
+   "name": "Backend Tests",
+   "on": {
+    "push": {
+     "branches": [
+      "main"
+     ]
+    },
+    "pull_request": {
+     "branches": [
+      "main"
+     ],
+     "paths": [
+      "go.mod",
+      "go.sum",
+      "**.go",
+      "store/migration/**",
+      ".golangci.yaml",
+      ".github/actions/setup-go/**",
+      ".github/workflows/backend-tests.yml"
+     ]
+    }
+   },
+   "jobs": {
+    "static-checks (Static Checks)": [
+     "actions/checkout@v6",
+     "./.github/actions/setup-go",
+     "go mod tidy + git diff --exit-code",
+     "go fix -diff ./...",
+     "golangci/golangci-lint-action@v9 (golangci-lint v2.14.0, --timeout=3m)"
+    ],
+    "tests (matriz test-group: store, server, internal, other)": [
+     "checkout",
+     "setup-go",
+     "store: DRIVER= go test -v -coverprofile ./store/... (todos os bancos: SQLite, MySQL, MariaDB, PostgreSQL)",
+     "server: go test -race ./server/...",
+     "internal: go test -race ./internal/...",
+     "other: go test -race ./cmd/... ./core/... ./markdown/... ./filter/... ./provider/... ./proto/...",
+     "codecov/codecov-action@v5 (só em push na main; fail_ci_if_error: false)"
+    ]
+   },
+   "concurrency": "group workflow+ref, cancel-in-progress: true",
+   "permalink": "https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/backend-tests.yml"
+  },
+  {
+   "arquivo": "frontend-tests.yml",
+   "name": "Frontend Tests",
+   "on": {
+    "push": {
+     "branches": [
+      "main"
+     ]
+    },
+    "pull_request": {
+     "branches": [
+      "main"
+     ],
+     "paths": [
+      "web/**",
+      "server/frontend/**",
+      ".github/actions/setup-web/**",
+      ".github/workflows/frontend-tests.yml"
+     ]
+    }
+   },
+   "jobs": {
+    "lint (Lint)": [
+     "setup-web (pnpm, Node 24)",
+     "pnpm lint",
+     "pnpm test (testes unitários)"
+    ],
+    "build (Build)": [
+     "setup-web",
+     "pnpm build"
+    ],
+    "offline (Offline)": [
+     "setup-go",
+     "setup-web",
+     "go build -o /dev/null ./cmd/memos",
+     "pnpm exec playwright install --with-deps chromium",
+     "pnpm test:offline"
+    ]
+   },
+   "concurrency": "group workflow+ref, cancel-in-progress: true",
+   "permalink": "https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/frontend-tests.yml"
+  },
+  {
+   "arquivo": "proto-linter.yml",
+   "name": "Proto Linter",
+   "on": {
+    "push": {
+     "branches": [
+      "main"
+     ]
+    },
+    "pull_request": {
+     "branches": [
+      "main"
+     ],
+     "paths": [
+      "proto/**"
+     ]
+    }
+   },
+   "jobs": {
+    "lint (Lint Protos)": [
+     "bufbuild/buf-setup-action@v1",
+     "bufbuild/buf-lint-action@v1 (input: proto)",
+     "buf format -d (falha se arquivos .proto não formatados)"
+    ]
+   },
+   "concurrency": "group workflow+ref, cancel-in-progress: true",
+   "permalink": "https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/proto-linter.yml"
+  },
+  {
+   "arquivo": "upgrade-smoke.yml",
+   "name": "Upgrade Smoke",
+   "on": {
+    "workflow_call": true,
+    "workflow_dispatch": true,
+    "pull_request": {
+     "branches": [
+      "main"
+     ],
+     "paths": [
+      "go.mod",
+      "go.sum",
+      "filter/**",
+      "store/migration/**",
+      "store/migrator.go",
+      "store/schema_version*.go",
+      "store/db/**",
+      "store/test/containers.go",
+      "store/test/main_test.go",
+      "store/test/migrator*_test.go",
+      "store/test/store.go",
+      "server/server.go",
+      "scripts/Dockerfile",
+      "scripts/entrypoint.sh",
+      "scripts/release_smoke_test.sh",
+      "scripts/release_version*",
+      "scripts/install*",
+      ".github/actions/**",
+      ".github/workflows/release.yml",
+      ".github/workflows/upgrade-smoke.yml"
+     ]
+    }
+   },
+   "jobs": {
+    "migration-upgrade (matriz target: sqlite, mysql, mariadb, postgres)": [
+     "go test -v ./scripts/...",
+     "go test -v -timeout 30m -run TestMigration|TestUpgrade|TestFreshInstall ./store/test/... (DRIVER/MYSQL_VARIANT conforme matriz)"
+    ],
+    "release-smoke": [
+     "checkout fetch-depth 0",
+     "setup-web",
+     "./scripts/release_smoke_test.sh (instalação nova e upgrade pela imagem de release)"
+    ],
+    "entrypoint": [
+     "./scripts/entrypoint_test.sh"
+    ]
+   },
+   "concurrency": "group workflow-upgrade-smoke+ref, cancel-in-progress: true",
+   "permalink": "https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/upgrade-smoke.yml"
+  },
+  {
+   "arquivo": "release.yml",
+   "name": "Release",
+   "on": {
+    "push": {
+     "tags": [
+      "[1-9][0-9].*"
+     ]
+    },
+    "workflow_dispatch": true
+   },
+   "jobs": {
+    "upgrade-smoke": [
+     "uses ./.github/workflows/upgrade-smoke.yml (gate de pré-release)"
+    ],
+    "prepare": [
+     "scripts/release_version.sh version <tag> / previous-tag"
+    ],
+    "build-frontend": [
+     "pnpm release; upload-artifact frontend-dist"
+    ],
+    "build-binaries (matriz 7 alvos)": [
+     "linux amd64/arm64/armv7, darwin amd64/arm64, windows amd64/arm64",
+     "go build -trimpath CGO_ENABLED=0, empacota tar.gz/zip"
+    ],
+    "checksums": [
+     "sha256sum * > checksums.txt"
+    ],
+    "release (Publish GitHub Release)": [
+     "softprops/action-gh-release@v2 (generate_release_notes; prerelease conforme tag; make_latest só estável); não roda em workflow_dispatch"
+    ],
+    "build-push (matriz linux/amd64, linux/arm/v7, linux/arm64)": [
+     "docker/build-push-action@v6 com scripts/Dockerfile, push por digest para neosmemo/memos; não roda em workflow_dispatch"
+    ],
+    "merge-images (Publish Release Image Tags)": [
+     "docker buildx imagetools create: tags neosmemo/memos:<tag> e ghcr.io/usememos/memos:<tag>, mais <série YY.MM> e stable quando não é pré-release",
+     "inspect"
+    ]
+   },
+   "concurrency": "group workflow+ref, cancel-in-progress: true",
+   "permalink": "https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/release.yml"
+  },
+  {
+   "arquivo": "build-canary-image.yml",
+   "name": "Build Canary Image",
+   "on": {
+    "push": {
+     "branches": [
+      "main"
+     ]
+    }
+   },
+   "jobs": {
+    "build-frontend": [
+     "pnpm release"
+    ],
+    "build-push (matriz linux/amd64, linux/arm64)": [
+     "versão por scripts/release_version.sh development-version",
+     "push por digest para neosmemo/memos"
+    ],
+    "merge": [
+     "docker/metadata-action@v5 tag raw \"canary\" (latest=false)",
+     "imagetools create para neosmemo/memos:canary e ghcr.io/usememos/memos:canary",
+     "inspect"
+    ]
+   },
+   "concurrency": "group workflow+repo, cancel-in-progress: true",
+   "permalink": "https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/build-canary-image.yml"
+  },
+  {
+   "arquivo": "stale.yml",
+   "name": "Manage Stale Issues and Pull Requests",
+   "on": {
+    "schedule": [
+     {
+      "cron": "17 2 * * *"
+     }
+    ],
+    "workflow_dispatch": true
+   },
+   "jobs": {
+    "stale (Mark and Close Stale Items)": [
+     "actions/stale@4391f3da… (v11.0.0)",
+     "issues e PRs: stale após 30 dias sem atividade (label \"Stale\"), fechamento após 7 dias; remove-stale-when-updated; operations-per-run 100"
+    ]
+   },
+   "concurrency": "group workflow, cancel-in-progress: false",
+   "permalink": "https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/stale.yml"
+  },
+  {
+   "arquivo": "demo-deploy.yml",
+   "name": "Demo Deploy",
+   "on": {
+    "workflow_dispatch": true
+   },
+   "jobs": {
+    "deploy-demo": [
+     "curl -X POST \"$RENDER_DEPLOY_HOOK\" (secret) com {\"trigger\":\"github_action\"}",
+     "echo \"Demo deployment triggered successfully on Render\""
+    ]
+   },
+   "concurrency": "—",
+   "permalink": "https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/demo-deploy.yml"
+  }
+ ],
+ "outros_arquivos": [
+  {
+   "item": "Dockerfile",
+   "existe": true,
+   "caminho": "scripts/Dockerfile",
+   "o_que_faz": "Build multi-stage: golang:1.27.4-alpine compila ./cmd/memos (CGO_ENABLED=0, estático); imagem final alpine:3.21, usuário nonroot UID 10001, VOLUME /var/opt/memos, EXPOSE 5230, ENTRYPOINT scripts/entrypoint.sh",
+   "permalink": "https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/scripts/Dockerfile"
+  },
+  {
+   "item": "Makefile",
+   "existe": false,
+   "caminho": null,
+   "o_que_faz": "Não existe na raiz do clone; há scripts/build.sh",
+   "permalink": null
+  },
+  {
+   "item": "scripts/",
+   "existe": true,
+   "caminho": "scripts/",
+   "o_que_faz": "Dockerfile, build.sh, compose.yaml, entrypoint.sh (+ testes entrypoint_test.go/.sh), install.sh (+ install_test.go), release_smoke_test.sh, release_version.sh",
+   "permalink": "https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/scripts/"
+  },
+  {
+   "item": ".goreleaser*",
+   "existe": false,
+   "caminho": null,
+   "o_que_faz": "Não existe; binários são gerados pelo release.yml (go build em matriz)",
+   "permalink": null
+  },
+  {
+   "item": "dependabot.yml / renovate",
+   "existe": false,
+   "caminho": null,
+   "o_que_faz": ".github/dependabot.yml e renovate.json não existem no clone",
+   "permalink": null
+  },
+  {
+   "item": "CODEOWNERS",
+   "existe": true,
+   "caminho": "CODEOWNERS",
+   "o_que_faz": "Raiz do repositório: \"* @usememos/moderators\" (dono padrão de tudo)",
+   "permalink": "https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/CODEOWNERS"
+  },
+  {
+   "item": ".github/ISSUE_TEMPLATE",
+   "existe": true,
+   "caminho": ".github/ISSUE_TEMPLATE/",
+   "o_que_faz": "bug_report.yml (Bug Report), feature_request.yml (Feature Request), config.yml (blank_issues_enabled: false; links para Discussions e docs)",
+   "permalink": "https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/ISSUE_TEMPLATE/"
+  },
+  {
+   "item": "Template de PR",
+   "existe": false,
+   "caminho": null,
+   "o_que_faz": "Nenhum pull_request_template encontrado em .github/",
+   "permalink": null
+  },
+  {
+   "item": "Composite actions",
+   "existe": true,
+   "caminho": ".github/actions/",
+   "o_que_faz": "setup-go (actions/setup-go@v6, go-version-file go.mod, cache) e setup-web (pnpm/action-setup 4.2.0, Node 24, pnpm install --frozen-lockfile)",
+   "permalink": "https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/actions/"
+  },
+  {
+   "item": ".github/FUNDING.yml",
+   "existe": true,
+   "caminho": ".github/FUNDING.yml",
+   "o_que_faz": "Configuração de patrocínio",
+   "permalink": "https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/FUNDING.yml"
+  }
+ ],
+ "readme": {
+  "finalidade": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.",
+  "publico": "Usuários que querem anotações pessoais auto-hospedadas (README: \"Sharing you control… In shared spaces, you can write alongside others\"). Deploy: Docker, Docker Compose, Kubernetes, binário.",
+  "docker_quickstart": "docker run -d --name memos -p 5230:5230 -v ~/.memos:/var/opt/memos neosmemo/memos:stable",
+  "tecnologias_fonte": "README.md não lista a stack; ela vem de AGENTS.md: \"Backend: Go 1.27.4, net/http, Connect RPC, gRPC-Gateway, Protocol Buffers. Frontend: React 19, TypeScript 7, Vite 8, Tailwind CSS v4... Storage: SQLite, MySQL, PostgreSQL; MariaDB 11.4.13 compatibility is tested through the MySQL driver.\"",
+  "permalinks": [
+   "https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/README.md",
+   "https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/AGENTS.md"
+  ]
+ }
+}

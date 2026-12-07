@@ -1,0 +1,1002 @@
+[
+  {
+    "name": "v0.31.0",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.31.0",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.31.0",
+    "commit": {
+      "sha": "2b2192d4e153bd04f1d325b60fd880cf00d68b01",
+      "url": "https://api.github.com/repos/usememos/memos/commits/2b2192d4e153bd04f1d325b60fd880cf00d68b01"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMzEuMA"
+  },
+  {
+    "name": "v0.31.0-rc.2",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.31.0-rc.2",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.31.0-rc.2",
+    "commit": {
+      "sha": "80c0c3b46ecd849b3781bba60e7c353d3e2d916e",
+      "url": "https://api.github.com/repos/usememos/memos/commits/80c0c3b46ecd849b3781bba60e7c353d3e2d916e"
+    },
+    "node_id": "REF_kwDOGgFgVLZyZWZzL3RhZ3MvdjAuMzEuMC1yYy4y"
+  },
+  {
+    "name": "v0.31.0-rc.1",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.31.0-rc.1",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.31.0-rc.1",
+    "commit": {
+      "sha": "80832c0ad19dcc52b2df9fc08a9e3e435d0b09fc",
+      "url": "https://api.github.com/repos/usememos/memos/commits/80832c0ad19dcc52b2df9fc08a9e3e435d0b09fc"
+    },
+    "node_id": "REF_kwDOGgFgVLZyZWZzL3RhZ3MvdjAuMzEuMC1yYy4x"
+  },
+  {
+    "name": "v0.30.0",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.30.0",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.30.0",
+    "commit": {
+      "sha": "2036c1ffc1b0a1e1fa6a473738c2a5ef520df67f",
+      "url": "https://api.github.com/repos/usememos/memos/commits/2036c1ffc1b0a1e1fa6a473738c2a5ef520df67f"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMzAuMA"
+  },
+  {
+    "name": "v0.30.0-rc.2",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.30.0-rc.2",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.30.0-rc.2",
+    "commit": {
+      "sha": "41dd3d174059d78921326e6f9a9a0da53a777336",
+      "url": "https://api.github.com/repos/usememos/memos/commits/41dd3d174059d78921326e6f9a9a0da53a777336"
+    },
+    "node_id": "REF_kwDOGgFgVLZyZWZzL3RhZ3MvdjAuMzAuMC1yYy4y"
+  },
+  {
+    "name": "v0.30.0-rc.1",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.30.0-rc.1",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.30.0-rc.1",
+    "commit": {
+      "sha": "57d579a2a2a977a87cde8b53a7c10f030c9ca772",
+      "url": "https://api.github.com/repos/usememos/memos/commits/57d579a2a2a977a87cde8b53a7c10f030c9ca772"
+    },
+    "node_id": "REF_kwDOGgFgVLZyZWZzL3RhZ3MvdjAuMzAuMC1yYy4x"
+  },
+  {
+    "name": "v0.29.1",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.29.1",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.29.1",
+    "commit": {
+      "sha": "5f194da7d3f71a428b437898cdfd073c66a3df38",
+      "url": "https://api.github.com/repos/usememos/memos/commits/5f194da7d3f71a428b437898cdfd073c66a3df38"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMjkuMQ"
+  },
+  {
+    "name": "v0.29.0",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.29.0",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.29.0",
+    "commit": {
+      "sha": "f22c4bd5c2f5906a689041ecfba91852ec824263",
+      "url": "https://api.github.com/repos/usememos/memos/commits/f22c4bd5c2f5906a689041ecfba91852ec824263"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMjkuMA"
+  },
+  {
+    "name": "v0.28.0",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.28.0",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.28.0",
+    "commit": {
+      "sha": "9bf648ac911be4729283ef5e34f7f4c9bd86c97e",
+      "url": "https://api.github.com/repos/usememos/memos/commits/9bf648ac911be4729283ef5e34f7f4c9bd86c97e"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMjguMA"
+  },
+  {
+    "name": "v0.27.1",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.27.1",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.27.1",
+    "commit": {
+      "sha": "765a8c6e28a0b1e2a9bfab6b88d5847d1501e321",
+      "url": "https://api.github.com/repos/usememos/memos/commits/765a8c6e28a0b1e2a9bfab6b88d5847d1501e321"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMjcuMQ"
+  },
+  {
+    "name": "v0.27.0",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.27.0",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.27.0",
+    "commit": {
+      "sha": "1fd6a2a385175399fb515d50d44bee4cda30b40c",
+      "url": "https://api.github.com/repos/usememos/memos/commits/1fd6a2a385175399fb515d50d44bee4cda30b40c"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMjcuMA"
+  },
+  {
+    "name": "v0.27.0-rc.2",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.27.0-rc.2",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.27.0-rc.2",
+    "commit": {
+      "sha": "2523d966f4be7912987ef1e0bb882c000b8b4bca",
+      "url": "https://api.github.com/repos/usememos/memos/commits/2523d966f4be7912987ef1e0bb882c000b8b4bca"
+    },
+    "node_id": "REF_kwDOGgFgVLZyZWZzL3RhZ3MvdjAuMjcuMC1yYy4y"
+  },
+  {
+    "name": "v0.27.0-rc.1",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.27.0-rc.1",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.27.0-rc.1",
+    "commit": {
+      "sha": "201c8a8ea96f506b52ce187528a8b8dc691f827b",
+      "url": "https://api.github.com/repos/usememos/memos/commits/201c8a8ea96f506b52ce187528a8b8dc691f827b"
+    },
+    "node_id": "REF_kwDOGgFgVLZyZWZzL3RhZ3MvdjAuMjcuMC1yYy4x"
+  },
+  {
+    "name": "v0.26.2",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.26.2",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.26.2",
+    "commit": {
+      "sha": "71263736b017d9ae5e0ba326bd649dcc4fd7fdb2",
+      "url": "https://api.github.com/repos/usememos/memos/commits/71263736b017d9ae5e0ba326bd649dcc4fd7fdb2"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMjYuMg"
+  },
+  {
+    "name": "v0.26.1",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.26.1",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.26.1",
+    "commit": {
+      "sha": "b623162d37f87f9f174d8f6cd8e54c7034cfc789",
+      "url": "https://api.github.com/repos/usememos/memos/commits/b623162d37f87f9f174d8f6cd8e54c7034cfc789"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMjYuMQ"
+  },
+  {
+    "name": "v0.26.0",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.26.0",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.26.0",
+    "commit": {
+      "sha": "1696c6c41428f98c06fcaf8838d43bcbf784c413",
+      "url": "https://api.github.com/repos/usememos/memos/commits/1696c6c41428f98c06fcaf8838d43bcbf784c413"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMjYuMA"
+  },
+  {
+    "name": "v0.25.3",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.25.3",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.25.3",
+    "commit": {
+      "sha": "e17cd163c6c37726f8397c8f426d585b540c9562",
+      "url": "https://api.github.com/repos/usememos/memos/commits/e17cd163c6c37726f8397c8f426d585b540c9562"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMjUuMw"
+  },
+  {
+    "name": "v0.25.2",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.25.2",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.25.2",
+    "commit": {
+      "sha": "0c0d2a629428ee72f9af074a3fa137ace256d904",
+      "url": "https://api.github.com/repos/usememos/memos/commits/0c0d2a629428ee72f9af074a3fa137ace256d904"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMjUuMg"
+  },
+  {
+    "name": "v0.25.1",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.25.1",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.25.1",
+    "commit": {
+      "sha": "c3d4f8e9d1f74eb29143f52bb0c2e5e9027c07e5",
+      "url": "https://api.github.com/repos/usememos/memos/commits/c3d4f8e9d1f74eb29143f52bb0c2e5e9027c07e5"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMjUuMQ"
+  },
+  {
+    "name": "v0.25.0",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.25.0",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.25.0",
+    "commit": {
+      "sha": "834f92f67c1bb434328c214006df2348f17af98c",
+      "url": "https://api.github.com/repos/usememos/memos/commits/834f92f67c1bb434328c214006df2348f17af98c"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMjUuMA"
+  },
+  {
+    "name": "v0.24.4",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.24.4",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.24.4",
+    "commit": {
+      "sha": "d20362e722ae6efe682007e7eea377a4689e8484",
+      "url": "https://api.github.com/repos/usememos/memos/commits/d20362e722ae6efe682007e7eea377a4689e8484"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMjQuNA"
+  },
+  {
+    "name": "v0.24.3",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.24.3",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.24.3",
+    "commit": {
+      "sha": "fa1ad7dc72050b0875b729baf9988e369186c591",
+      "url": "https://api.github.com/repos/usememos/memos/commits/fa1ad7dc72050b0875b729baf9988e369186c591"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMjQuMw"
+  },
+  {
+    "name": "v0.24.2",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.24.2",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.24.2",
+    "commit": {
+      "sha": "44df17aecca70f1a51b3be158c053e6e0d8da961",
+      "url": "https://api.github.com/repos/usememos/memos/commits/44df17aecca70f1a51b3be158c053e6e0d8da961"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMjQuMg"
+  },
+  {
+    "name": "v0.24.1",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.24.1",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.24.1",
+    "commit": {
+      "sha": "fc7dc58720992198e934a86e020b2187cfb301bd",
+      "url": "https://api.github.com/repos/usememos/memos/commits/fc7dc58720992198e934a86e020b2187cfb301bd"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMjQuMQ"
+  },
+  {
+    "name": "v0.24.0",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.24.0",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.24.0",
+    "commit": {
+      "sha": "79965864883f86609a9b5f98f8a121b8ab0c22d2",
+      "url": "https://api.github.com/repos/usememos/memos/commits/79965864883f86609a9b5f98f8a121b8ab0c22d2"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMjQuMA"
+  },
+  {
+    "name": "v0.23.1",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.23.1",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.23.1",
+    "commit": {
+      "sha": "75fd4223bff4f4aa068a87ad76170098e688f5bd",
+      "url": "https://api.github.com/repos/usememos/memos/commits/75fd4223bff4f4aa068a87ad76170098e688f5bd"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMjMuMQ"
+  },
+  {
+    "name": "v0.23.0",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.23.0",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.23.0",
+    "commit": {
+      "sha": "ea394d89b27ec087dc005b17bba37ec1cb0e98cc",
+      "url": "https://api.github.com/repos/usememos/memos/commits/ea394d89b27ec087dc005b17bba37ec1cb0e98cc"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMjMuMA"
+  },
+  {
+    "name": "v0.23.0-rc.3",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.23.0-rc.3",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.23.0-rc.3",
+    "commit": {
+      "sha": "cb569c99fdeb1bef6fb53e90346819b2ac1be97a",
+      "url": "https://api.github.com/repos/usememos/memos/commits/cb569c99fdeb1bef6fb53e90346819b2ac1be97a"
+    },
+    "node_id": "REF_kwDOGgFgVLZyZWZzL3RhZ3MvdjAuMjMuMC1yYy4z"
+  },
+  {
+    "name": "v0.23.0-rc.2",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.23.0-rc.2",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.23.0-rc.2",
+    "commit": {
+      "sha": "009f4956ac21bb27180045d1ea224f728d23db9f",
+      "url": "https://api.github.com/repos/usememos/memos/commits/009f4956ac21bb27180045d1ea224f728d23db9f"
+    },
+    "node_id": "REF_kwDOGgFgVLZyZWZzL3RhZ3MvdjAuMjMuMC1yYy4y"
+  },
+  {
+    "name": "v0.23.0-rc.1",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.23.0-rc.1",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.23.0-rc.1",
+    "commit": {
+      "sha": "f007185b8f4878d5168393941b35f42a27b7b82a",
+      "url": "https://api.github.com/repos/usememos/memos/commits/f007185b8f4878d5168393941b35f42a27b7b82a"
+    },
+    "node_id": "REF_kwDOGgFgVLZyZWZzL3RhZ3MvdjAuMjMuMC1yYy4x"
+  },
+  {
+    "name": "v0.23.0-rc.0",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.23.0-rc.0",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.23.0-rc.0",
+    "commit": {
+      "sha": "f59daf839ba24389f0348f6786e1e68e53af56d2",
+      "url": "https://api.github.com/repos/usememos/memos/commits/f59daf839ba24389f0348f6786e1e68e53af56d2"
+    },
+    "node_id": "REF_kwDOGgFgVLZyZWZzL3RhZ3MvdjAuMjMuMC1yYy4w"
+  },
+  {
+    "name": "v0.22.5",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.22.5",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.22.5",
+    "commit": {
+      "sha": "9612c302c4e897057967112be37f1d4adc0c061c",
+      "url": "https://api.github.com/repos/usememos/memos/commits/9612c302c4e897057967112be37f1d4adc0c061c"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMjIuNQ"
+  },
+  {
+    "name": "v0.22.4",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.22.4",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.22.4",
+    "commit": {
+      "sha": "a94855516611ae56ff2ca9db9816866c3d18ab11",
+      "url": "https://api.github.com/repos/usememos/memos/commits/a94855516611ae56ff2ca9db9816866c3d18ab11"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMjIuNA"
+  },
+  {
+    "name": "v0.22.3",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.22.3",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.22.3",
+    "commit": {
+      "sha": "fefe2b0655ee69cfb0f49f357ad59629ac832d01",
+      "url": "https://api.github.com/repos/usememos/memos/commits/fefe2b0655ee69cfb0f49f357ad59629ac832d01"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMjIuMw"
+  },
+  {
+    "name": "v0.22.2",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.22.2",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.22.2",
+    "commit": {
+      "sha": "e4a09c407c6e2099462c0388e1441781829ad4b8",
+      "url": "https://api.github.com/repos/usememos/memos/commits/e4a09c407c6e2099462c0388e1441781829ad4b8"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMjIuMg"
+  },
+  {
+    "name": "v0.22.1",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.22.1",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.22.1",
+    "commit": {
+      "sha": "2e0d5412b468654cc4a9236fbd413abcc2014cf7",
+      "url": "https://api.github.com/repos/usememos/memos/commits/2e0d5412b468654cc4a9236fbd413abcc2014cf7"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMjIuMQ"
+  },
+  {
+    "name": "v0.22.0",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.22.0",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.22.0",
+    "commit": {
+      "sha": "c25c57ab6194c7f70c0efada290247c741aa5b0d",
+      "url": "https://api.github.com/repos/usememos/memos/commits/c25c57ab6194c7f70c0efada290247c741aa5b0d"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMjIuMA"
+  },
+  {
+    "name": "v0.21.0",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.21.0",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.21.0",
+    "commit": {
+      "sha": "58ae3217ffcb2a9404c41e684aabee31c93bd779",
+      "url": "https://api.github.com/repos/usememos/memos/commits/58ae3217ffcb2a9404c41e684aabee31c93bd779"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMjEuMA"
+  },
+  {
+    "name": "v0.20.1",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.20.1",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.20.1",
+    "commit": {
+      "sha": "8cdc0c7ffabad3a19bc172e7608568dd5453d7b9",
+      "url": "https://api.github.com/repos/usememos/memos/commits/8cdc0c7ffabad3a19bc172e7608568dd5453d7b9"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMjAuMQ"
+  },
+  {
+    "name": "v0.20.0",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.20.0",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.20.0",
+    "commit": {
+      "sha": "b0f52ade7ae303daf0b7681fdf5b2634e8706b5b",
+      "url": "https://api.github.com/repos/usememos/memos/commits/b0f52ade7ae303daf0b7681fdf5b2634e8706b5b"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMjAuMA"
+  },
+  {
+    "name": "v0.19.1",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.19.1",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.19.1",
+    "commit": {
+      "sha": "374f3f7d9684b8a692e9a82204fb6a9cc61b7984",
+      "url": "https://api.github.com/repos/usememos/memos/commits/374f3f7d9684b8a692e9a82204fb6a9cc61b7984"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMTkuMQ"
+  },
+  {
+    "name": "v0.19.0",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.19.0",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.19.0",
+    "commit": {
+      "sha": "f05a89315c1fb426f7a63e7a284cde0be7b6e39e",
+      "url": "https://api.github.com/repos/usememos/memos/commits/f05a89315c1fb426f7a63e7a284cde0be7b6e39e"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMTkuMA"
+  },
+  {
+    "name": "v0.18.2",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.18.2",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.18.2",
+    "commit": {
+      "sha": "22427101f852319cc1b013b913370b79b179aa99",
+      "url": "https://api.github.com/repos/usememos/memos/commits/22427101f852319cc1b013b913370b79b179aa99"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMTguMg"
+  },
+  {
+    "name": "v0.18.1",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.18.1",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.18.1",
+    "commit": {
+      "sha": "749187e1e9970377796a3eaf7c4ff89479dbeabb",
+      "url": "https://api.github.com/repos/usememos/memos/commits/749187e1e9970377796a3eaf7c4ff89479dbeabb"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMTguMQ"
+  },
+  {
+    "name": "v0.18.0",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.18.0",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.18.0",
+    "commit": {
+      "sha": "0916ec35dad46cea7fc271fc5780f15ae145de85",
+      "url": "https://api.github.com/repos/usememos/memos/commits/0916ec35dad46cea7fc271fc5780f15ae145de85"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMTguMA"
+  },
+  {
+    "name": "v0.17.1",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.17.1",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.17.1",
+    "commit": {
+      "sha": "e7e83874cd30f4042e969da405795142820f940e",
+      "url": "https://api.github.com/repos/usememos/memos/commits/e7e83874cd30f4042e969da405795142820f940e"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMTcuMQ"
+  },
+  {
+    "name": "v0.17.0",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.17.0",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.17.0",
+    "commit": {
+      "sha": "68b7bae710e70a728b3359a19f1274eba95269fe",
+      "url": "https://api.github.com/repos/usememos/memos/commits/68b7bae710e70a728b3359a19f1274eba95269fe"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMTcuMA"
+  },
+  {
+    "name": "v0.16.1",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.16.1",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.16.1",
+    "commit": {
+      "sha": "1c2d82a62f90eee0560f0ac260459be43e802590",
+      "url": "https://api.github.com/repos/usememos/memos/commits/1c2d82a62f90eee0560f0ac260459be43e802590"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMTYuMQ"
+  },
+  {
+    "name": "v0.16.0",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.16.0",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.16.0",
+    "commit": {
+      "sha": "57c5a924271869a5600e78d0f057afc48e7fd24f",
+      "url": "https://api.github.com/repos/usememos/memos/commits/57c5a924271869a5600e78d0f057afc48e7fd24f"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMTYuMA"
+  },
+  {
+    "name": "v0.15.2",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.15.2",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.15.2",
+    "commit": {
+      "sha": "6cff920f0ca9db2ead9d3c36c28673061dadb959",
+      "url": "https://api.github.com/repos/usememos/memos/commits/6cff920f0ca9db2ead9d3c36c28673061dadb959"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMTUuMg"
+  },
+  {
+    "name": "v0.15.1",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.15.1",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.15.1",
+    "commit": {
+      "sha": "0f1e87bd930cf3a0077e62c29489e1ab8f18f6aa",
+      "url": "https://api.github.com/repos/usememos/memos/commits/0f1e87bd930cf3a0077e62c29489e1ab8f18f6aa"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMTUuMQ"
+  },
+  {
+    "name": "v0.15.0",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.15.0",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.15.0",
+    "commit": {
+      "sha": "3a1f82effa7a6e582f47fb021729fff98182af3a",
+      "url": "https://api.github.com/repos/usememos/memos/commits/3a1f82effa7a6e582f47fb021729fff98182af3a"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMTUuMA"
+  },
+  {
+    "name": "v0.14.4",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.14.4",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.14.4",
+    "commit": {
+      "sha": "95588542f9940c3ab431e576a177f26ac61200d2",
+      "url": "https://api.github.com/repos/usememos/memos/commits/95588542f9940c3ab431e576a177f26ac61200d2"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMTQuNA"
+  },
+  {
+    "name": "v0.14.3",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.14.3",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.14.3",
+    "commit": {
+      "sha": "e097e8331e6ae6543fcc5f055f835040fdb6293f",
+      "url": "https://api.github.com/repos/usememos/memos/commits/e097e8331e6ae6543fcc5f055f835040fdb6293f"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMTQuMw"
+  },
+  {
+    "name": "v0.14.2",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.14.2",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.14.2",
+    "commit": {
+      "sha": "8328b5dd4a74dbcd61cd77c3dd56c456089c9517",
+      "url": "https://api.github.com/repos/usememos/memos/commits/8328b5dd4a74dbcd61cd77c3dd56c456089c9517"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMTQuMg"
+  },
+  {
+    "name": "v0.14.1",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.14.1",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.14.1",
+    "commit": {
+      "sha": "4231ec5a1ae99679d3d43d31f7694b65f82feeba",
+      "url": "https://api.github.com/repos/usememos/memos/commits/4231ec5a1ae99679d3d43d31f7694b65f82feeba"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMTQuMQ"
+  },
+  {
+    "name": "v0.14.0",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.14.0",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.14.0",
+    "commit": {
+      "sha": "589b104671098646ecf3d46b2ea84f210786fbef",
+      "url": "https://api.github.com/repos/usememos/memos/commits/589b104671098646ecf3d46b2ea84f210786fbef"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMTQuMA"
+  },
+  {
+    "name": "v0.13.2",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.13.2",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.13.2",
+    "commit": {
+      "sha": "ca770c87d63e19801b9975eb9a4ed12f80eaa884",
+      "url": "https://api.github.com/repos/usememos/memos/commits/ca770c87d63e19801b9975eb9a4ed12f80eaa884"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMTMuMg"
+  },
+  {
+    "name": "v0.13.1",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.13.1",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.13.1",
+    "commit": {
+      "sha": "2e34ce90a118b7b04b45fa93fe7fa177dc28697c",
+      "url": "https://api.github.com/repos/usememos/memos/commits/2e34ce90a118b7b04b45fa93fe7fa177dc28697c"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMTMuMQ"
+  },
+  {
+    "name": "v0.13.0",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.13.0",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.13.0",
+    "commit": {
+      "sha": "1d7627dd72b1cf90d931cc2478430911b25ae2fc",
+      "url": "https://api.github.com/repos/usememos/memos/commits/1d7627dd72b1cf90d931cc2478430911b25ae2fc"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMTMuMA"
+  },
+  {
+    "name": "v0.12.2",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.12.2",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.12.2",
+    "commit": {
+      "sha": "73b8d1dd9909bf7ceee5c5090e648f6287c701f5",
+      "url": "https://api.github.com/repos/usememos/memos/commits/73b8d1dd9909bf7ceee5c5090e648f6287c701f5"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMTIuMg"
+  },
+  {
+    "name": "v0.12.1",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.12.1",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.12.1",
+    "commit": {
+      "sha": "ef7381f0324e3020123b78d5e6d1657c38c5ac72",
+      "url": "https://api.github.com/repos/usememos/memos/commits/ef7381f0324e3020123b78d5e6d1657c38c5ac72"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMTIuMQ"
+  },
+  {
+    "name": "v0.12.0",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.12.0",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.12.0",
+    "commit": {
+      "sha": "5361f76b1135ad03a3637e1b2e6528e9b9802efd",
+      "url": "https://api.github.com/repos/usememos/memos/commits/5361f76b1135ad03a3637e1b2e6528e9b9802efd"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMTIuMA"
+  },
+  {
+    "name": "v0.11.2",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.11.2",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.11.2",
+    "commit": {
+      "sha": "50f36e3ed5aa6f6b9482ce7673a0c2aebac3289e",
+      "url": "https://api.github.com/repos/usememos/memos/commits/50f36e3ed5aa6f6b9482ce7673a0c2aebac3289e"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMTEuMg"
+  },
+  {
+    "name": "v0.11.1",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.11.1",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.11.1",
+    "commit": {
+      "sha": "e150599274de3ddb93cab468be3ea08f3d134507",
+      "url": "https://api.github.com/repos/usememos/memos/commits/e150599274de3ddb93cab468be3ea08f3d134507"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMTEuMQ"
+  },
+  {
+    "name": "v0.11.0",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.11.0",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.11.0",
+    "commit": {
+      "sha": "cc23d5cafe9cd482b424ae55cd0f749c7fc13ae2",
+      "url": "https://api.github.com/repos/usememos/memos/commits/cc23d5cafe9cd482b424ae55cd0f749c7fc13ae2"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMTEuMA"
+  },
+  {
+    "name": "v0.10.3",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.10.3",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.10.3",
+    "commit": {
+      "sha": "1eacf5367d470120efde6c6d3b35ad996a666514",
+      "url": "https://api.github.com/repos/usememos/memos/commits/1eacf5367d470120efde6c6d3b35ad996a666514"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMTAuMw"
+  },
+  {
+    "name": "v0.10.2",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.10.2",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.10.2",
+    "commit": {
+      "sha": "82f61f2a0e0be2b07a280836b1f10c5beb18c3a8",
+      "url": "https://api.github.com/repos/usememos/memos/commits/82f61f2a0e0be2b07a280836b1f10c5beb18c3a8"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMTAuMg"
+  },
+  {
+    "name": "v0.10.1",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.10.1",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.10.1",
+    "commit": {
+      "sha": "da5178da447f7e5ce5cc402a8cff901f730f75e2",
+      "url": "https://api.github.com/repos/usememos/memos/commits/da5178da447f7e5ce5cc402a8cff901f730f75e2"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMTAuMQ"
+  },
+  {
+    "name": "v0.10.0",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.10.0",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.10.0",
+    "commit": {
+      "sha": "936927f5bce2e6ffb96445871e6177a095bfd4ed",
+      "url": "https://api.github.com/repos/usememos/memos/commits/936927f5bce2e6ffb96445871e6177a095bfd4ed"
+    },
+    "node_id": "REF_kwDOGgFgVLFyZWZzL3RhZ3MvdjAuMTAuMA"
+  },
+  {
+    "name": "v0.9.1",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.9.1",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.9.1",
+    "commit": {
+      "sha": "24b21aa9d75d8792d195cc127583c096f3114765",
+      "url": "https://api.github.com/repos/usememos/memos/commits/24b21aa9d75d8792d195cc127583c096f3114765"
+    },
+    "node_id": "REF_kwDOGgFgVLByZWZzL3RhZ3MvdjAuOS4x"
+  },
+  {
+    "name": "v0.9.0",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.9.0",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.9.0",
+    "commit": {
+      "sha": "c0cb01b5279fcdca7810ba932aa57d9f55a9e946",
+      "url": "https://api.github.com/repos/usememos/memos/commits/c0cb01b5279fcdca7810ba932aa57d9f55a9e946"
+    },
+    "node_id": "REF_kwDOGgFgVLByZWZzL3RhZ3MvdjAuOS4w"
+  },
+  {
+    "name": "v0.8.3",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.8.3",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.8.3",
+    "commit": {
+      "sha": "7ec22482c16bbcacfbfe369c216c022623601723",
+      "url": "https://api.github.com/repos/usememos/memos/commits/7ec22482c16bbcacfbfe369c216c022623601723"
+    },
+    "node_id": "REF_kwDOGgFgVLByZWZzL3RhZ3MvdjAuOC4z"
+  },
+  {
+    "name": "v0.8.2",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.8.2",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.8.2",
+    "commit": {
+      "sha": "dd6e2337e6ba6665adf9a27672fa8352594ee1a1",
+      "url": "https://api.github.com/repos/usememos/memos/commits/dd6e2337e6ba6665adf9a27672fa8352594ee1a1"
+    },
+    "node_id": "REF_kwDOGgFgVLByZWZzL3RhZ3MvdjAuOC4y"
+  },
+  {
+    "name": "v0.8.1",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.8.1",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.8.1",
+    "commit": {
+      "sha": "e3d76193b909ee09e6fa88a9c7cdd55b852ba4c5",
+      "url": "https://api.github.com/repos/usememos/memos/commits/e3d76193b909ee09e6fa88a9c7cdd55b852ba4c5"
+    },
+    "node_id": "REF_kwDOGgFgVLByZWZzL3RhZ3MvdjAuOC4x"
+  },
+  {
+    "name": "v0.8.0",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.8.0",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.8.0",
+    "commit": {
+      "sha": "b511a7b634e9b742a9885c249e65c2b20b3d07e2",
+      "url": "https://api.github.com/repos/usememos/memos/commits/b511a7b634e9b742a9885c249e65c2b20b3d07e2"
+    },
+    "node_id": "REF_kwDOGgFgVLByZWZzL3RhZ3MvdjAuOC4w"
+  },
+  {
+    "name": "v0.7.3",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.7.3",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.7.3",
+    "commit": {
+      "sha": "a2831b37c4574deb29624bb22bed10a3434187e9",
+      "url": "https://api.github.com/repos/usememos/memos/commits/a2831b37c4574deb29624bb22bed10a3434187e9"
+    },
+    "node_id": "REF_kwDOGgFgVLByZWZzL3RhZ3MvdjAuNy4z"
+  },
+  {
+    "name": "v0.7.2",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.7.2",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.7.2",
+    "commit": {
+      "sha": "fe05e6a464a158c93c4ace12499106cef693a08e",
+      "url": "https://api.github.com/repos/usememos/memos/commits/fe05e6a464a158c93c4ace12499106cef693a08e"
+    },
+    "node_id": "REF_kwDOGgFgVLByZWZzL3RhZ3MvdjAuNy4y"
+  },
+  {
+    "name": "v0.7.1",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.7.1",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.7.1",
+    "commit": {
+      "sha": "0d6281ef6b01fabb61d8756cf054891e6a5b064b",
+      "url": "https://api.github.com/repos/usememos/memos/commits/0d6281ef6b01fabb61d8756cf054891e6a5b064b"
+    },
+    "node_id": "REF_kwDOGgFgVLByZWZzL3RhZ3MvdjAuNy4x"
+  },
+  {
+    "name": "v0.7.0",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.7.0",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.7.0",
+    "commit": {
+      "sha": "8fb59bbfb972938173e4c286998760df9fc99002",
+      "url": "https://api.github.com/repos/usememos/memos/commits/8fb59bbfb972938173e4c286998760df9fc99002"
+    },
+    "node_id": "REF_kwDOGgFgVLByZWZzL3RhZ3MvdjAuNy4w"
+  },
+  {
+    "name": "v0.6.1",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.6.1",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.6.1",
+    "commit": {
+      "sha": "f09bb2689c04a107feb71678812716832565b5b3",
+      "url": "https://api.github.com/repos/usememos/memos/commits/f09bb2689c04a107feb71678812716832565b5b3"
+    },
+    "node_id": "REF_kwDOGgFgVLByZWZzL3RhZ3MvdjAuNi4x"
+  },
+  {
+    "name": "v0.6.0",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.6.0",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.6.0",
+    "commit": {
+      "sha": "d670adc11f2ae565d568ceb5cafb5c14828bfc51",
+      "url": "https://api.github.com/repos/usememos/memos/commits/d670adc11f2ae565d568ceb5cafb5c14828bfc51"
+    },
+    "node_id": "REF_kwDOGgFgVLByZWZzL3RhZ3MvdjAuNi4w"
+  },
+  {
+    "name": "v0.5.0",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.5.0",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.5.0",
+    "commit": {
+      "sha": "4477f47c2507c8205dab5b6a996ccae1c1278d3c",
+      "url": "https://api.github.com/repos/usememos/memos/commits/4477f47c2507c8205dab5b6a996ccae1c1278d3c"
+    },
+    "node_id": "REF_kwDOGgFgVLByZWZzL3RhZ3MvdjAuNS4w"
+  },
+  {
+    "name": "v0.4.5",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.4.5",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.4.5",
+    "commit": {
+      "sha": "e171fbc5b9ff8332068dbe53cfb3c19cd17de2e5",
+      "url": "https://api.github.com/repos/usememos/memos/commits/e171fbc5b9ff8332068dbe53cfb3c19cd17de2e5"
+    },
+    "node_id": "REF_kwDOGgFgVLByZWZzL3RhZ3MvdjAuNC41"
+  },
+  {
+    "name": "v0.4.4",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.4.4",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.4.4",
+    "commit": {
+      "sha": "77d8e88351c6dd0665a541bdc7e7daf34a84139c",
+      "url": "https://api.github.com/repos/usememos/memos/commits/77d8e88351c6dd0665a541bdc7e7daf34a84139c"
+    },
+    "node_id": "REF_kwDOGgFgVLByZWZzL3RhZ3MvdjAuNC40"
+  },
+  {
+    "name": "v0.4.3",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.4.3",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.4.3",
+    "commit": {
+      "sha": "b8a7df21f2a01f9c603d075b0590ed07ce37b221",
+      "url": "https://api.github.com/repos/usememos/memos/commits/b8a7df21f2a01f9c603d075b0590ed07ce37b221"
+    },
+    "node_id": "REF_kwDOGgFgVLByZWZzL3RhZ3MvdjAuNC4z"
+  },
+  {
+    "name": "v0.4.2",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.4.2",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.4.2",
+    "commit": {
+      "sha": "12a48ae2db053683faa7d2e9d2cb2aefcced937b",
+      "url": "https://api.github.com/repos/usememos/memos/commits/12a48ae2db053683faa7d2e9d2cb2aefcced937b"
+    },
+    "node_id": "REF_kwDOGgFgVLByZWZzL3RhZ3MvdjAuNC4y"
+  },
+  {
+    "name": "v0.4.1",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.4.1",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.4.1",
+    "commit": {
+      "sha": "75d622f4a2b9664a7ff8305119e00406e56fed43",
+      "url": "https://api.github.com/repos/usememos/memos/commits/75d622f4a2b9664a7ff8305119e00406e56fed43"
+    },
+    "node_id": "REF_kwDOGgFgVLByZWZzL3RhZ3MvdjAuNC4x"
+  },
+  {
+    "name": "v0.4.0",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.4.0",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.4.0",
+    "commit": {
+      "sha": "734d5f3aed2ba6d6f07affdcf5f5e2a2ddc3f654",
+      "url": "https://api.github.com/repos/usememos/memos/commits/734d5f3aed2ba6d6f07affdcf5f5e2a2ddc3f654"
+    },
+    "node_id": "REF_kwDOGgFgVLByZWZzL3RhZ3MvdjAuNC4w"
+  },
+  {
+    "name": "v0.3.1",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.3.1",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.3.1",
+    "commit": {
+      "sha": "9c084b247fd646ecfc2553e88a1a7323f07ef681",
+      "url": "https://api.github.com/repos/usememos/memos/commits/9c084b247fd646ecfc2553e88a1a7323f07ef681"
+    },
+    "node_id": "REF_kwDOGgFgVLByZWZzL3RhZ3MvdjAuMy4x"
+  },
+  {
+    "name": "v0.3.0",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.3.0",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.3.0",
+    "commit": {
+      "sha": "a24083c47f80f31ad37c2d1636aecbdc6caf2528",
+      "url": "https://api.github.com/repos/usememos/memos/commits/a24083c47f80f31ad37c2d1636aecbdc6caf2528"
+    },
+    "node_id": "REF_kwDOGgFgVLByZWZzL3RhZ3MvdjAuMy4w"
+  },
+  {
+    "name": "v0.2.2",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.2.2",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.2.2",
+    "commit": {
+      "sha": "eea826dd5cb6719dabd101a385627386ea5eba32",
+      "url": "https://api.github.com/repos/usememos/memos/commits/eea826dd5cb6719dabd101a385627386ea5eba32"
+    },
+    "node_id": "REF_kwDOGgFgVLByZWZzL3RhZ3MvdjAuMi4y"
+  },
+  {
+    "name": "v0.2.1",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.2.1",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.2.1",
+    "commit": {
+      "sha": "9c479d5e56c66dc2f388ea545b6ab2e563d6e9b5",
+      "url": "https://api.github.com/repos/usememos/memos/commits/9c479d5e56c66dc2f388ea545b6ab2e563d6e9b5"
+    },
+    "node_id": "REF_kwDOGgFgVLByZWZzL3RhZ3MvdjAuMi4x"
+  },
+  {
+    "name": "v0.2.0",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.2.0",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.2.0",
+    "commit": {
+      "sha": "71eabb31abff04de2baf420795e3270ff801100e",
+      "url": "https://api.github.com/repos/usememos/memos/commits/71eabb31abff04de2baf420795e3270ff801100e"
+    },
+    "node_id": "REF_kwDOGgFgVLByZWZzL3RhZ3MvdjAuMi4w"
+  },
+  {
+    "name": "v0.1.3",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.1.3",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.1.3",
+    "commit": {
+      "sha": "565fe0cc567c02deb59fc04830df707ea7476d52",
+      "url": "https://api.github.com/repos/usememos/memos/commits/565fe0cc567c02deb59fc04830df707ea7476d52"
+    },
+    "node_id": "REF_kwDOGgFgVLByZWZzL3RhZ3MvdjAuMS4z"
+  },
+  {
+    "name": "v0.1.2",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.1.2",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.1.2",
+    "commit": {
+      "sha": "4871ebf24e7e8cdb5eca80c6ede08253d7c84a41",
+      "url": "https://api.github.com/repos/usememos/memos/commits/4871ebf24e7e8cdb5eca80c6ede08253d7c84a41"
+    },
+    "node_id": "REF_kwDOGgFgVLByZWZzL3RhZ3MvdjAuMS4y"
+  },
+  {
+    "name": "v0.1.1",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.1.1",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.1.1",
+    "commit": {
+      "sha": "0e9d62b5eb225b74e8966b2146bb8cdc1564f4ae",
+      "url": "https://api.github.com/repos/usememos/memos/commits/0e9d62b5eb225b74e8966b2146bb8cdc1564f4ae"
+    },
+    "node_id": "REF_kwDOGgFgVLByZWZzL3RhZ3MvdjAuMS4x"
+  },
+  {
+    "name": "v0.1.0",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.1.0",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.1.0",
+    "commit": {
+      "sha": "8887eecf076ac9b46618c8f1fcb64e3bd96e48d0",
+      "url": "https://api.github.com/repos/usememos/memos/commits/8887eecf076ac9b46618c8f1fcb64e3bd96e48d0"
+    },
+    "node_id": "REF_kwDOGgFgVLByZWZzL3RhZ3MvdjAuMS4w"
+  },
+  {
+    "name": "v0.0.1",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/v0.0.1",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/v0.0.1",
+    "commit": {
+      "sha": "685bbc7d259c69d41d9a68e6036602cb9a97f50d",
+      "url": "https://api.github.com/repos/usememos/memos/commits/685bbc7d259c69d41d9a68e6036602cb9a97f50d"
+    },
+    "node_id": "REF_kwDOGgFgVLByZWZzL3RhZ3MvdjAuMC4x"
+  },
+  {
+    "name": "26.12.0-rc.1",
+    "zipball_url": "https://api.github.com/repos/usememos/memos/zipball/refs/tags/26.12.0-rc.1",
+    "tarball_url": "https://api.github.com/repos/usememos/memos/tarball/refs/tags/26.12.0-rc.1",
+    "commit": {
+      "sha": "a05e7cc30210d53e2f3ad483ab74736ddc601ee8",
+      "url": "https://api.github.com/repos/usememos/memos/commits/a05e7cc30210d53e2f3ad483ab74736ddc601ee8"
+    },
+    "node_id": "REF_kwDOGgFgVLZyZWZzL3RhZ3MvMjYuMTIuMC1yYy4x"
+  }
+]

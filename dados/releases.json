@@ -1,0 +1,1406 @@
+{
+ "releases": [
+  {
+   "tag": "26.12.0-rc.1",
+   "nome": "26.12.0-rc.1",
+   "published_at": "2026-12-02T13:07:24Z",
+   "created_at": "2026-12-02T12:34:19Z",
+   "prerelease": true,
+   "html_url": "https://github.com/usememos/memos/releases/tag/26.12.0-rc.1",
+   "target": "main",
+   "corpo_inicio": "Memos 26.12.0-rc.1 adds offline mode and AI search, which finds memos by meaning. AI provider setup, the editor on Android, link previews, and translations also improve.\n\nPlease try this candidate and report regressions in [issues](https://github.com/usememos/memos/issues).\n\n### What's new\n"
+  },
+  {
+   "tag": "26.11.3",
+   "nome": "26.11.3",
+   "published_at": "2026-11-28T05:54:50Z",
+   "created_at": "2026-11-28T05:30:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/26.11.3",
+   "target": "main",
+   "corpo_inicio": "Memos 26.11.3 adds AI tag suggestions, gives each Space one shared timeline, and opens memo actions on right-click. AI provider setup, the calendar, snippets, and SSO sign-in also improve.\n\n## Highlights\n\n* **Tag suggestions:** With a text generation provider configured, Suggest tags with AI in the composer proposes tags for a draft and prefers the tags you already use. ([tag suggestions](https://github.com/usememos/memos/commit/63971da132eeab0a2c5975e092d95c066a28dbe3))\n* **Spaces:** A Space has one timeline that shows every member's readable memos, newest first. A memo written in a Space starts with the Space audience and a comment starts with its parent's audience, so members see each oth"
+  },
+  {
+   "tag": "26.11.2",
+   "nome": "26.11.2",
+   "published_at": "2026-11-22T09:22:22Z",
+   "created_at": "2026-11-22T09:02:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/26.11.2",
+   "target": "main",
+   "corpo_inicio": "Memos 26.11.2 shows comments alongside memos in lists, lets you reorder saved Views, and adds a full-width timeline. Calendar navigation, MariaDB compatibility, and editor reliability also improve.\n\n## Highlights\n\n* **Comments in lists:** Turn on Include comments in Settings > Preferences > This device to show comments beside memos in every memo list. A comment in a list names its parent memo on a strip above its card. ([comments as memos](https://github.com/usememos/memos/commit/8b61d2e9d626eae7483731513beac5ed383fc39d))\n* **Timeline width:** A Full width option in the timeline display menu lets memos use the whole timeline instead of a centered column. ([#6557](https://github.com/usememos/"
+  },
+  {
+   "tag": "26.11.1",
+   "nome": "26.11.1",
+   "published_at": "2026-11-16T01:12:25Z",
+   "created_at": "2026-11-16T01:01:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/26.11.1",
+   "target": "main",
+   "corpo_inicio": "Memos 26.11.1 adds Markup for drawings and image annotations, a full emoji reaction picker, and a refreshed interface. Attachment browsing, editing reliability, and sign-in forms also improve.\n\n## Highlights\n\n* **Markup:** Sketch in a memo or annotate an image while keeping the original. Drawings save as ordinary PNG attachments with their editable scene embedded, and reopening them preserves the view when switching between viewing and editing. ([#6533](https://github.com/usememos/memos/pull/6533), [image annotation](https://github.com/usememos/memos/commit/bbd0d35a251a9df4f449c86f95dc3430d766991f))\n* **Attachments:** The composer and saved memo use the same gallery and file-row layout. Reor"
+  },
+  {
+   "tag": "26.11.0",
+   "nome": "26.11.0",
+   "published_at": "2026-11-01T14:04:41Z",
+   "created_at": "2026-11-01T13:48:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/26.11.0",
+   "target": "main",
+   "corpo_inicio": "Memos 26.11.0 fixes typing Japanese and Korean in Safari and makes attachment failures visible instead of opaque. The server cache and upgrades from v0.31 deployment files are also more reliable.\n\n## Fixes and polish\n\n* **Editor:** Typing Japanese or Korean in Safari no longer selects the first word of a new line while the input method is composing. ([editor 26.11.0](https://github.com/usememos/memos/commit/c2f1699e031602fb5fcd8bad314120301e5f8009), [#6517](https://github.com/usememos/memos/issues/6517))\n* **Attachments:** When an attachment cannot be read, the server answers with a JSON error instead of labelling it as the file's own type, so a PDF that fails to load no longer reaches the b"
+  },
+  {
+   "tag": "26.10.0",
+   "nome": "26.10.0",
+   "published_at": "2026-10-31T15:26:12Z",
+   "created_at": "2026-10-31T15:13:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/26.10.0",
+   "target": "main",
+   "corpo_inicio": "Memos 26.10.0 adds a rich editor that shows a memo as it will look while you write, per-user usage limits, and declarative configuration for operators. Browsing, Markdown rendering, sign-in, security, and the server improve throughout, and releases now use calendar versions.\n\n## Highlights\n\n* **Editor:** Memos opens in a rich editor by default: text looks the way the saved memo will, with a toolbar over selected text, a slash menu, and Markdown shortcuts. Markdown mode in the ＋ menu keeps the raw text, now saved to your account under Settings › Editor; focus mode opens a narrower sheet with larger text. ([#6466](https://github.com/usememos/memos/pull/6466), [#6481](https://github.com/usememo"
+  },
+  {
+   "tag": "26.10.0-rc.2",
+   "nome": "26.10.0-rc.2",
+   "published_at": "2026-10-27T00:25:10Z",
+   "created_at": "2026-10-26T14:12:18Z",
+   "prerelease": true,
+   "html_url": "https://github.com/usememos/memos/releases/tag/26.10.0-rc.2",
+   "target": "main",
+   "corpo_inicio": "Memos 26.10.0-rc.2 brings a new editor that writes and reads memos the same way, per-user usage limits, and calendar versioning. Sign-in, browsing, Markdown rendering, and the server improve throughout.\n\n### What's new\n\n* **Editor:** Writing and reading share one block editor, so a memo looks the same while you type and after you save. Format with the toolbar over selected text, the slash menu, or Markdown shortcuts. Markdown mode in the ＋ menu edits the raw text and is remembered per device; focus mode opens a narrower sheet with larger text. ([#6466](https://github.com/usememos/memos/pull/6466), [#6481](https://github.com/usememos/memos/pull/6481), [Markdown mode](https://github.com/usemem"
+  },
+  {
+   "tag": "26.10-rc.1",
+   "nome": "26.10-rc.1",
+   "published_at": "2026-10-09T14:49:15Z",
+   "created_at": "2026-10-09T14:31:58Z",
+   "prerelease": true,
+   "html_url": "https://github.com/usememos/memos/releases/tag/26.10-rc.1",
+   "target": "main",
+   "corpo_inicio": "Memos 26.10-rc.1 adds contextual editor suggestions, transcription for existing audio attachments, and a unified way to browse by creator and Space. Markdown, Calendar and Map views, image previews, and navigation receive improvements throughout the app.\n\n### What's new\n\n* **Editor suggestions:** New memo drafts offer tags, checklist formatting, and visibility choices based on the current filters or selected View. Suggestions are optional and disappear once fulfilled. ([#6367](https://github.com/usememos/memos/pull/6367))\n* **Audio transcription:** Transcribe an existing audio attachment from the memo editor using the configured transcription provider. The transcript is inserted into the dra"
+  },
+  {
+   "tag": "v0.31.0",
+   "nome": "v0.31.0",
+   "published_at": "2026-09-19T16:50:57Z",
+   "created_at": "2026-09-19T16:50:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.31.0",
+   "target": "2b2192d4e153bd04f1d325b60fd880cf00d68b01",
+   "corpo_inicio": "Memos 0.31 adds Spaces for collaboration, Calendar and Map views for browsing your notes, and tools to move your memos between instances. Writing, search, attachments, and navigation also receive improvements throughout the app.\n\n## Highlights\n\n* **Spaces:** Organize memos in shared Spaces, invite people through their inbox, move memos between Spaces, and choose custom icons or emoji. Space-only visibility limits a memo's audience to active Space members, with the administrator access described below. ([#6228](https://github.com/usememos/memos/pull/6228), [#6266](https://github.com/usememos/memos/pull/6266), [#6285](https://github.com/usememos/memos/pull/6285), [#6287](https://github.com/use"
+  },
+  {
+   "tag": "v0.31.0-rc.2",
+   "nome": "v0.31.0-rc.2",
+   "published_at": "2026-09-15T01:12:02Z",
+   "created_at": "2026-09-15T01:11:47Z",
+   "prerelease": true,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.31.0-rc.2",
+   "target": "80c0c3b46ecd849b3781bba60e7c353d3e2d916e",
+   "corpo_inicio": "### What's new\n\n* **Calendar:** Browse memos by month, open a day to read its entries, and add a memo for that date. ([#6277](https://github.com/usememos/memos/pull/6277))\n* **Map:** Explore memos with location data on a dedicated map page. ([bc89ec0](https://github.com/usememos/memos/commit/bc89ec00060623cff52eacbc2c3ca82038e5c924))\n* **Spaces:** Move memos between Spaces, receive invitations in your inbox, and choose custom icons or emoji. Switch Spaces without losing your current page or filters. ([#6285](https://github.com/usememos/memos/pull/6285), [#6266](https://github.com/usememos/memos/pull/6266), [#6287](https://github.com/usememos/memos/pull/6287))\n* **Views and search:** Personal"
+  },
+  {
+   "tag": "v0.31.0-rc.1",
+   "nome": "v0.31.0-rc.1",
+   "published_at": "2026-08-30T01:44:46Z",
+   "created_at": "2026-08-30T01:44:33Z",
+   "prerelease": true,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.31.0-rc.1",
+   "target": "80832c0ad19dcc52b2df9fc08a9e3e435d0b09fc",
+   "corpo_inicio": "## Summary\n\nMemos 0.31.0-rc.1 introduces first-class Spaces for collaboration while preserving individual memo ownership. It also brings a unified sidebar and global composer, inline attachment images and optional media metadata, Saved Views, richer link previews, and consistent tag and mention parsing.\n\nThis release candidate separates instance access policy from its public URL and strengthens attachment authorization, database upgrades, and live-update performance. Existing memos keep their identity, author, visibility, and relations and start as Unassigned rather than being placed into a generated default Space.\n"
+  },
+  {
+   "tag": "v0.30.0",
+   "nome": "v0.30.0",
+   "published_at": "2026-07-26T15:46:00Z",
+   "created_at": "2026-07-26T15:45:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.30.0",
+   "target": "2036c1ffc1b0a1e1fa6a473738c2a5ef520df67f",
+   "corpo_inicio": "Memos 0.30 refreshes how you capture, write, and browse your notes. It introduces the Memos Web Clipper, a rebuilt Markdown editor, richer memo detail views, flexible multi-column feeds, faster rendering, and stronger authentication and sharing boundaries.\n\n## Introducing Memos Web Clipper\n\nSave page details, selected text, and images directly to Memos from Chromium-based browsers and Firefox. The clipper converts links, lists, code, and tables to Markdown, uploads images as attachments, and lets you review and edit every clip before saving.\n"
+  },
+  {
+   "tag": "v0.30.0-rc.2",
+   "nome": "v0.30.0-rc.2",
+   "published_at": "2026-07-20T15:36:16Z",
+   "created_at": "2026-07-20T15:35:59Z",
+   "prerelease": true,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.30.0-rc.2",
+   "target": "41dd3d174059d78921326e6f9a9a0da53a777336",
+   "corpo_inicio": "### Introducing Memos Web Clipper\n\nSave pages, selected text, and images as Markdown directly to your Memos instance. Review and edit every clip before saving, choose its visibility, and customize the Markdown format to fit your workflow.\n\n[Install for Chrome](https://chromewebstore.google.com/detail/memos-web-clipper/nebaoebnljalfegiidibihhkebeiklbl) · [Install for Firefox](https://addons.mozilla.org/en-US/firefox/addon/memos-web-clipper/) · [Learn more](https://github.com/usememos/web-clipper)\n"
+  },
+  {
+   "tag": "v0.30.0-rc.1",
+   "nome": "v0.30.0-rc.1",
+   "published_at": "2026-07-14T16:20:04Z",
+   "created_at": "2026-07-14T16:19:47Z",
+   "prerelease": true,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.30.0-rc.1",
+   "target": "57d579a2a2a977a87cde8b53a7c10f030c9ca772",
+   "corpo_inicio": "### ⚠ BREAKING CHANGES\n\n* **Access control:** Instances without `--instance-url` (or `MEMOS_INSTANCE_URL`) now run in private mode. Anonymous visitors are sent to sign-in and anonymous API access is limited to setup, authentication, and shared-memo routes. Set the instance URL to retain the previous public behavior. ([d1cef7a](https://github.com/usememos/memos/commit/d1cef7a9ab23e8c93f76b2f32661c720c733536d))\n* **Filters:** `now()` has been replaced by the `now` timestamp variable, and time fields now use CEL timestamps. Update saved shortcuts to use expressions such as `created_ts >= now - duration(\"24h\")` or `timestamp(<epoch>)` instead of comparing time fields with bare epoch values. ([26"
+  },
+  {
+   "tag": "v0.29.1",
+   "nome": "v0.29.1",
+   "published_at": "2026-06-05T00:06:46Z",
+   "created_at": "2026-06-05T00:06:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.29.1",
+   "target": "5f194da7d3f71a428b437898cdfd073c66a3df38",
+   "corpo_inicio": "## Bug Fixes\n\n* Task list layout - Task item content now stays in one grid column, so multi-line task items keep their text aligned with the task body.\n* Link preview descriptions - Link previews now support standard `<meta name=\"description\">` tags, improving metadata cards for sites without Open Graph descriptions.\n* Mobile video posters - Video attachments now render poster thumbnails on mobile attachment views.\n"
+  },
+  {
+   "tag": "v0.29.0",
+   "nome": "v0.29.0",
+   "published_at": "2026-05-27T12:48:48Z",
+   "created_at": "2026-05-27T12:48:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.29.0",
+   "target": "f22c4bd5c2f5906a689041ecfba91852ec824263",
+   "corpo_inicio": "\n> This release adds richer link previews, notification email settings, shortcut and memo workflow improvements, and a set of security, media, and editor fixes. It also adds new instance statistics APIs and performance improvements for the initial screen.\n\n## New Features\n\n### Link Previews and Metadata"
+  },
+  {
+   "tag": "v0.28.0",
+   "nome": "v0.28.0",
+   "published_at": "2026-04-27T00:56:13Z",
+   "created_at": "2026-04-27T00:56:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.28.0",
+   "target": "9bf648ac911be4729283ef5e34f7f4c9bd86c97e",
+   "corpo_inicio": "## [0.28.0](https://github.com/usememos/memos/compare/v0.27.1...v0.28.0) (2026-04-27)\n\n> This release improves SSO account handling by linking external provider identities to local Memos users instead of treating provider identifiers as local usernames. It also refreshes account and SSO management, adds memo time display controls, and includes several authentication and editor fixes.\n\n## Breaking Change\n"
+  },
+  {
+   "tag": "v0.27.1",
+   "nome": "v0.27.1",
+   "published_at": "2026-04-19T05:17:22Z",
+   "created_at": "2026-04-19T05:17:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.27.1",
+   "target": "765a8c6e28a0b1e2a9bfab6b88d5847d1501e321",
+   "corpo_inicio": "## [0.27.1](https://github.com/usememos/memos/compare/v0.27.0...v0.27.1) (2026-04-19)\n\n\n### Bug Fixes\n\n* mixed-case user resource names ([#5853](https://github.com/usememos/memos/issues/5853)) ([01be01f](https://github.com/usememos/memos/commit/01be01f4b7676af41bdd1758b1e9b096aa922546))"
+  },
+  {
+   "tag": "v0.27.0",
+   "nome": "v0.27.0",
+   "published_at": "2026-04-18T20:03:07Z",
+   "created_at": "2026-04-18T20:02:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.27.0",
+   "target": "1fd6a2a385175399fb515d50d44bee4cda30b40c",
+   "corpo_inicio": "## [0.27.0](https://github.com/usememos/memos/compare/v0.26.2...v0.27.0) (2026-04-18)\n\n\n### Features\n\n* add --allow-private-webhooks flag to bypass SSRF protection ([#5694](https://github.com/usememos/memos/issues/5694)) ([cd5816c](https://github.com/usememos/memos/commit/cd5816c428931f56561f7d48b649a33858812539))"
+  },
+  {
+   "tag": "v0.27.0-rc.2",
+   "nome": "v0.27.0-rc.2",
+   "published_at": "2026-04-10T16:04:11Z",
+   "created_at": "2026-04-10T14:27:29Z",
+   "prerelease": true,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.27.0-rc.2",
+   "target": "main",
+   "corpo_inicio": "> [!IMPORTANT]\n> This release candidate includes changes to the database and API. Please back up your data before upgrading.\n\n## What's Changed\n\n* Memo mentions `@username` are now supported."
+  },
+  {
+   "tag": "v0.27.0-rc.1",
+   "nome": "v0.27.0-rc.1",
+   "published_at": "2026-03-31T00:42:15Z",
+   "created_at": "2026-03-31T00:34:36Z",
+   "prerelease": true,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.27.0-rc.1",
+   "target": "main",
+   "corpo_inicio": "> [!IMPORTANT]\n> This release candidate includes changes to the database and API. Please back up your data before upgrading.\n\n## What's Changed\n\n- Embedded MCP server for AI clients."
+  },
+  {
+   "tag": "v0.26.2",
+   "nome": "v0.26.2",
+   "published_at": "2026-02-23T13:28:34Z",
+   "created_at": "2026-02-23T12:10:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.26.2",
+   "target": "main",
+   "corpo_inicio": "## What's Changed\n\n- Fix spurious logout on page reload with expired access token\n- Fix explore page showing private tags and improve stats hook\n- Fix calendar navigation to use current page path (#5605)\n- Fix default memo visibility not being correctly applied (#5623)"
+  },
+  {
+   "tag": "v0.26.1",
+   "nome": "v0.26.1",
+   "published_at": "2026-02-08T13:53:38Z",
+   "created_at": "2026-02-08T13:37:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.26.1",
+   "target": "main",
+   "corpo_inicio": "## Bug Fixes\n\n* Avoid inbox crashes by gracefully handling deleted memos in the activity service. ([984d9b46](https://github.com/usememos/memos/commit/984d9b46))\n* Correctly parse environment variables that contain underscores. ([a69056a1](https://github.com/usememos/memos/commit/a69056a1))\n* Return gRPC-style errors consistently instead of Echo HTTP errors. ([d9dc5be2](https://github.com/usememos/memos/commit/d9dc5be2))\n* Fix video attachment handling. ([c4176b4e](https://github.com/usememos/memos/commit/c4176b4e))"
+  },
+  {
+   "tag": "v0.26.0",
+   "nome": "v0.26.0",
+   "published_at": "2026-01-31T15:28:09Z",
+   "created_at": "2026-01-31T15:08:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.26.0",
+   "target": "main",
+   "corpo_inicio": "## What's Changed\n\n### 🚀 Major Features\n\n- **Refresh Token Rotation with Sliding Window Sessions** - Enhanced authentication security by implementing refresh token rotation and sliding window session expiration for better session management\n"
+  },
+  {
+   "tag": "v0.25.3",
+   "nome": "v0.25.3",
+   "published_at": "2025-11-25T15:40:41Z",
+   "created_at": "2025-11-25T14:17:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.25.3",
+   "target": "main",
+   "corpo_inicio": "## What's Changed\n\n- The markdown parser/renderer now follows CommonMark and GFM specifications for better compatibility and consistency\n- feat: add Focus Mode for distraction-free writing - New writing mode that minimizes distractions for focused memo creation\n- feat: add ability to delete unused attachments (#5272) - Clean up unused attachments to save storage space\n- feat: standardize theme system with auto sync option (#5231) - Theme now syncs with system preferences automatically"
+  },
+  {
+   "tag": "v0.25.2",
+   "nome": "v0.25.2",
+   "published_at": "2025-10-24T12:30:04Z",
+   "created_at": "2025-10-24T00:15:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.25.2",
+   "target": "main",
+   "corpo_inicio": "## What's Changed\n\n- feat: automatic thumbnail generation for S3-stored images\n- feat: masonry layout with responsive columns\n- feat: system theme detection and automatic dark/light mode switching\n- feat: manual latitude/longitude input for location tagging (#5152)"
+  },
+  {
+   "tag": "v0.25.1",
+   "nome": "v0.25.1",
+   "published_at": "2025-09-15T14:57:30Z",
+   "created_at": "2025-09-10T13:05:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.25.1",
+   "target": "main",
+   "corpo_inicio": "## Changelog\n\n* 1f88e3e2d2866134fb15ca2e6db8ae87db16a039 chore: Docker hyperlink in README (#4887)\n* 931ddb7c1c94ffa7a8a37cc3d19fae6651de6064 chore: add a new LOG_STACKTRACES option (#4973)\n* c76ffb0fe4dc5edf0b1e71bca24620df7cdc0cc5 chore: adds a check to only query reactions when there are actual memos (#4984)\n* 1fcafd807eb5f54e5ee1bf152fc7970eb9122ed0 chore: enable memo comments by default"
+  },
+  {
+   "tag": "v0.25.0",
+   "nome": "v0.25.0",
+   "published_at": "2025-07-16T14:57:02Z",
+   "created_at": "2025-07-16T14:24:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.25.0",
+   "target": "main",
+   "corpo_inicio": "> [!IMPORTANT]  \n> The version includes changes to the database and API. Please be careful to upgrade, and it's recommended to backup your data first. Learn more in https://github.com/usememos/memos/compare/v0.24.4...v0.25.0.\n\n## What's Changed\n\n* feat: support user sessions with sliding window for improved security"
+  },
+  {
+   "tag": "v0.24.4",
+   "nome": "v0.24.4",
+   "published_at": "2025-06-02T02:49:05Z",
+   "created_at": "2025-06-02T02:20:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.24.4",
+   "target": "main",
+   "corpo_inicio": "## What's Changed\n\n* feat: automatically add a new table row in the editor when pressing enter by @dzervas in https://github.com/usememos/memos/pull/4706\n* feat: add infinite scrolling for memos by @liltrendi in https://github.com/usememos/memos/pull/4715\n* fix: make the save button disabled after a successful update by @dabeeduu in https://github.com/usememos/memos/pull/4721\n* fix(editor): Prevent race condition and ensure correct list continuation on Enter by @jonfk in https://github.com/usememos/memos/pull/4716"
+  },
+  {
+   "tag": "v0.24.3",
+   "nome": "v0.24.3",
+   "published_at": "2025-05-12T15:23:21Z",
+   "created_at": "2025-05-12T14:39:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.24.3",
+   "target": "main",
+   "corpo_inicio": "## Changelog\n* 070b3929427eb0efa2c5917af5ccbcc5a54df5bf chore: Czech locale update (#4685)\n* 0f965c6fe02fa5f8f994afa6db4be8455cf4b192 chore: add action cache\n* 75f5c4c0b28d8f84b0cc17f86374aa6198b84d99 chore: add deepwiki badge\n* 7e1368028b612f88bc6aad90cccd1b95a308397d chore: add dockerfile.demo\n* 18b9b9d18f55cd9dc7e4bed607a3d3bc601f200b chore: implement memo filter in list memo relations"
+  },
+  {
+   "tag": "v0.24.2",
+   "nome": "v0.24.2",
+   "published_at": "2025-03-23T04:01:50Z",
+   "created_at": "2025-03-23T03:32:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.24.2",
+   "target": "main",
+   "corpo_inicio": "## What's Changed\n* 6b042fe16eea42506190e761ff5b9a81308643f0 chore: always show full content when pinned\n* be18a7b77b2f7a3948d8c1df9b2867366c70af23 chore: update i18n for resource page (#4505)\n* e75ef0964d867fbe5a8acf85f35256f35ba5ba2f feat: implement grpc health service checking database connection (#4499)\n* c4f094d22b35b343dcf25ea3a18444677147d771 fix: BrandBanner to use NavLink (#4536)\n* 7b23bdcfcf2c2437e781468a68080ccdd6163ed4 fix: allow admins to uncheck disallow password if applicable (#4532)"
+  },
+  {
+   "tag": "v0.24.1",
+   "nome": "v0.24.1",
+   "published_at": "2025-03-13T14:08:30Z",
+   "created_at": "2025-03-13T12:38:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.24.1",
+   "target": "main",
+   "corpo_inicio": "\n![image](https://github.com/user-attachments/assets/0a8d95c4-4310-4396-89f3-a6fe070d3966)\n\n## Features\n\n* Polished homepage layout"
+  },
+  {
+   "tag": "v0.24.0",
+   "nome": "v0.24.0",
+   "published_at": "2025-02-05T13:34:09Z",
+   "created_at": "2025-02-05T12:56:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.24.0",
+   "target": "main",
+   "corpo_inicio": "> The version includes changes to the database and API. Please be careful to upgrade, and it's recommended to back up your data first. Learn more in https://github.com/usememos/memos/compare/v0.23.1...v0.24.0.\n\n**Shortcuts** have been introduced, allowing you to easily filter memos based on conditions like tags, visibility, and timestamps. Quickly create reusable filters with comparison, set, string, and logical operators, making it faster and more efficient to find the memos you need. For more details, check out the [documentation](https://www.usememos.com/docs/getting-started/shortcuts).\n\n## What's Changed\n"
+  },
+  {
+   "tag": "v0.23.1",
+   "nome": "v0.23.1",
+   "published_at": "2025-01-29T15:59:10Z",
+   "created_at": "2025-01-29T15:41:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.23.1",
+   "target": "main",
+   "corpo_inicio": "\n## What's Changed\n\n* fix: panic on arm v5-v6-v7 builds by @lincolnthalles in https://github.com/usememos/memos/pull/4204\n* fix: limit the size of the resource list viewer by @RoccoSmit in https://github.com/usememos/memos/pull/4210\n* chore: fix css location compatibility issues on Safari by @zjy4fun in https://github.com/usememos/memos/pull/4215"
+  },
+  {
+   "tag": "v0.23.0",
+   "nome": "v0.23.0",
+   "published_at": "2024-12-15T13:50:22Z",
+   "created_at": "2024-12-13T05:23:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.23.0",
+   "target": "main",
+   "corpo_inicio": "\n## What's Changed\n* fix: v0.22.5: start fail caused by incorrect migration file naming by @leo9800 in https://github.com/usememos/memos/pull/3873\n* chore: replace `unmatchedEmailAndPasswordError` with unmatchedUsernameAndPasswordError` by @haohanyang in https://github.com/usememos/memos/pull/3889\n* chore: use translations for calendar days by @RoccoSmit in https://github.com/usememos/memos/pull/3895\n* fix: update first day logic for months starting on Sunday by @RoccoSmit in https://github.com/usememos/memos/pull/3896"
+  },
+  {
+   "tag": "v0.23.0-rc.3",
+   "nome": "v0.23.0-rc.3",
+   "published_at": "2024-12-07T04:31:06Z",
+   "created_at": "2024-12-07T04:26:21Z",
+   "prerelease": true,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.23.0-rc.3",
+   "target": "main",
+   "corpo_inicio": "## Changelog\n\n* 2aa3795e501cb7940fb64ba63e9c82faf48c72a6 fix: search conditions affected by pull-to-refresh (#4159)\n"
+  },
+  {
+   "tag": "v0.23.0-rc.2",
+   "nome": "v0.23.0-rc.2",
+   "published_at": "2024-11-29T04:32:43Z",
+   "created_at": "2024-11-29T04:23:17Z",
+   "prerelease": true,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.23.0-rc.2",
+   "target": "main",
+   "corpo_inicio": "## Changelog\n* 97ef5a8871c94b282bb558e2d6b853a5f33dd115 chore: apply styles to the correct month (#4151)\n* a51e363c7ccbf5d8f36b84391469482e46230362 chore: fix truncation of webhook url to avoid disappearance of Trash Icon (#4145)\n* 9f2c1b25560487c7c067614098aa2e0773ce17b8 chore: tweak reaction_type column type for mysql\n* 3cbccde67e55640b285b415a7b1d14549125ca61 feat: add pull to refresh for PagedMemoList (#4128)\n* f00751a6e014e719ede7683132f597a7871e0ad1 feat: allow to remove done items (#4126)"
+  },
+  {
+   "tag": "v0.23.0-rc.1",
+   "nome": "v0.23.0-rc.1",
+   "published_at": "2024-11-13T00:35:32Z",
+   "created_at": "2024-11-12T15:23:14Z",
+   "prerelease": true,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.23.0-rc.1",
+   "target": "main",
+   "corpo_inicio": "## Changelog\n\n* 3786fb8db29c583093d4c6dd5a1ca12a5507f395 chore(dev): add code inspector plugin\n* 67c1a46346b7c8121ba4fda82c06f4ac4f056942 chore: remove html renderer sanitizes\n* ad50aec2db61348d4e6b69f024048447800a8339 chore: update activity calendar\n* f310207b9ab1c99bbc6fff18436d5753e3c35213 chore: update i18n Ukrainian (#4096)"
+  },
+  {
+   "tag": "v0.23.0-rc.0",
+   "nome": "v0.23.0-rc.0",
+   "published_at": "2024-11-02T12:17:38Z",
+   "created_at": "2024-11-02T12:00:00Z",
+   "prerelease": true,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.23.0-rc.0",
+   "target": "main",
+   "corpo_inicio": "## Upgrade overview\n⚠️ This release contains upgrade notes that deviate from the norm:\n\n* Requires database migrations;\n\nIf you're ready to upgrade, it's recommended to back up your data first."
+  },
+  {
+   "tag": "v0.22.5",
+   "nome": "v0.22.5",
+   "published_at": "2024-09-03T15:19:32Z",
+   "created_at": "2024-09-03T14:17:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.22.5",
+   "target": "main",
+   "corpo_inicio": "### Learn more about the detail changelog in **[Release v0.22.5](https://www.usememos.com/changelog/0-22-5)**.\n\n\n## Changelog\n* 26fa1726418d071388442a0741eb10b5f3885b40 chore(frontend): add order by time asc\n* f4d66753639b750e480a6bef09a97d19c738e47e chore: add enable memo comment setting"
+  },
+  {
+   "tag": "v0.22.4",
+   "nome": "v0.22.4",
+   "published_at": "2024-07-28T02:08:38Z",
+   "created_at": "2024-07-28T01:21:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.22.4",
+   "target": "main",
+   "corpo_inicio": "![image](https://github.com/user-attachments/assets/5dc061f1-7d3d-4f91-b6b9-7079b2e3aea9)\n\n## Enhancements\n\n* Added `password-auth` flag to control whether username and password login is enabled. https://github.com/usememos/memos/issues/3719\n* Support changing the date when editing memos. https://github.com/usememos/memos/issues/3709"
+  },
+  {
+   "tag": "v0.22.3",
+   "nome": "v0.22.3",
+   "published_at": "2024-07-17T15:35:58Z",
+   "created_at": "2024-07-17T15:16:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.22.3",
+   "target": "main",
+   "corpo_inicio": "## New Loaded\n\n* Support editing memos directly in the inline editor instead of a dialog.\n  \n  <img width=\"763\" alt=\"image\" src=\"https://github.com/user-attachments/assets/b767b18c-9067-44b9-b509-833c7ebb6652\">\n"
+  },
+  {
+   "tag": "v0.22.2",
+   "nome": "v0.22.2",
+   "published_at": "2024-06-09T15:14:49Z",
+   "created_at": "2024-06-09T11:22:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.22.2",
+   "target": "main",
+   "corpo_inicio": "\n## What's Changed\n\n* Supports display of unfinished todo records in statistics;\n  \n  <img width=\"248\" alt=\"image\" src=\"https://github.com/usememos/memos/assets/24653555/558ef34c-a323-439d-bfb5-882314baab76\">"
+  },
+  {
+   "tag": "v0.22.1",
+   "nome": "v0.22.1",
+   "published_at": "2024-06-01T16:26:29Z",
+   "created_at": "2024-06-01T15:46:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.22.1",
+   "target": "main",
+   "corpo_inicio": "## Enhancements\n\n* Support to quickly filter specified content: links, to-dos, codes\n\n  <img width=\"252\" alt=\"image\" src=\"https://github.com/usememos/memos/assets/24653555/a719c9f9-374a-4e4e-8c20-0d0e8161a01a\">\n  "
+  },
+  {
+   "tag": "v0.22.0",
+   "nome": "v0.22.0",
+   "published_at": "2024-05-18T15:53:18Z",
+   "created_at": "2024-05-17T23:52:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.22.0",
+   "target": "main",
+   "corpo_inicio": "## Upgrade overview\n\n⚠️ This release contains upgrade notes that deviate from the norm:\n\n* Requires database migrations;\n* Some settings(including resource storage) need to be reset on the UI;"
+  },
+  {
+   "tag": "v0.21.0",
+   "nome": "v0.21.0",
+   "published_at": "2024-04-09T13:54:28Z",
+   "created_at": "2024-04-09T13:23:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.21.0",
+   "target": "release/0.21.0",
+   "corpo_inicio": "## New Loaded\n\n* 🔗 Link preview;\n\n![image](https://github.com/usememos/memos/assets/24653555/af7cef2c-8d82-45c8-8075-82593c92ef52)\n"
+  },
+  {
+   "tag": "v0.20.1",
+   "nome": "v0.20.1",
+   "published_at": "2024-03-09T12:58:34Z",
+   "created_at": "2024-03-09T09:26:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.20.1",
+   "target": "release/0.20.1",
+   "corpo_inicio": "## What's Changed\n* fix: incorrectly checking whether registration is allowed in the login v1 api by @Cufoon in https://github.com/usememos/memos/pull/2998\n* fix: firefox/safari to redirect to /explore in HomeLayout by @zhzy0077 in https://github.com/usememos/memos/pull/3001\n* fix: telegram callback query handler dereferencing nil pointer if memo not found by @ericd23 in https://github.com/usememos/memos/pull/3003\n* fix: dark mode tag selection and suggestion by @xyl1t in https://github.com/usememos/memos/pull/3004\n* chore: fix typo in build script's if statement by @ayan0312 in https://github.com/usememos/memos/pull/3017"
+  },
+  {
+   "tag": "v0.20.0",
+   "nome": "v0.20.0",
+   "published_at": "2024-02-24T16:18:47Z",
+   "created_at": "2024-02-24T15:32:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.20.0",
+   "target": "release/0.20.0",
+   "corpo_inicio": "## New Loaded\n\n* Added reactions feature: allow to interact with content by expressing your sentiment through emoji icons.\n \n  <img width=\"321\" alt=\"image\" src=\"https://github.com/usememos/memos/assets/24653555/025a113b-41da-4af0-8774-b056287a5052\">\n* Introduced two new syntaxes: `Mermaid` and `Spoiler`. Learn more in https://www.usememos.com/docs/getting-started/content-syntax"
+  },
+  {
+   "tag": "v0.19.1",
+   "nome": "v0.19.1",
+   "published_at": "2024-02-03T15:02:03Z",
+   "created_at": "2024-02-03T14:03:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.19.1",
+   "target": "release/0.19.1",
+   "corpo_inicio": "## What's Changed\n* feat: pre-signed URL for S3 storage by @reddec in https://github.com/usememos/memos/pull/2855\n* fix: month grouping error in timeline page by @xwjdsh in https://github.com/usememos/memos/pull/2861\n* feat: export all user Memos as a .zip of Markdown files by @nalderto in https://github.com/usememos/memos/pull/2854\n* feat: add notice when sharing private links by @moehanabi in https://github.com/usememos/memos/pull/2809\n* fix: the same-storage check in the new `pre-sign` feature by @ertuil in https://github.com/usememos/memos/pull/2860"
+  },
+  {
+   "tag": "v0.19.0",
+   "nome": "v0.19.0",
+   "published_at": "2024-01-28T05:48:53Z",
+   "created_at": "2024-01-28T00:38:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.19.0",
+   "target": "release/0.19.0",
+   "corpo_inicio": "## Upgrade overview\n\n⚠️ This release contains upgrade notes that deviate from the norm:\n\n* Requires database migrations;\n* Use short UUIDs instead of auto-incrementing IDs for memo and resource in API and frontend;"
+  },
+  {
+   "tag": "v0.18.2",
+   "nome": "v0.18.2",
+   "published_at": "2024-01-18T10:46:04Z",
+   "created_at": "2024-01-18T08:18:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.18.2",
+   "target": "release/0.18.2",
+   "corpo_inicio": "## TL;DR\n\n1. **Enhanced UI and New Timeline Page**:\n    * Improved user interface, and a better dark mode;\n    * New timeline page for organized content exploration.\n2. **Upgraded Markdown Parser**:"
+  },
+  {
+   "tag": "v0.18.1",
+   "nome": "v0.18.1",
+   "published_at": "2023-12-15T14:14:59Z",
+   "created_at": "2023-12-15T13:46:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.18.1",
+   "target": "release/0.18.1",
+   "corpo_inicio": "## What's Changed\n\n* Introducing instance-level SEO(Search Engine Optimization), learn more in [Advanced Settings/SEO](https://www.usememos.com/docs/advanced-settings/seo);\n* Introducing our markdown parser for memo content. Already used in RSS rendering and will be used for frontend rendering in the future.\n* Fixed PostgreSQL related SQL statement issue;\n"
+  },
+  {
+   "tag": "v0.18.0",
+   "nome": "v0.18.0",
+   "published_at": "2023-12-10T14:20:16Z",
+   "created_at": "2023-12-10T07:49:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.18.0",
+   "target": "release/0.18.0",
+   "corpo_inicio": "## New Loaded\n\n* 🐘 **PostgreSQL** is supported, learn more in [Database Driver](https://www.usememos.com/docs/advanced-settings/database#using-postgresql);\n* 🪝 **Webhook** introduced, learn more in [Webhook](https://www.usememos.com/docs/advanced-settings/webhook).\n\n## What's Changed"
+  },
+  {
+   "tag": "v0.17.1",
+   "nome": "v0.17.1",
+   "published_at": "2023-11-19T13:37:10Z",
+   "created_at": "2023-11-19T03:01:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.17.1",
+   "target": "release/0.17.1",
+   "corpo_inicio": "\n## What's Changed\n\n* fix: data too large for mysql by @athurg in https://github.com/usememos/memos/pull/2470\n* feat: week from monday in heatmap for zh-Hans and ko by @athurg in https://github.com/usememos/memos/pull/2457\n* fix: auto fetch more by @wangzexi in https://github.com/usememos/memos/pull/2472"
+  },
+  {
+   "tag": "v0.17.0",
+   "nome": "v0.17.0",
+   "published_at": "2023-10-29T15:06:46Z",
+   "created_at": "2023-10-29T10:36:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.17.0",
+   "target": "release/0.17.0",
+   "corpo_inicio": "## What's Changed\n\n* New **[Documentation](https://www.usememos.com/docs)** and **[Blogs](https://www.usememos.com/blog)**;\n\n    <img width=\"949\" alt=\"image\" src=\"https://github.com/usememos/memos/assets/24653555/b2c7766f-017a-47eb-8034-dff0e3b0b87f\">\n"
+  },
+  {
+   "tag": "v0.16.1",
+   "nome": "v0.16.1",
+   "published_at": "2023-10-21T06:21:59Z",
+   "created_at": "2023-10-21T01:36:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.16.1",
+   "target": "release/0.16.1",
+   "corpo_inicio": "## What's Changed\n\n<img width=\"1050\" alt=\"image\" src=\"https://github.com/usememos/memos/assets/24653555/880fa9d1-d6a3-46d7-8339-1d49eeded69c\">\n\n* New timeline mode of Daily Review: view and create your daily ideas quickly;\n* Update and view references and backlinks;"
+  },
+  {
+   "tag": "v0.16.0",
+   "nome": "v0.16.0",
+   "published_at": "2023-10-05T17:35:22Z",
+   "created_at": "2023-10-05T16:34:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.16.0",
+   "target": "release/0.16.0",
+   "corpo_inicio": "## Upgrade overview\n\nThis release contains upgrade notes that deviate from the norm:\n\n⚠️ Requires database migrations: `memo_resource` and `shortcut` tables will be removed.\n"
+  },
+  {
+   "tag": "v0.15.2",
+   "nome": "v0.15.2",
+   "published_at": "2023-09-23T13:25:08Z",
+   "created_at": "2023-09-23T12:41:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.15.2",
+   "target": "release/0.15.2",
+   "corpo_inicio": "## What's Changed\n\n* Improved memo detail view;\n* Updated dark mode styles;\n* Auto-delete access tokens on logout;\n* Fixed failed to create access token with no expiration;"
+  },
+  {
+   "tag": "v0.15.1",
+   "nome": "v0.15.1",
+   "published_at": "2023-09-18T16:36:54Z",
+   "created_at": "2023-09-18T15:28:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.15.1",
+   "target": "release/0.15.1",
+   "corpo_inicio": "## What's Changed\n\n* Bug fixes and minor improvements;\n  \n  * If your profile page fails to load, please update your username. It should only contain letters, numbers, and dashes.\n"
+  },
+  {
+   "tag": "v0.15.0",
+   "nome": "v0.15.0",
+   "published_at": "2023-09-16T06:49:43Z",
+   "created_at": "2023-09-16T06:10:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.15.0",
+   "target": "release/0.15.0",
+   "corpo_inicio": "## Upgrade overview\n\nThis release contains upgrade notes that deviate from the norm:\n\n⚠️ Requires database migrations: `user.open_id` will be removed.\n"
+  },
+  {
+   "tag": "v0.14.4",
+   "nome": "v0.14.4",
+   "published_at": "2023-08-13T16:06:41Z",
+   "created_at": "2023-08-13T15:34:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.14.4",
+   "target": "release/0.14.4",
+   "corpo_inicio": "## TL;DR\n\n* Translation updates for some supported language;\n* Updated api v1 documentation; https://github.com/usememos/memos/blob/main/docs/api/v1.md\n* Some known bug fixes;\n"
+  },
+  {
+   "tag": "v0.14.3",
+   "nome": "v0.14.3",
+   "published_at": "2023-08-05T15:31:06Z",
+   "created_at": "2023-08-05T14:47:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.14.3",
+   "target": "release/0.14.3",
+   "corpo_inicio": "## TL;DR\n\n* 👋 **Removed shortcuts**. Shortcut was an experimental feature with flaws in its design, and had not been updated for a long time. We will improve search related logic and performance in upcoming versions, to gradually achieve the design goals of shortcut.\n* Added tag suggestions popup in memo editor; Thanks @maciej-ka\n* Improved the display style of images;\n* Fixed page crushed when rendering large amount of memos;"
+  },
+  {
+   "tag": "v0.14.2",
+   "nome": "v0.14.2",
+   "published_at": "2023-07-26T15:09:32Z",
+   "created_at": "2023-07-26T14:42:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.14.2",
+   "target": "release/0.14.2",
+   "corpo_inicio": "## TL;DR\n\n* Fixed rendering for multi-level tags;\n* Fixed filter memos by tag;\n\n## What's Changed"
+  },
+  {
+   "tag": "v0.14.1",
+   "nome": "v0.14.1",
+   "published_at": "2023-07-22T02:22:12Z",
+   "created_at": "2023-07-22T01:58:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.14.1",
+   "target": "release/0.14.1",
+   "corpo_inicio": "## TL;DR\n\n* New language translation supported: Hindi 🇮🇳 \n* Added backup interval configuration in UI\n* Fixed expired login session issue\n* Fixed occasional \"SQLite is locked\" error"
+  },
+  {
+   "tag": "v0.14.0",
+   "nome": "v0.14.0",
+   "published_at": "2023-07-16T06:20:48Z",
+   "created_at": "2023-07-16T05:48:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.14.0",
+   "target": "release/0.14.0",
+   "corpo_inicio": "## TL;DR\n\n* API breaking changes and optimization, see more in https://github.com/usememos/memos/tree/main/docs/api\n* Improved memo content format from telegram message https://github.com/usememos/memos/pull/1924\n* Supported auto backup data file https://github.com/usememos/memos/pull/1950\n* Updated some i18n translations"
+  },
+  {
+   "tag": "v0.13.2",
+   "nome": "v0.13.2",
+   "published_at": "2023-07-01T10:44:20Z",
+   "created_at": "2023-07-01T10:01:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.13.2",
+   "target": "release/0.13.2",
+   "corpo_inicio": "## What's Changed\n* fix: patch memo row status by @boojack in https://github.com/usememos/memos/pull/1755\n* feat: update korean localization by @nulta in https://github.com/usememos/memos/pull/1758\n* feat: display memo with updated ts by @boojack in https://github.com/usememos/memos/pull/1760\n* chore: order by updated ts in memo store by @boojack in https://github.com/usememos/memos/pull/1761\n* feat: add telegram proxy support by @athurg in https://github.com/usememos/memos/pull/1764"
+  },
+  {
+   "tag": "v0.13.1",
+   "nome": "v0.13.1",
+   "published_at": "2023-05-27T01:57:25Z",
+   "created_at": "2023-05-27T01:09:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.13.1",
+   "target": "release/0.13.1",
+   "corpo_inicio": "## What's Changed\n* Fix fail to open file while generate thumbnail by @athurg in https://github.com/usememos/memos/pull/1687\n* feat: get or generate thumbnail image by @boojack in https://github.com/usememos/memos/pull/1691\n* chore: add available generator amount flag by @boojack in https://github.com/usememos/memos/pull/1696\n* fix: patch memo visibility by @boojack in https://github.com/usememos/memos/pull/1695\n* fix: md without search icon by @CorrectRoadH in https://github.com/usememos/memos/pull/1699"
+  },
+  {
+   "tag": "v0.13.0",
+   "nome": "v0.13.0",
+   "published_at": "2023-05-20T02:53:34Z",
+   "created_at": "2023-05-20T02:16:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.13.0",
+   "target": "release/0.13.0",
+   "corpo_inicio": "## What's Changed\n* chore: update save button style by @boojack in https://github.com/usememos/memos/pull/1542\n* fix: the broken install docs link by @m3nu in https://github.com/usememos/memos/pull/1554\n* feat: hiding dialog using X button should remove class \"overflow-hidden\" by @deEshu2002 in https://github.com/usememos/memos/pull/1555\n* feat: server tests by @boojack in https://github.com/usememos/memos/pull/1556\n* chore: add enclosure to rss by @boojack in https://github.com/usememos/memos/pull/1559"
+  },
+  {
+   "tag": "v0.12.2",
+   "nome": "v0.12.2",
+   "published_at": "2023-04-16T03:24:30Z",
+   "created_at": "2023-04-16T02:55:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.12.2",
+   "target": "release/0.12.2",
+   "corpo_inicio": "## What's Changed\n* feat(ci): Add GHCR mirror and major/minor rolling tags by @gabe565 in https://github.com/usememos/memos/pull/1503\n* feat: update and refactor Korean translation data by @nulta in https://github.com/usememos/memos/pull/1505\n* feat: update Chinese translations in zh.json and zh-Hant.json using locale_updater.py by @Oaklight in https://github.com/usememos/memos/pull/1506\n* fix(ci): fix release builds not having any tags by @gabe565 in https://github.com/usememos/memos/pull/1507\n* chore: update docker image source by @boojack in https://github.com/usememos/memos/pull/1511"
+  },
+  {
+   "tag": "v0.12.1",
+   "nome": "v0.12.1",
+   "published_at": "2023-04-09T04:20:22Z",
+   "created_at": "2023-04-09T03:51:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.12.1",
+   "target": "release/0.12.1",
+   "corpo_inicio": "## What's Changed\n* fix: return external link directly by @boojack in https://github.com/usememos/memos/pull/1465\n* feat: allow instance moderators to post public via the API by @cubuzz in https://github.com/usememos/memos/pull/1464\n* fix: unexpected reset of the storage setting by @Zeng1998 in https://github.com/usememos/memos/pull/1475\n* chore: update import path by @boojack in https://github.com/usememos/memos/pull/1477\n* chore: update locale file structure by @boojack in https://github.com/usememos/memos/pull/1478"
+  },
+  {
+   "tag": "v0.12.0",
+   "nome": "v0.12.0",
+   "published_at": "2023-04-03T16:06:11Z",
+   "created_at": "2023-04-03T15:16:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.12.0",
+   "target": "release/0.12.0",
+   "corpo_inicio": "## What's Changed\n* chore: fix cover bg color by @boojack in https://github.com/usememos/memos/pull/1337\n* chore: rename http getter package by @boojack in https://github.com/usememos/memos/pull/1349\n* fix: expand btn display in front of menu by @Wujiao233 in https://github.com/usememos/memos/pull/1342\n* feat: update find resource with linked memo amount by @boojack in https://github.com/usememos/memos/pull/1354\n* chore: typo by @unliar in https://github.com/usememos/memos/pull/1355"
+  },
+  {
+   "tag": "v0.11.2",
+   "nome": "v0.11.2",
+   "published_at": "2023-03-11T05:48:31Z",
+   "created_at": "2023-03-11T05:20:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.11.2",
+   "target": "release/0.11.2",
+   "corpo_inicio": "## What's Changed\n* fix: s3 custom path by @boojack in https://github.com/usememos/memos/pull/1249\n* revert: Fix: Markdown hyperlinks with parenthesis take first closing parenthesis as final by @boojack in https://github.com/usememos/memos/pull/1251\n* chore: add heat map to sidebar by @boojack in https://github.com/usememos/memos/pull/1255\n* chore: update demo url by @boojack in https://github.com/usememos/memos/pull/1256\n* chore: update location store handler by @boojack in https://github.com/usememos/memos/pull/1273"
+  },
+  {
+   "tag": "v0.11.1",
+   "nome": "v0.11.1",
+   "published_at": "2023-03-04T11:14:59Z",
+   "created_at": "2023-03-04T10:49:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.11.1",
+   "target": "release/0.11.1",
+   "corpo_inicio": "## What's Changed\n* fix: function name typo by @jaywhen in https://github.com/usememos/memos/pull/1148\n* fix: find memo list order by @boojack in https://github.com/usememos/memos/pull/1149\n* fix: remove memo list api by @boojack in https://github.com/usememos/memos/pull/1151\n* chore: fix dispatch memo pinned by @boojack in https://github.com/usememos/memos/pull/1152\n* chore: update translations from Hosted Weblate by @weblate in https://github.com/usememos/memos/pull/1150"
+  },
+  {
+   "tag": "v0.11.0",
+   "nome": "v0.11.0",
+   "published_at": "2023-02-24T00:54:22Z",
+   "created_at": "2023-02-24T00:31:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.11.0",
+   "target": "release/0.11.0",
+   "corpo_inicio": "## What's Changed\n* fix: delete tag by @boojack in https://github.com/usememos/memos/pull/1062\n* chore: add text for Uffizzi Previews in README by @ShrutiC-git in https://github.com/usememos/memos/pull/1061\n* feat: update store cache by @boojack in https://github.com/usememos/memos/pull/1066\n* chore: update signup api by @boojack in https://github.com/usememos/memos/pull/1067\n* chore: update tags order by @boojack in https://github.com/usememos/memos/pull/1068"
+  },
+  {
+   "tag": "v0.10.3",
+   "nome": "v0.10.3",
+   "published_at": "2023-02-10T06:04:54Z",
+   "created_at": "2023-02-10T04:03:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.10.3",
+   "target": "release/0.10.3",
+   "corpo_inicio": "## What's Changed\n* chore: format SQL by @boojack in https://github.com/usememos/memos/pull/987\n* feat: support creating resource with external link by @boojack in https://github.com/usememos/memos/pull/988\n* chore: get resource blob optional by @boojack in https://github.com/usememos/memos/pull/991\n* chore: clean `package.json` by @boojack in https://github.com/usememos/memos/pull/993\n* feat: update Traditional Chinese translation  by @WY-WY-W in https://github.com/usememos/memos/pull/994"
+  },
+  {
+   "tag": "v0.10.2",
+   "nome": "v0.10.2",
+   "published_at": "2023-01-21T01:20:18Z",
+   "created_at": "2023-01-21T00:56:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.10.2",
+   "target": "release/0.10.2",
+   "corpo_inicio": "# 🎉 Happy Spring Festival 🎉\n\n## What's Changed\n* fix: delete tag api by @boojack in https://github.com/usememos/memos/pull/950\n* feat: update Spanish translation by @AmadeusGraves in https://github.com/usememos/memos/pull/954\n* feat: issue translator workflow by @jxpsert in https://github.com/usememos/memos/pull/956"
+  },
+  {
+   "tag": "v0.10.1",
+   "nome": "v0.10.1",
+   "published_at": "2023-01-14T04:32:38Z",
+   "created_at": "2023-01-14T04:08:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.10.1",
+   "target": "release/0.10.1",
+   "corpo_inicio": "## What's Changed\n* fix: missing creator id in shortcut cache by @hyoban in https://github.com/usememos/memos/pull/915\n* fix: version compare by @boojack in https://github.com/usememos/memos/pull/916\n* chore: fix renderer by @boojack in https://github.com/usememos/memos/pull/917\n* chore: remove escape by @boojack in https://github.com/usememos/memos/pull/918\n* fix: codeblock renderer by @boojack in https://github.com/usememos/memos/pull/924"
+  },
+  {
+   "tag": "v0.10.0",
+   "nome": "v0.10.0",
+   "published_at": "2023-01-07T05:09:32Z",
+   "created_at": "2023-01-07T04:46:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.10.0",
+   "target": "release/0.10.0",
+   "corpo_inicio": "\n<img width=\"650\" alt=\"image\" src=\"https://user-images.githubusercontent.com/24653555/211130341-39d5240a-c40d-4046-b513-f798e221df77.png\">\n\nSupports to generate embedded code for public memo.\n\n## What's Changed"
+  },
+  {
+   "tag": "v0.9.1",
+   "nome": "v0.9.1",
+   "published_at": "2022-12-31T08:18:31Z",
+   "created_at": "2022-12-31T07:40:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.9.1",
+   "target": "release/0.9.1",
+   "corpo_inicio": "* Fix lots of security issues 🛡️\n* Add Ukrainian and Russian languages 🤝\n* And Happy New Year 🎉\n\n## What's Changed\n* chore: remove secure flag by @boojack in https://github.com/usememos/memos/pull/848"
+  },
+  {
+   "tag": "v0.9.0",
+   "nome": "v0.9.0",
+   "published_at": "2022-12-23T14:44:34Z",
+   "created_at": "2022-12-23T14:27:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.9.0",
+   "target": "release/0.9.0",
+   "corpo_inicio": "## What's Changed\n* fix: watermark container width by @boojack in https://github.com/usememos/memos/pull/758\n* fix: memo list padding bottom by @boojack in https://github.com/usememos/memos/pull/759\n* fix: dialog close when draging from in to out by @hyoban in https://github.com/usememos/memos/pull/760\n* fix: heatmap popup showing after logging out by @m-gschwandtner in https://github.com/usememos/memos/pull/761\n* feat: editor enhancement by @Zeng1998 in https://github.com/usememos/memos/pull/763"
+  },
+  {
+   "tag": "v0.8.3",
+   "nome": "v0.8.3",
+   "published_at": "2022-12-16T15:37:25Z",
+   "created_at": "2022-12-16T15:12:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.8.3",
+   "target": "release/0.8.3",
+   "corpo_inicio": "## What's Changed\n* chore: remove lazy import component by @boojack in https://github.com/usememos/memos/pull/724\n* fix: set resource list in memo editor by @boojack in https://github.com/usememos/memos/pull/725\n* chore: remove ESC to close edit by @boojack in https://github.com/usememos/memos/pull/726\n* chore: upgrade vite by @boojack in https://github.com/usememos/memos/pull/728\n* feat: enable paste multiple resources by @Zeng1998 in https://github.com/usememos/memos/pull/729"
+  },
+  {
+   "tag": "v0.8.2",
+   "nome": "v0.8.2",
+   "published_at": "2022-12-10T05:44:11Z",
+   "created_at": "2022-12-10T05:23:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.8.2",
+   "target": "release/0.8.2",
+   "corpo_inicio": "## What's Changed\n* fix: generate sharing memo image by @boojack in https://github.com/usememos/memos/pull/663\n* chore: fix some typos of README by @Zeng1998 in https://github.com/usememos/memos/pull/666\n* chore: remove emoji picker by @boojack in https://github.com/usememos/memos/pull/667\n* feat: add swedish/svenska translation by @Mozzo1000 in https://github.com/usememos/memos/pull/668\n* chore: remove table syntax by @boojack in https://github.com/usememos/memos/pull/669"
+  },
+  {
+   "tag": "v0.8.1",
+   "nome": "v0.8.1",
+   "published_at": "2022-12-02T14:31:53Z",
+   "created_at": "2022-12-02T14:00:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.8.1",
+   "target": "release/0.8.1",
+   "corpo_inicio": "\n<img width=\"640\" alt=\"image\" src=\"https://user-images.githubusercontent.com/24653555/205315621-8809cad2-2905-4ad2-bf87-57e0e5627d4c.png\">\n\n## What's Changed\n* chore: disable metrics collector by @boojack in https://github.com/usememos/memos/pull/580\n* fix: get markdown image from backend by @Zeng1998 in https://github.com/usememos/memos/pull/581"
+  },
+  {
+   "tag": "v0.8.0",
+   "nome": "v0.8.0",
+   "published_at": "2022-11-25T15:51:44Z",
+   "created_at": "2022-11-25T14:34:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.8.0",
+   "target": "release/0.8.0",
+   "corpo_inicio": "## What's Changed\n* chore: update i18 for settings by @Zeng1998 in https://github.com/usememos/memos/pull/490\n* chore: update dependencies version by @boojack in https://github.com/usememos/memos/pull/491\n* feat: add crawler plugin by @boojack in https://github.com/usememos/memos/pull/492\n* chore: update db filesize access control by @boojack in https://github.com/usememos/memos/pull/493\n* fix: image scrollbar by @boojack in https://github.com/usememos/memos/pull/494"
+  },
+  {
+   "tag": "v0.7.3",
+   "nome": "v0.7.3",
+   "published_at": "2022-11-18T13:47:38Z",
+   "created_at": "2022-11-18T13:17:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.7.3",
+   "target": "release/0.7.3",
+   "corpo_inicio": "## What's Changed\n* fix: remove duplicate tag by @boojack in https://github.com/usememos/memos/pull/450\n* feat: update editor style by @boojack in https://github.com/usememos/memos/pull/454\n* chore: remove mobile editor style user setting by @boojack in https://github.com/usememos/memos/pull/455\n* chore: update editor style by @boojack in https://github.com/usememos/memos/pull/456\n* fix: image url extraction by @Zeng1998 in https://github.com/usememos/memos/pull/453"
+  },
+  {
+   "tag": "v0.7.2",
+   "nome": "v0.7.2",
+   "published_at": "2022-11-12T01:51:44Z",
+   "created_at": "2022-11-12T01:19:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.7.2",
+   "target": "release/0.7.2",
+   "corpo_inicio": "## What's Changed\n* fix: tag compressed by @YuJianghao in https://github.com/usememos/memos/pull/412\n* chore: allow skip version by @YuJianghao in https://github.com/usememos/memos/pull/411\n* chore: add icon by @Zeng1998 in https://github.com/usememos/memos/pull/414\n* fix: delete related resources by @Zeng1998 in https://github.com/usememos/memos/pull/415\n* chore: update translation by @Zeng1998 in https://github.com/usememos/memos/pull/417"
+  },
+  {
+   "tag": "v0.7.1",
+   "nome": "v0.7.1",
+   "published_at": "2022-11-04T12:54:18Z",
+   "created_at": "2022-11-04T12:28:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.7.1",
+   "target": "release/0.7.1",
+   "corpo_inicio": "## What's Changed\n* fix: missing column in resource table by @boojack in https://github.com/usememos/memos/pull/368\n* fix: resource table migration by @boojack in https://github.com/usememos/memos/pull/369\n* fix: get memo list order by @boojack in https://github.com/usememos/memos/pull/370\n* feat: unpin button in the corner by @boojack in https://github.com/usememos/memos/pull/374\n* chore: update readme by @boojack in https://github.com/usememos/memos/pull/375"
+  },
+  {
+   "tag": "v0.7.0",
+   "nome": "v0.7.0",
+   "published_at": "2022-10-29T10:39:03Z",
+   "created_at": "2022-10-29T10:18:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.7.0",
+   "target": "release/0.7.0",
+   "corpo_inicio": "## What's Changed\n* chore: update the translation by @Zeng1998 in https://github.com/usememos/memos/pull/333\n* feat: add some hotkeys by @Mahoo12138 in https://github.com/usememos/memos/pull/320\n* chore: update insert content in editor by @boojack in https://github.com/usememos/memos/pull/336\n* feat: rss support by @hyoban in https://github.com/usememos/memos/pull/343\n* feat: remove foreign key and triggers by @boojack in https://github.com/usememos/memos/pull/345"
+  },
+  {
+   "tag": "v0.6.1",
+   "nome": "v0.6.1",
+   "published_at": "2022-10-21T15:23:04Z",
+   "created_at": "2022-10-21T15:21:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.6.1",
+   "target": "release/0.6.1",
+   "corpo_inicio": "## What's Changed\n* feat: support markdown table by @hyoban in https://github.com/usememos/memos/pull/294\n* docs: docker compose tip by @hyoban in https://github.com/usememos/memos/pull/296\n* docs: update docker-compose tip by @hyoban in https://github.com/usememos/memos/pull/299\n* fix: blank line after table by @hyoban in https://github.com/usememos/memos/pull/298\n* fix: close button z-index in setting dialog by @boojack in https://github.com/usememos/memos/pull/303"
+  },
+  {
+   "tag": "v0.6.0",
+   "nome": "v0.6.0",
+   "published_at": "2022-10-14T15:47:20Z",
+   "created_at": "2022-10-14T15:25:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.6.0",
+   "target": "release/0.6.0",
+   "corpo_inicio": "\n<img width=\"416\" alt=\"image\" src=\"https://user-images.githubusercontent.com/24653555/195884812-8c05a184-a7cd-483a-8b65-7f857e95a268.png\">\n\n## What's Changed\n* fix: tag selector position by @boojack in https://github.com/usememos/memos/pull/259\n* feat: update marked parsers by @boojack in https://github.com/usememos/memos/pull/260"
+  },
+  {
+   "tag": "v0.5.0",
+   "nome": "v0.5.0",
+   "published_at": "2022-10-03T11:32:07Z",
+   "created_at": "2022-10-03T10:49:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.5.0",
+   "target": "release/0.5.0",
+   "corpo_inicio": "\n<img width=\"672\" alt=\"image\" src=\"https://user-images.githubusercontent.com/24653555/193566261-0439f982-7b48-4ae4-92d9-730aced28740.png\">\n\nSupport uploading any type of file into memos.\n\n## What's Changed"
+  },
+  {
+   "tag": "v0.4.5",
+   "nome": "v0.4.5",
+   "published_at": "2022-09-24T02:24:25Z",
+   "created_at": "2022-09-24T02:06:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.4.5",
+   "target": "release/0.4.5",
+   "corpo_inicio": "## What's Changed\n* feat: add emoji picker in editor by @f97 in https://github.com/usememos/memos/pull/221\n* chore: hide the searchbar of emoji picker by @boojack in https://github.com/usememos/memos/pull/222\n* chore: fix i18n vietnamese typos and update MemoCardDialog by @f97 in https://github.com/usememos/memos/pull/228\n* chore: add `vite-plugin-pwa` by @boojack in https://github.com/usememos/memos/pull/230\n* chore: update i18n for memo visibility by @boojack in https://github.com/usememos/memos/pull/233"
+  },
+  {
+   "tag": "v0.4.4",
+   "nome": "v0.4.4",
+   "published_at": "2022-09-16T17:03:19Z",
+   "created_at": "2022-09-16T16:42:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.4.4",
+   "target": "release/0.4.4",
+   "corpo_inicio": "\n<img width=\"960\" alt=\"image\" src=\"https://user-images.githubusercontent.com/24653555/190691333-35b1b7b0-eb1d-4b9b-9f33-41de6fed3b6f.png\">\n\nThanks @f97 for adding the Vietnamese locale and Emoji Picker. 💗\n\n## What's Changed"
+  },
+  {
+   "tag": "v0.4.3",
+   "nome": "v0.4.3",
+   "published_at": "2022-09-09T12:19:36Z",
+   "created_at": "2022-09-09T12:00:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.4.3",
+   "target": "release/v0.4.3",
+   "corpo_inicio": "\n<img width=\"1194\" alt=\"image\" src=\"https://user-images.githubusercontent.com/24653555/189345810-b3a61e00-6c6d-4718-9a92-e33d34ec272a.png\">\n\nAdd new page `/explore` for all public and protected (only when you are logged in) memos in the site.\n\n## What's Changed"
+  },
+  {
+   "tag": "v0.4.2",
+   "nome": "v0.4.2",
+   "published_at": "2022-09-02T12:37:29Z",
+   "created_at": "2022-09-02T12:20:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.4.2",
+   "target": "release/v0.4.2",
+   "corpo_inicio": "## What's Changed\n* chore: add `docker-compose` sample command into readme by @TheNexter in https://github.com/usememos/memos/pull/179\n* chore: add mobile style by @zburu in https://github.com/usememos/memos/pull/181\n* chore: add eslint check in action by @boojack in https://github.com/usememos/memos/pull/185\n* fix: create shortcut input by @boojack in https://github.com/usememos/memos/pull/186\n* fix: find latest migration history by @boojack in https://github.com/usememos/memos/pull/190"
+  },
+  {
+   "tag": "v0.4.1",
+   "nome": "v0.4.1",
+   "published_at": "2022-08-27T01:18:53Z",
+   "created_at": "2022-08-27T00:58:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.4.1",
+   "target": "main",
+   "corpo_inicio": "\n<img width=\"741\" alt=\"image\" src=\"https://user-images.githubusercontent.com/24653555/187008516-8aa8ee58-07af-4e8a-bcd7-45e8f7cac84c.png\">\n\nSet `mono` font style for editor.\n\n## What's Changed"
+  },
+  {
+   "tag": "v0.4.0",
+   "nome": "v0.4.0",
+   "published_at": "2022-08-20T04:06:43Z",
+   "created_at": "2022-08-20T03:48:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.4.0",
+   "target": "main",
+   "corpo_inicio": "\n* Support multiple languages: English and 中文;\n* Set the default memo visibility;\n\n## What's Changed\n* chore: update `i18nStore` by @lqwakeup in https://github.com/usememos/memos/pull/141"
+  },
+  {
+   "tag": "v0.3.1",
+   "nome": "v0.3.1",
+   "published_at": "2022-08-06T18:21:47Z",
+   "created_at": "2022-08-06T17:58:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.3.1",
+   "target": "release/v0.3.1",
+   "corpo_inicio": "## What's Changed\n* feat: add resource dialog;\n   \n   <img width=\"640\" alt=\"image\" src=\"https://user-images.githubusercontent.com/24653555/183260676-9b636ad4-c461-4ca4-8575-101a5ee3e45a.png\">\n\n* chore: update icons with `react-feather`;"
+  },
+  {
+   "tag": "v0.3.0",
+   "nome": "v0.3.0",
+   "published_at": "2022-07-29T13:09:40Z",
+   "created_at": "2022-07-29T12:37:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.3.0",
+   "target": "release/v0.3.0",
+   "corpo_inicio": "* Add a new visibility value `PROTECTED` to memo. So the `visibility` field is the same as [the access specifiers in C++](https://en.cppreference.com/w/cpp/language/access);\n\n  <img width=\"555\" alt=\"image\" src=\"https://user-images.githubusercontent.com/24653555/181764406-36755fc3-900b-48f9-a75c-dca59f32e149.png\">\n\n* Allow the host user to achieve/delete members;\n"
+  },
+  {
+   "tag": "v0.2.2",
+   "nome": "v0.2.2",
+   "published_at": "2022-07-22T15:52:23Z",
+   "created_at": "2022-07-22T15:42:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/usememos/memos/releases/tag/v0.2.2",
+   "target": "release/v0.2.2",
+   "corpo_inicio": "## What's Changed\n* feat: add relative time format for memo createdTs;\n* chore: update icons with fontawesome;\n* chore: update memo badge styles;\n* fix: generate html image in safari by @boojack in https://github.com/usememos/memos/pull/123\n"
+  }
+ ],
+ "tags": [
+  {
+   "name": "v0.31.0",
+   "sha": "2b2192d4e153bd04f1d325b60fd880cf00d68b01"
+  },
+  {
+   "name": "v0.31.0-rc.2",
+   "sha": "80c0c3b46ecd849b3781bba60e7c353d3e2d916e"
+  },
+  {
+   "name": "v0.31.0-rc.1",
+   "sha": "80832c0ad19dcc52b2df9fc08a9e3e435d0b09fc"
+  },
+  {
+   "name": "v0.30.0",
+   "sha": "2036c1ffc1b0a1e1fa6a473738c2a5ef520df67f"
+  },
+  {
+   "name": "v0.30.0-rc.2",
+   "sha": "41dd3d174059d78921326e6f9a9a0da53a777336"
+  },
+  {
+   "name": "v0.30.0-rc.1",
+   "sha": "57d579a2a2a977a87cde8b53a7c10f030c9ca772"
+  },
+  {
+   "name": "v0.29.1",
+   "sha": "5f194da7d3f71a428b437898cdfd073c66a3df38"
+  },
+  {
+   "name": "v0.29.0",
+   "sha": "f22c4bd5c2f5906a689041ecfba91852ec824263"
+  },
+  {
+   "name": "v0.28.0",
+   "sha": "9bf648ac911be4729283ef5e34f7f4c9bd86c97e"
+  },
+  {
+   "name": "v0.27.1",
+   "sha": "765a8c6e28a0b1e2a9bfab6b88d5847d1501e321"
+  },
+  {
+   "name": "v0.27.0",
+   "sha": "1fd6a2a385175399fb515d50d44bee4cda30b40c"
+  },
+  {
+   "name": "v0.27.0-rc.2",
+   "sha": "2523d966f4be7912987ef1e0bb882c000b8b4bca"
+  },
+  {
+   "name": "v0.27.0-rc.1",
+   "sha": "201c8a8ea96f506b52ce187528a8b8dc691f827b"
+  },
+  {
+   "name": "v0.26.2",
+   "sha": "71263736b017d9ae5e0ba326bd649dcc4fd7fdb2"
+  },
+  {
+   "name": "v0.26.1",
+   "sha": "b623162d37f87f9f174d8f6cd8e54c7034cfc789"
+  },
+  {
+   "name": "v0.26.0",
+   "sha": "1696c6c41428f98c06fcaf8838d43bcbf784c413"
+  },
+  {
+   "name": "v0.25.3",
+   "sha": "e17cd163c6c37726f8397c8f426d585b540c9562"
+  },
+  {
+   "name": "v0.25.2",
+   "sha": "0c0d2a629428ee72f9af074a3fa137ace256d904"
+  },
+  {
+   "name": "v0.25.1",
+   "sha": "c3d4f8e9d1f74eb29143f52bb0c2e5e9027c07e5"
+  },
+  {
+   "name": "v0.25.0",
+   "sha": "834f92f67c1bb434328c214006df2348f17af98c"
+  },
+  {
+   "name": "v0.24.4",
+   "sha": "d20362e722ae6efe682007e7eea377a4689e8484"
+  },
+  {
+   "name": "v0.24.3",
+   "sha": "fa1ad7dc72050b0875b729baf9988e369186c591"
+  },
+  {
+   "name": "v0.24.2",
+   "sha": "44df17aecca70f1a51b3be158c053e6e0d8da961"
+  },
+  {
+   "name": "v0.24.1",
+   "sha": "fc7dc58720992198e934a86e020b2187cfb301bd"
+  },
+  {
+   "name": "v0.24.0",
+   "sha": "79965864883f86609a9b5f98f8a121b8ab0c22d2"
+  },
+  {
+   "name": "v0.23.1",
+   "sha": "75fd4223bff4f4aa068a87ad76170098e688f5bd"
+  },
+  {
+   "name": "v0.23.0",
+   "sha": "ea394d89b27ec087dc005b17bba37ec1cb0e98cc"
+  },
+  {
+   "name": "v0.23.0-rc.3",
+   "sha": "cb569c99fdeb1bef6fb53e90346819b2ac1be97a"
+  },
+  {
+   "name": "v0.23.0-rc.2",
+   "sha": "009f4956ac21bb27180045d1ea224f728d23db9f"
+  },
+  {
+   "name": "v0.23.0-rc.1",
+   "sha": "f007185b8f4878d5168393941b35f42a27b7b82a"
+  },
+  {
+   "name": "v0.23.0-rc.0",
+   "sha": "f59daf839ba24389f0348f6786e1e68e53af56d2"
+  },
+  {
+   "name": "v0.22.5",
+   "sha": "9612c302c4e897057967112be37f1d4adc0c061c"
+  },
+  {
+   "name": "v0.22.4",
+   "sha": "a94855516611ae56ff2ca9db9816866c3d18ab11"
+  },
+  {
+   "name": "v0.22.3",
+   "sha": "fefe2b0655ee69cfb0f49f357ad59629ac832d01"
+  },
+  {
+   "name": "v0.22.2",
+   "sha": "e4a09c407c6e2099462c0388e1441781829ad4b8"
+  },
+  {
+   "name": "v0.22.1",
+   "sha": "2e0d5412b468654cc4a9236fbd413abcc2014cf7"
+  },
+  {
+   "name": "v0.22.0",
+   "sha": "c25c57ab6194c7f70c0efada290247c741aa5b0d"
+  },
+  {
+   "name": "v0.21.0",
+   "sha": "58ae3217ffcb2a9404c41e684aabee31c93bd779"
+  },
+  {
+   "name": "v0.20.1",
+   "sha": "8cdc0c7ffabad3a19bc172e7608568dd5453d7b9"
+  },
+  {
+   "name": "v0.20.0",
+   "sha": "b0f52ade7ae303daf0b7681fdf5b2634e8706b5b"
+  },
+  {
+   "name": "v0.19.1",
+   "sha": "374f3f7d9684b8a692e9a82204fb6a9cc61b7984"
+  },
+  {
+   "name": "v0.19.0",
+   "sha": "f05a89315c1fb426f7a63e7a284cde0be7b6e39e"
+  },
+  {
+   "name": "v0.18.2",
+   "sha": "22427101f852319cc1b013b913370b79b179aa99"
+  },
+  {
+   "name": "v0.18.1",
+   "sha": "749187e1e9970377796a3eaf7c4ff89479dbeabb"
+  },
+  {
+   "name": "v0.18.0",
+   "sha": "0916ec35dad46cea7fc271fc5780f15ae145de85"
+  },
+  {
+   "name": "v0.17.1",
+   "sha": "e7e83874cd30f4042e969da405795142820f940e"
+  },
+  {
+   "name": "v0.17.0",
+   "sha": "68b7bae710e70a728b3359a19f1274eba95269fe"
+  },
+  {
+   "name": "v0.16.1",
+   "sha": "1c2d82a62f90eee0560f0ac260459be43e802590"
+  },
+  {
+   "name": "v0.16.0",
+   "sha": "57c5a924271869a5600e78d0f057afc48e7fd24f"
+  },
+  {
+   "name": "v0.15.2",
+   "sha": "6cff920f0ca9db2ead9d3c36c28673061dadb959"
+  },
+  {
+   "name": "v0.15.1",
+   "sha": "0f1e87bd930cf3a0077e62c29489e1ab8f18f6aa"
+  },
+  {
+   "name": "v0.15.0",
+   "sha": "3a1f82effa7a6e582f47fb021729fff98182af3a"
+  },
+  {
+   "name": "v0.14.4",
+   "sha": "95588542f9940c3ab431e576a177f26ac61200d2"
+  },
+  {
+   "name": "v0.14.3",
+   "sha": "e097e8331e6ae6543fcc5f055f835040fdb6293f"
+  },
+  {
+   "name": "v0.14.2",
+   "sha": "8328b5dd4a74dbcd61cd77c3dd56c456089c9517"
+  },
+  {
+   "name": "v0.14.1",
+   "sha": "4231ec5a1ae99679d3d43d31f7694b65f82feeba"
+  },
+  {
+   "name": "v0.14.0",
+   "sha": "589b104671098646ecf3d46b2ea84f210786fbef"
+  },
+  {
+   "name": "v0.13.2",
+   "sha": "ca770c87d63e19801b9975eb9a4ed12f80eaa884"
+  },
+  {
+   "name": "v0.13.1",
+   "sha": "2e34ce90a118b7b04b45fa93fe7fa177dc28697c"
+  },
+  {
+   "name": "v0.13.0",
+   "sha": "1d7627dd72b1cf90d931cc2478430911b25ae2fc"
+  },
+  {
+   "name": "v0.12.2",
+   "sha": "73b8d1dd9909bf7ceee5c5090e648f6287c701f5"
+  },
+  {
+   "name": "v0.12.1",
+   "sha": "ef7381f0324e3020123b78d5e6d1657c38c5ac72"
+  },
+  {
+   "name": "v0.12.0",
+   "sha": "5361f76b1135ad03a3637e1b2e6528e9b9802efd"
+  },
+  {
+   "name": "v0.11.2",
+   "sha": "50f36e3ed5aa6f6b9482ce7673a0c2aebac3289e"
+  },
+  {
+   "name": "v0.11.1",
+   "sha": "e150599274de3ddb93cab468be3ea08f3d134507"
+  },
+  {
+   "name": "v0.11.0",
+   "sha": "cc23d5cafe9cd482b424ae55cd0f749c7fc13ae2"
+  },
+  {
+   "name": "v0.10.3",
+   "sha": "1eacf5367d470120efde6c6d3b35ad996a666514"
+  },
+  {
+   "name": "v0.10.2",
+   "sha": "82f61f2a0e0be2b07a280836b1f10c5beb18c3a8"
+  },
+  {
+   "name": "v0.10.1",
+   "sha": "da5178da447f7e5ce5cc402a8cff901f730f75e2"
+  },
+  {
+   "name": "v0.10.0",
+   "sha": "936927f5bce2e6ffb96445871e6177a095bfd4ed"
+  },
+  {
+   "name": "v0.9.1",
+   "sha": "24b21aa9d75d8792d195cc127583c096f3114765"
+  },
+  {
+   "name": "v0.9.0",
+   "sha": "c0cb01b5279fcdca7810ba932aa57d9f55a9e946"
+  },
+  {
+   "name": "v0.8.3",
+   "sha": "7ec22482c16bbcacfbfe369c216c022623601723"
+  },
+  {
+   "name": "v0.8.2",
+   "sha": "dd6e2337e6ba6665adf9a27672fa8352594ee1a1"
+  },
+  {
+   "name": "v0.8.1",
+   "sha": "e3d76193b909ee09e6fa88a9c7cdd55b852ba4c5"
+  },
+  {
+   "name": "v0.8.0",
+   "sha": "b511a7b634e9b742a9885c249e65c2b20b3d07e2"
+  },
+  {
+   "name": "v0.7.3",
+   "sha": "a2831b37c4574deb29624bb22bed10a3434187e9"
+  },
+  {
+   "name": "v0.7.2",
+   "sha": "fe05e6a464a158c93c4ace12499106cef693a08e"
+  },
+  {
+   "name": "v0.7.1",
+   "sha": "0d6281ef6b01fabb61d8756cf054891e6a5b064b"
+  },
+  {
+   "name": "v0.7.0",
+   "sha": "8fb59bbfb972938173e4c286998760df9fc99002"
+  },
+  {
+   "name": "v0.6.1",
+   "sha": "f09bb2689c04a107feb71678812716832565b5b3"
+  },
+  {
+   "name": "v0.6.0",
+   "sha": "d670adc11f2ae565d568ceb5cafb5c14828bfc51"
+  },
+  {
+   "name": "v0.5.0",
+   "sha": "4477f47c2507c8205dab5b6a996ccae1c1278d3c"
+  },
+  {
+   "name": "v0.4.5",
+   "sha": "e171fbc5b9ff8332068dbe53cfb3c19cd17de2e5"
+  },
+  {
+   "name": "v0.4.4",
+   "sha": "77d8e88351c6dd0665a541bdc7e7daf34a84139c"
+  },
+  {
+   "name": "v0.4.3",
+   "sha": "b8a7df21f2a01f9c603d075b0590ed07ce37b221"
+  },
+  {
+   "name": "v0.4.2",
+   "sha": "12a48ae2db053683faa7d2e9d2cb2aefcced937b"
+  },
+  {
+   "name": "v0.4.1",
+   "sha": "75d622f4a2b9664a7ff8305119e00406e56fed43"
+  },
+  {
+   "name": "v0.4.0",
+   "sha": "734d5f3aed2ba6d6f07affdcf5f5e2a2ddc3f654"
+  },
+  {
+   "name": "v0.3.1",
+   "sha": "9c084b247fd646ecfc2553e88a1a7323f07ef681"
+  },
+  {
+   "name": "v0.3.0",
+   "sha": "a24083c47f80f31ad37c2d1636aecbdc6caf2528"
+  },
+  {
+   "name": "v0.2.2",
+   "sha": "eea826dd5cb6719dabd101a385627386ea5eba32"
+  },
+  {
+   "name": "v0.2.1",
+   "sha": "9c479d5e56c66dc2f388ea545b6ab2e563d6e9b5"
+  },
+  {
+   "name": "v0.2.0",
+   "sha": "71eabb31abff04de2baf420795e3270ff801100e"
+  },
+  {
+   "name": "v0.1.3",
+   "sha": "565fe0cc567c02deb59fc04830df707ea7476d52"
+  },
+  {
+   "name": "v0.1.2",
+   "sha": "4871ebf24e7e8cdb5eca80c6ede08253d7c84a41"
+  },
+  {
+   "name": "v0.1.1",
+   "sha": "0e9d62b5eb225b74e8966b2146bb8cdc1564f4ae"
+  },
+  {
+   "name": "v0.1.0",
+   "sha": "8887eecf076ac9b46618c8f1fcb64e3bd96e48d0"
+  },
+  {
+   "name": "v0.0.1",
+   "sha": "685bbc7d259c69d41d9a68e6036602cb9a97f50d"
+  },
+  {
+   "name": "26.12.0-rc.1",
+   "sha": "a05e7cc30210d53e2f3ad483ab74736ddc601ee8"
+  }
+ ]
+}

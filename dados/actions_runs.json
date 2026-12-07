@@ -1,0 +1,332 @@
+{
+ "total_count_repo": 5975,
+ "runs_na_pagina": 100,
+ "intervalo_utc": [
+  "2026-12-01T14:09:13Z",
+  "2026-12-06T17:58:14Z"
+ ],
+ "por_workflow": {
+  "Backend Tests": {
+   "execucoes": 31,
+   "conclusoes": {
+    "action_required": 16,
+    "success": 10,
+    "failure": 2,
+    "cancelled": 3
+   },
+   "eventos": {
+    "pull_request": 26,
+    "push": 5
+   },
+   "primeira": "2026-12-01T14:09:13Z",
+   "ultima": "2026-12-06T17:58:14Z",
+   "path": ".github/workflows/backend-tests.yml",
+   "exemplos": [
+    {
+     "id": 47682312579,
+     "html_url": "https://github.com/usememos/memos/actions/runs/47682312579",
+     "created_at": "2026-12-06T17:58:14Z",
+     "conclusion": "action_required",
+     "event": "pull_request",
+     "head_branch": "ai-local-text-timeout",
+     "run_number": 6244
+    },
+    {
+     "id": 47680556026,
+     "html_url": "https://github.com/usememos/memos/actions/runs/47680556026",
+     "created_at": "2026-12-06T17:40:37Z",
+     "conclusion": "action_required",
+     "event": "pull_request",
+     "head_branch": "fix/motion-group-admin-delete",
+     "run_number": 6243
+    },
+    {
+     "id": 47680548957,
+     "html_url": "https://github.com/usememos/memos/actions/runs/47680548957",
+     "created_at": "2026-12-06T17:40:33Z",
+     "conclusion": "action_required",
+     "event": "pull_request",
+     "head_branch": "fix/memo-export-legacy-attachment-type",
+     "run_number": 6242
+    }
+   ]
+  },
+  "Frontend Tests": {
+   "execucoes": 28,
+   "conclusoes": {
+    "action_required": 15,
+    "success": 10,
+    "cancelled": 2,
+    "failure": 1
+   },
+   "eventos": {
+    "pull_request": 24,
+    "push": 4
+   },
+   "primeira": "2026-12-01T14:44:41Z",
+   "ultima": "2026-12-06T17:40:34Z",
+   "path": ".github/workflows/frontend-tests.yml",
+   "exemplos": [
+    {
+     "id": 47680552002,
+     "html_url": "https://github.com/usememos/memos/actions/runs/47680552002",
+     "created_at": "2026-12-06T17:40:34Z",
+     "conclusion": "action_required",
+     "event": "pull_request",
+     "head_branch": "fix/quick-find-ime-arrows",
+     "run_number": 6857
+    },
+    {
+     "id": 47654206464,
+     "html_url": "https://github.com/usememos/memos/actions/runs/47654206464",
+     "created_at": "2026-12-06T13:18:29Z",
+     "conclusion": "action_required",
+     "event": "pull_request",
+     "head_branch": "fix/copy-plain-text-by-default-6701",
+     "run_number": 6856
+    },
+    {
+     "id": 47648772502,
+     "html_url": "https://github.com/usememos/memos/actions/runs/47648772502",
+     "created_at": "2026-12-06T12:21:12Z",
+     "conclusion": "action_required",
+     "event": "pull_request",
+     "head_branch": "fix/copy-plain-text-by-default-6701",
+     "run_number": 6855
+    }
+   ]
+  },
+  "Demo Deploy": {
+   "execucoes": 3,
+   "conclusoes": {
+    "success": 3
+   },
+   "eventos": {
+    "workflow_dispatch": 3
+   },
+   "primeira": "2026-12-02T02:06:16Z",
+   "ultima": "2026-12-06T04:46:14Z",
+   "path": ".github/workflows/demo-deploy.yml",
+   "exemplos": [
+    {
+     "id": 47609820687,
+     "html_url": "https://github.com/usememos/memos/actions/runs/47609820687",
+     "created_at": "2026-12-06T04:46:14Z",
+     "conclusion": "success",
+     "event": "workflow_dispatch",
+     "head_branch": "main",
+     "run_number": 206
+    },
+    {
+     "id": 46982694020,
+     "html_url": "https://github.com/usememos/memos/actions/runs/46982694020",
+     "created_at": "2026-12-02T22:13:16Z",
+     "conclusion": "success",
+     "event": "workflow_dispatch",
+     "head_branch": "main",
+     "run_number": 205
+    },
+    {
+     "id": 46792487685,
+     "html_url": "https://github.com/usememos/memos/actions/runs/46792487685",
+     "created_at": "2026-12-02T02:06:16Z",
+     "conclusion": "success",
+     "event": "workflow_dispatch",
+     "head_branch": "main",
+     "run_number": 204
+    }
+   ]
+  },
+  "Proto Linter": {
+   "execucoes": 17,
+   "conclusoes": {
+    "success": 10,
+    "action_required": 7
+   },
+   "eventos": {
+    "push": 4,
+    "pull_request": 13
+   },
+   "primeira": "2026-12-01T14:44:41Z",
+   "ultima": "2026-12-06T04:37:54Z",
+   "path": ".github/workflows/proto-linter.yml",
+   "exemplos": [
+    {
+     "id": 47609159221,
+     "html_url": "https://github.com/usememos/memos/actions/runs/47609159221",
+     "created_at": "2026-12-06T04:37:54Z",
+     "conclusion": "success",
+     "event": "push",
+     "head_branch": "main",
+     "run_number": 3890
+    },
+    {
+     "id": 47343174191,
+     "html_url": "https://github.com/usememos/memos/actions/runs/47343174191",
+     "created_at": "2026-12-04T13:22:47Z",
+     "conclusion": "action_required",
+     "event": "pull_request",
+     "head_branch": "fix/oauth2-user-agent",
+     "run_number": 3889
+    },
+    {
+     "id": 47341348695,
+     "html_url": "https://github.com/usememos/memos/actions/runs/47341348695",
+     "created_at": "2026-12-04T13:11:35Z",
+     "conclusion": "action_required",
+     "event": "pull_request",
+     "head_branch": "fix/oauth2-user-agent",
+     "run_number": 3888
+    }
+   ]
+  },
+  "Build Canary Image": {
+   "execucoes": 4,
+   "conclusoes": {
+    "success": 4
+   },
+   "eventos": {
+    "push": 4
+   },
+   "primeira": "2026-12-02T01:17:26Z",
+   "ultima": "2026-12-06T04:37:54Z",
+   "path": ".github/workflows/build-canary-image.yml",
+   "exemplos": [
+    {
+     "id": 47609159220,
+     "html_url": "https://github.com/usememos/memos/actions/runs/47609159220",
+     "created_at": "2026-12-06T04:37:54Z",
+     "conclusion": "success",
+     "event": "push",
+     "head_branch": "main",
+     "run_number": 827
+    },
+    {
+     "id": 46882452923,
+     "html_url": "https://github.com/usememos/memos/actions/runs/46882452923",
+     "created_at": "2026-12-02T12:34:29Z",
+     "conclusion": "success",
+     "event": "push",
+     "head_branch": "main",
+     "run_number": 826
+    },
+    {
+     "id": 46870402927,
+     "html_url": "https://github.com/usememos/memos/actions/runs/46870402927",
+     "created_at": "2026-12-02T11:21:32Z",
+     "conclusion": "success",
+     "event": "push",
+     "head_branch": "main",
+     "run_number": 825
+    }
+   ]
+  },
+  "Manage Stale Issues and Pull Requests": {
+   "execucoes": 5,
+   "conclusoes": {
+    "success": 5
+   },
+   "eventos": {
+    "schedule": 5
+   },
+   "primeira": "2026-12-02T02:35:36Z",
+   "ultima": "2026-12-06T02:26:31Z",
+   "path": ".github/workflows/stale.yml",
+   "exemplos": [
+    {
+     "id": 47598231717,
+     "html_url": "https://github.com/usememos/memos/actions/runs/47598231717",
+     "created_at": "2026-12-06T02:26:31Z",
+     "conclusion": "success",
+     "event": "schedule",
+     "head_branch": "main",
+     "run_number": 2799
+    },
+    {
+     "id": 47467473385,
+     "html_url": "https://github.com/usememos/memos/actions/runs/47467473385",
+     "created_at": "2026-12-05T02:25:49Z",
+     "conclusion": "success",
+     "event": "schedule",
+     "head_branch": "main",
+     "run_number": 2798
+    },
+    {
+     "id": 47251877846,
+     "html_url": "https://github.com/usememos/memos/actions/runs/47251877846",
+     "created_at": "2026-12-04T02:28:47Z",
+     "conclusion": "success",
+     "event": "schedule",
+     "head_branch": "main",
+     "run_number": 2797
+    }
+   ]
+  },
+  "Release": {
+   "execucoes": 1,
+   "conclusoes": {
+    "success": 1
+   },
+   "eventos": {
+    "push": 1
+   },
+   "primeira": "2026-12-02T13:00:49Z",
+   "ultima": "2026-12-02T13:00:49Z",
+   "path": ".github/workflows/release.yml",
+   "exemplos": [
+    {
+     "id": 46886965581,
+     "html_url": "https://github.com/usememos/memos/actions/runs/46886965581",
+     "created_at": "2026-12-02T13:00:49Z",
+     "conclusion": "success",
+     "event": "push",
+     "head_branch": "26.12.0-rc.1",
+     "run_number": 34
+    }
+   ]
+  },
+  "Upgrade Smoke": {
+   "execucoes": 11,
+   "conclusoes": {
+    "action_required": 5,
+    "success": 4,
+    "cancelled": 2
+   },
+   "eventos": {
+    "pull_request": 11
+   },
+   "primeira": "2026-12-01T14:44:41Z",
+   "ultima": "2026-12-02T10:20:37Z",
+   "path": ".github/workflows/upgrade-smoke.yml",
+   "exemplos": [
+    {
+     "id": 46860178037,
+     "html_url": "https://github.com/usememos/memos/actions/runs/46860178037",
+     "created_at": "2026-12-02T10:20:37Z",
+     "conclusion": "action_required",
+     "event": "pull_request",
+     "head_branch": "feat/space-admin-memo-editing",
+     "run_number": 181
+    },
+    {
+     "id": 46852971290,
+     "html_url": "https://github.com/usememos/memos/actions/runs/46852971290",
+     "created_at": "2026-12-02T09:38:08Z",
+     "conclusion": "action_required",
+     "event": "pull_request",
+     "head_branch": "feat/space-admin-memo-editing",
+     "run_number": 180
+    },
+    {
+     "id": 46850786405,
+     "html_url": "https://github.com/usememos/memos/actions/runs/46850786405",
+     "created_at": "2026-12-02T09:25:10Z",
+     "conclusion": "action_required",
+     "event": "pull_request",
+     "head_branch": "feat/space-admin-memo-editing",
+     "run_number": 179
+    }
+   ]
+  }
+ }
+}

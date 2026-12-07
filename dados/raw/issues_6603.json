@@ -1,0 +1,103 @@
+{
+  "url": "https://api.github.com/repos/usememos/memos/issues/6603",
+  "repository_url": "https://api.github.com/repos/usememos/memos",
+  "labels_url": "https://api.github.com/repos/usememos/memos/issues/6603/labels{/name}",
+  "comments_url": "https://api.github.com/repos/usememos/memos/issues/6603/comments",
+  "events_url": "https://api.github.com/repos/usememos/memos/issues/6603/events",
+  "html_url": "https://github.com/usememos/memos/issues/6603",
+  "id": 6539139399,
+  "node_id": "I_kwDOGgFgVM8AAAABhcNZRw",
+  "number": 6603,
+  "title": "26.11.1 release still fails the 26.11 MySQL/MariaDB migration with `Unknown column 'IS_VISIBLE'` — the fix is merged but not in any tagged release",
+  "user": {
+    "login": "Gavincent1",
+    "id": 34804116,
+    "node_id": "MDQ6VXNlcjM0ODA0MTE2",
+    "avatar_url": "https://avatars.githubusercontent.com/u/34804116?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/Gavincent1",
+    "html_url": "https://github.com/Gavincent1",
+    "followers_url": "https://api.github.com/users/Gavincent1/followers",
+    "following_url": "https://api.github.com/users/Gavincent1/following{/other_user}",
+    "gists_url": "https://api.github.com/users/Gavincent1/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/Gavincent1/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/Gavincent1/subscriptions",
+    "organizations_url": "https://api.github.com/users/Gavincent1/orgs",
+    "repos_url": "https://api.github.com/users/Gavincent1/repos",
+    "events_url": "https://api.github.com/users/Gavincent1/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/Gavincent1/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "labels": [
+
+  ],
+  "state": "closed",
+  "locked": false,
+  "assignees": [
+
+  ],
+  "milestone": null,
+  "comments": 1,
+  "created_at": "2026-11-22T06:05:09Z",
+  "updated_at": "2026-11-23T01:14:05Z",
+  "closed_at": "2026-11-23T01:14:05Z",
+  "assignee": null,
+  "author_association": "NONE",
+  "issue_field_values": [
+
+  ],
+  "type": null,
+  "status": null,
+  "active_lock_reason": null,
+  "sub_issues_summary": {
+    "total": 0,
+    "completed": 0,
+    "percent_completed": 0
+  },
+  "issue_dependencies_summary": {
+    "blocked_by": 0,
+    "total_blocked_by": 0,
+    "blocking": 0,
+    "total_blocking": 0
+  },
+  "body": "### Check before submitting\n\n- [x] I searched existing issues and did not find a duplicate\n\n### Describe the bug\n\nThe released **26.11.1** image still embeds the pre-#6571 version of the MySQL 26.11 migration, which selects `information_schema.STATISTICS.IS_VISIBLE`. MariaDB's `information_schema.STATISTICS` has no `IS_VISIBLE` column, so the migration aborts with error 1054 and Memos exits during startup — before it serves any HTTP.\n\nThe fix is already merged into `main` (#6571, then #6572), but it is **not in any tagged release**: the `26.11.1` tag was cut at 2026-11-16T01:01Z, #6571 merged at 2026-11-16T13:13Z and #6572 at 2026-11-16T15:03Z. `docs/design/mariadb-compatibility-testing.md` on `main` already records the state as *\"Status: Implemented; awaiting a tagged release.\"*\n\nNet effect for users: an instance sitting on schema 26.10.x cannot complete an upgrade to the current latest release. The released image exits on startup, and there is no released image that can perform the 26.11 migration on MariaDB.\n\n### Steps to reproduce\n\n1. Provision a MariaDB 11.x database (the compatibility target is `mariadb:11.4.13`).\n2. Bring up a Memos instance whose schema version is 26.10.1 — i.e. the state after the `26.10/00__add_creator_indexes.sql` migration.\n3. Start the released 26.11.1 image (equivalently `neosmemo/memos:stable` or `:26.11` — all three point at digest `sha256:5dcd6e6b973a55b964f2fe2ccdaa33319463ab448a23404ebb5d2acbd19299ba`).\n4. Memos fails the migration and exits.\n\n### Logs\n\n```\nmemos: starting as UID:GID 10001:10001\nMemos[43496]: time=2026-11-22T05:40:30.839Z level=INFO msg=\"start migration\" currentSchemaVersion=26.10.1 targetSchemaVersion=26.11.1\nMemos[43496]: time=2026-11-22T05:40:30.839Z level=INFO msg=\"applying migration\" file=migration/mysql/26.11/00__add_attachment_memo_index.sql version=26.11.1\nMemos[43496]: time=2026-11-22T05:40:30.840Z level=ERROR msg=\"memos failed\" error=\"failed to migrate database: failed to apply migrations: failed to execute migration migration/mysql/26.11/00__add_attachment_memo_index.sql: failed to execute statement: Error 1054 (42S22): Unknown column 'IS_VISIBLE' in 'SELECT': failed to execute statement: Error 1054 (42S22): Unknown column 'IS_VISIBLE' in 'SELECT'\"\n```\n\n### Root cause\n\nAt tag `26.11.1`, `store/migration/mysql/26.11/00__add_attachment_memo_index.sql` reads:\n\n```sql\nSET @memos_attachment_index_sql = IF(\n    (SELECT COUNT(*) = 2\n        AND SUM(SEQ_IN_INDEX = 1 AND COLUMN_NAME = 'memo_id') = 1\n        AND SUM(SEQ_IN_INDEX = 2 AND COLUMN_NAME = 'type') = 1\n        AND SUM(SUB_PART IS NOT NULL OR NON_UNIQUE <> 1 OR INDEX_TYPE <> 'BTREE' OR IS_VISIBLE <> 'YES') = 0\n     FROM information_schema.STATISTICS\n     WHERE TABLE_SCHEMA = DATABASE() AND TABLE_NAME = 'attachment'\n       AND INDEX_NAME = 'idx_attachment_memo_id_type'),\n    'SELECT 1',\n    'CREATE INDEX `idx_attachment_memo_id_type` ON `attachment`(`memo_id`, `type`)'\n);\n```\n\n`IS_VISIBLE` was added to `information_schema.STATISTICS` in MySQL 8.0 as part of invisible-index support. MariaDB never added a column by that name — it exposes `IGNORED` instead — so on MariaDB the inner `SELECT` fails with 1054 before the `CREATE INDEX` is ever prepared. MySQL 8.x is unaffected because the column exists there.\n\nThis is the same failure described in #6571, and the error text matches that report verbatim — that PR reports the error as reproduced on MariaDB:\n\n> Here's the error you get when you try to run this on MariaDB. It fails to apply migrations and exits.\n> `failed to migrate database: failed to apply migrations: failed to execute migration migration/mysql/26.11/00__add_attachment_memo_index.sql: failed to execute statement: Error 1054 (42S22): Unknown column 'IS_VISIBLE' in 'SELECT': failed to execute statement: Error 1054 (42S22): Unknown column 'IS_VISIBLE' in 'SELECT'`\n\nThe file on `main` no longer has the problem. #6571 removed the `IS_VISIBLE <> 'YES'` term, and #6572 then replaced the whole guarded statement with a plain:\n\n```sql\nCREATE INDEX `idx_attachment_memo_id_type` ON `attachment`(`memo_id`, `type`);\n```\n\nBoth changes are merged, and the MariaDB store suite plus the released-binary upgrade suites pass with them — but no tag has been cut since, so `26.11.1` is still the newest release and still ships the broken statement.\n\n### Verification against the published images\n\nExtracting the `linux/amd64` binary from each published image and inspecting the embedded migration SQL:\n\n| Image | `migration/mysql/26.11/...` present | `IS_VISIBLE` occurrences |\n|---|---|---|\n| `neosmemo/memos:26.11.1` (also `:26.11`, `:stable`) | yes | **1** — the broken `SET @memos_attachment_index_sql = IF(...)` statement |\n| `neosmemo/memos:canary` | yes | **0** — carries the #6571/#6572 fix |\n| `neosmemo/memos:26.11.0` | no (`26.11/` directory not present at that tag) | 0 |\n\nSo the defect is present in the released 26.11.1 binary itself, and only `canary` is currently fixed.\n\n### What would unblock this\n\nA tagged release containing #6571 and #6572. Until one exists, `neosmemo/memos:26.11.0` is a safe pin: that tag has no `26.11/` migration directory, so its target schema version is 26.10.1 and it starts without attempting the failing migration. `neosmemo/memos:canary` is built from `main` and carries the fix.\n\nOne caveat for anyone who has already attempted the 26.11 migration against MariaDB: the failure happens in the first statement of the file, so no index is created and the schema marker stays at 26.10.1 — the database is left clean and the migration will simply run once against a fixed build. But note that `main` replaced the retry-guarded statement with a bare `CREATE INDEX`, and MySQL commits DDL implicitly, so a partially applied 26.11 migration (index present, version marker not yet written) would now fail with \"Duplicate key name\" on the next start rather than being accepted as complete. That case is not reachable from the failure above, since that failure precedes any DDL.\n\n### Memos version\n\n26.11.1 (release image `neosmemo/memos:26.11.1` / `:26.11` / `:stable`, digest `sha256:5dcd6e6b973a55b964f2fe2ccdaa33319463ab448a23404ebb5d2acbd19299ba`)\n\n### Additional context\n\nDeployment: containerized, MariaDB, `driver=mysql`. The migration is selected by the `mysql` driver, so MariaDB reaches it through the same code path as MySQL.\n\nRelated: #6536 introduced the migration file; #6571 removed the `IS_VISIBLE` clause; #6572 replaced the guarded statement with a plain `CREATE INDEX`.\n",
+  "closed_by": {
+    "login": "boojack",
+    "id": 24653555,
+    "node_id": "MDQ6VXNlcjI0NjUzNTU1",
+    "avatar_url": "https://avatars.githubusercontent.com/u/24653555?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/boojack",
+    "html_url": "https://github.com/boojack",
+    "followers_url": "https://api.github.com/users/boojack/followers",
+    "following_url": "https://api.github.com/users/boojack/following{/other_user}",
+    "gists_url": "https://api.github.com/users/boojack/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/boojack/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/boojack/subscriptions",
+    "organizations_url": "https://api.github.com/users/boojack/orgs",
+    "repos_url": "https://api.github.com/users/boojack/repos",
+    "events_url": "https://api.github.com/users/boojack/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/boojack/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "reactions": {
+    "url": "https://api.github.com/repos/usememos/memos/issues/6603/reactions",
+    "total_count": 0,
+    "+1": 0,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+  },
+  "timeline_url": "https://api.github.com/repos/usememos/memos/issues/6603/timeline",
+  "performed_via_github_app": null,
+  "state_reason": "completed",
+  "pinned_comment": null
+}
