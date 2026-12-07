@@ -1,13 +1,13 @@
 # Etapa 3 — Carga Operacional, Regra dos 50% e Kanban SRE
 
-Base: os **248 itens** (85 issues e 163 PRs) criados entre 07/10/2026 e 06/12/2026 no repositório, coletados pela API do GitHub em 06/12/2026 ([dados/itens_60dias.json](../dados/itens_60dias.json); resumo em [COLETA.md](../dados/COLETA.md), seção 4). Arquivo com a amostra classificada: [analise/amostra.json](amostra.json).
+Base: os **248 itens** (85 issues e 163 PRs) criados entre 07/10/2026 e 06/12/2026 no repositório, coletados pela API do GitHub em 06/12/2026 ([dados/itens_60dias.json](https://github.com/LcAllmeida/analise-sre-memos/blob/main/dados/itens_60dias.json); resumo em [dados/COLETA.md](https://github.com/LcAllmeida/analise-sre-memos/blob/main/dados/COLETA.md), seção 4). Arquivo com a amostra classificada: [analise/amostra.json](https://github.com/LcAllmeida/analise-sre-memos/blob/main/analise/amostra.json).
 
 ## 3.0 Método de amostragem
 
 - **População:** os 248 itens dos últimos 60 dias, ordenados por data de criação crescente (desempate pelo número); posição 1 = [#6439](https://github.com/usememos/memos/pull/6439) (07/10), posição 248 = item mais recente.
 - **Técnica:** amostragem **sistemática** de n = 30. Passo k = 248 ÷ 30 = **8,2667**. Ponto inicial **4** (centro do primeiro intervalo, arredonda(k ÷ 2) = 4), fixado antes de ver os itens. Posição do i-ésimo item: arredonda(4 + (i − 1) × 8,2667), para i = 1…30. Resultado: posições 4, 12, 21, 29, 37, … , 235, 244. O passo fracionário espalha a amostra pelos 60 dias inteiros (primeiro item em 07/10, último em 05/12) sem escolher itens "interessantes".
 - **Substituições:** a regra era trocar pelo item seguinte se o sorteado fosse spam ou duplicata sem conteúdo. **Nenhuma troca foi necessária.** O caso mais próximo, o PR [#6486](https://github.com/usememos/memos/pull/6486) (sem descrição), tem 3 commits de código e continua o PR [#6473](https://github.com/usememos/memos/pull/6473) (bridge AppPort). Por isso foi mantido.
-- **Composição obtida:** 21 PRs e 9 issues (70% PR; na população, 163 ÷ 248 = 65,7% são PRs).
+- **Composição obtida:** 23 PRs e 7 issues (23 ÷ 30 = 76,7% PR; na população, 163 ÷ 248 = 65,7% são PRs).
 
 ### Regra de classificação (definida antes de classificar)
 
@@ -62,13 +62,13 @@ Contagem: Ops/Bug = itens 2, 3, 5, 7, 8, 10, 12, 13, 14, 15, 16, 17, 19, 20, 22,
 
 | Indicador | Resultado calculado | Interpretação SRE |
 |---|---|---|
-| Total de itens amostrados | 30 itens (21 PRs, 9 issues) | Período observado: últimos 60 dias (07/10 a 06/12/2026); amostra sistemática sobre 248 itens |
+| Total de itens amostrados | 30 itens (23 PRs, 7 issues) | Período observado: últimos 60 dias (07/10 a 06/12/2026); amostra sistemática sobre 248 itens |
 | Itens de Ops / Bugs / Suporte (Toil) | 20 itens = 20 ÷ 30 = **66,67%** | Regra SRE: no máximo 50% → **ultrapassado** |
 | Itens de Engenharia / Automação | 10 itens = 10 ÷ 30 = **33,33%** | Regra SRE: no mínimo 50% → **abaixo** |
 | Cenário de enquadramento | **Cenário 2 — Sobrecarga de Ops** | Regra: < 20% Ops = Cenário 1; ≈ 50/50 = Cenário 3; > 50% Ops = Cenário 2. Com 66,67%, o projeto está fora da faixa de equilíbrio e longe do Cenário 1 |
 | Acionar válvula de segurança? | **Sim** | Com Ops acima de 50%, o Google SRE manda devolver o excesso de trabalho operacional aos desenvolvedores do produto até a carga voltar ao limite. Detalhe abaixo |
 
-**Sensibilidade às decisões ambíguas.** Se as duas traduções (#6523, #6541) fossem Engenharia, Ops = 18 ÷ 30 = 60,00%. Se, além delas, a correção de teste (#6584) e o bump de dependência (#6558) também fossem, Ops = 16 ÷ 30 = 53,33%. Nos três casos Ops fica acima de 50%. O enquadramento no Cenário 2 não depende dessas escolhas.
+**Sensibilidade às decisões ambíguas.** Se as duas traduções (#6523, #6541) fossem Engenharia, Ops = 18 ÷ 30 = 60,00%. Se, além delas, a correção de teste (#6584) e o bump de dependência (#6558) também fossem, Ops = 16 ÷ 30 = 53,33%. Há ainda o [#6711](https://github.com/usememos/memos/issues/6711): foi aberto no modelo de bug, mas o PR ligado ([#6714](https://github.com/usememos/memos/pull/6714)) acrescenta uma configuração nova de User-Agent. Reclassificado sozinho como Engenharia, Ops = 19 ÷ 30 = 63,33%. Só no cenário extremo de inverter **as cinco** decisões ambíguas ao mesmo tempo (#6523, #6541, #6584, #6558 e #6711) Ops chegaria a 15 ÷ 30 = 50,00%, exatamente no limite (Cenário 3 limítrofe). Em qualquer combinação menor, Ops fica acima de 50%. A conclusão (Cenário 2) se sustenta pela regra definida antes da classificação, e a margem não é folgada.
 
 **Verificação complementar sobre os 248 itens (não substitui a amostra oficial).** Critério automático simples aplicado a todos os itens: issue com Issue Type `Bug` = Ops; issue `Feature` = Engenharia; issue sem tipo = indeterminado. PR cujo título começa com `fix`, `hotfix`, `revert`, `chore(i18n)`, `chore(deps)` ou contém "bump" = Ops; PR que começa com `feat`, `refactor`, `perf`, `ci`, `build`, `test`, `docs` ou outro `chore` = Engenharia; o resto = indeterminado.
 
@@ -89,7 +89,7 @@ Quando a fração de Ops cair abaixo de 50%, a válvula é desligada.
 
 ## 3.3 Quadro Kanban SRE ilustrativo
 
-Imagem: `evidencias/13_kanban_sre.png` (gerada de [analise/kanban.html](kanban.html)). Regra objetiva de coluna, baseada no estado real em 06/12/2026:
+Imagem: `evidencias/13_kanban_sre.png` (gerada de [analise/kanban.html](https://github.com/LcAllmeida/analise-sre-memos/blob/main/analise/kanban.html)). Regra objetiva de coluna, baseada no estado real em 06/12/2026:
 
 - **Backlog** = issue aberta sem PR aberto ligado a ela.
 - **Em Progresso** = issue aberta com PR aberto que a referencia (verificado na página da issue).
