@@ -1019,14 +1019,14 @@
    "table": 2,
    "row": 2,
    "col": 2,
-   "text": "Lucas Ribeiro de Almeida Marques — RA ==[RA]=="
+   "text": "Lucas Ribeiro de Almeida Marques"
   },
   {
    "op": "set_cell",
    "table": 2,
    "row": 3,
    "col": 2,
-   "text": "Processo de Software — Turma ==[Turma]== — 2º semestre/2026"
+   "text": "Processo de Software — 5º período — 2º semestre/2026"
   },
   {
    "op": "set_cell",

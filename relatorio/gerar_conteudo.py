@@ -168,8 +168,8 @@ OPS_FIRST += [
     {'op': 'replace_header', 'find': 'Modelo Completo de Entrega', 'replace': 'Relatório Técnico'},
 ]
 OPS_FILL += [
-    setc(2, 2, 2, 'Lucas Ribeiro de Almeida Marques — RA ==[RA]=='),
-    setc(2, 3, 2, 'Processo de Software — Turma ==[Turma]== — 2º semestre/2026'),
+    setc(2, 2, 2, 'Lucas Ribeiro de Almeida Marques'),
+    setc(2, 3, 2, 'Processo de Software — 5º período — 2º semestre/2026'),
     setc(2, 4, 2, 'usememos/memos'),
     setc(2, 5, 2, GH),
     setc(2, 6, 2, '06/12/2026'),
