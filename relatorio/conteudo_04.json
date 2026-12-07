@@ -1,0 +1,345 @@
+{
+ "pf": {
+  "body": 8,
+  "h2": 9,
+  "h3": 8
+ },
+ "keep_gray": [
+  "Template Oficial"
+ ],
+ "ops": [
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_paragraph": "Identificação do Incidente Real"
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "Incidente escolhido: **#6603**, o candidato recomendado em [dados/candidatos_postmortem.md](https://github.com/LcAllmeida/analise-sre-memos/blob/main/dados/candidatos_postmortem.md). A escolha foi mantida porque os dados não mostram falha: issue, PRs, tags e release conferem entre si, e no clone a tag `26.11.1` (commit [`938ceae`](https://github.com/usememos/memos/tree/938ceae84223a0a7be77720359f2dabdacf97bb8)) contém a migração com `IS_VISIBLE`, enquanto o intervalo `26.11.1..26.11.2` contém os commits do [#6571](https://github.com/usememos/memos/pull/6571) e do [#6572](https://github.com/usememos/memos/pull/6572). Horários em Brasília (BRT = UTC−3), convertidos dos timestamps UTC da API. Prints: Figuras {{fig:f_pm_issue}} a {{fig:f_pm_rel}}."
+    }
+   ]
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_table": 8
+   },
+   "paragraphs": [
+    {
+     "style": "h2",
+     "text": "Evidências do Incidente (Capturas de Tela)",
+     "page_break_before": true,
+     "keep_with_next": true
+    }
+   ]
+  },
+  {
+   "op": "insert_image",
+   "target": {
+    "after_table": 8
+   },
+   "path": "../evidencias/09_postmortem_issue.png",
+   "width_cm": 16,
+   "id": "f_pm_issue",
+   "caption": "Issue #6603: título, descrição do defeito, passos para reproduzir e logs (parte superior da página).",
+   "source": "https://github.com/usememos/memos/issues/6603",
+   "source_label": "github.com/usememos/memos/issues/6603",
+   "crop": {
+    "x0": 95,
+    "x1": 1030,
+    "y0": 170,
+    "y1": 1600
+   },
+   "max_height_cm": 19
+  },
+  {
+   "op": "insert_image",
+   "target": {
+    "after_table": 8
+   },
+   "path": "../evidencias/09_postmortem_issue.png",
+   "width_cm": 14,
+   "id": "f_pm_issue2",
+   "caption": "Issue #6603: comentário do mantenedor confirmando a correção na 26.11.2 e fechamento da issue em 22/11/2026.",
+   "source": "https://github.com/usememos/memos/issues/6603",
+   "source_label": "github.com/usememos/memos/issues/6603",
+   "crop": {
+    "x0": 95,
+    "x1": 1030,
+    "y0": 2755,
+    "y1": 2995
+   }
+  },
+  {
+   "op": "insert_image",
+   "target": {
+    "after_table": 8
+   },
+   "path": "../evidencias/10_postmortem_pr.png",
+   "width_cm": 16,
+   "id": "f_pm_pr",
+   "caption": "PR #6571: correção de uma linha que remove a coluna `IS_VISIBLE` da migração (aberto em 16/11/2026).",
+   "source": "https://github.com/usememos/memos/pull/6571",
+   "source_label": "github.com/usememos/memos/pull/6571",
+   "crop": {
+    "x0": 95,
+    "x1": 1340,
+    "y0": 180
+   }
+  },
+  {
+   "op": "insert_image",
+   "target": {
+    "after_table": 8
+   },
+   "path": "../evidencias/11_postmortem_pr_6572.png",
+   "width_cm": 14.5,
+   "id": "f_pm_pr2",
+   "caption": "PR #6572: migração vira `CREATE INDEX` simples e MariaDB 11.4.13 entra no CI (store e Upgrade Smoke).",
+   "source": "https://github.com/usememos/memos/pull/6572",
+   "source_label": "github.com/usememos/memos/pull/6572",
+   "crop": {
+    "x0": 100,
+    "x1": 1345,
+    "y0": 190,
+    "y1": 965
+   }
+  },
+  {
+   "op": "insert_image",
+   "target": {
+    "after_table": 8
+   },
+   "path": "../evidencias/12_release_26.11.2.png",
+   "width_cm": 14,
+   "id": "f_pm_rel",
+   "caption": "Release 26.11.2, que contém a correção do #6603 (publicada em 22/11/2026).",
+   "source": "https://github.com/usememos/memos/releases/tag/26.11.2",
+   "source_label": "github.com/usememos/memos/releases/tag/26.11.2",
+   "crop": {
+    "x0": 100,
+    "x1": 1340,
+    "y0": 190,
+    "y1": 1190
+   }
+  },
+  {
+   "op": "set_cell",
+   "table": 2,
+   "row": 2,
+   "col": 2,
+   "text": "Lucas Ribeiro de Almeida Marques"
+  },
+  {
+   "op": "set_cell",
+   "table": 2,
+   "row": 3,
+   "col": 2,
+   "text": "usememos/memos — https://github.com/usememos/memos"
+  },
+  {
+   "op": "set_cell",
+   "table": 2,
+   "row": 4,
+   "col": 2,
+   "text": "#6603 — \"26.11.1 release still fails the 26.11 MySQL/MariaDB migration with `Unknown column 'IS_VISIBLE'` — the fix is merged but not in any tagged release\" (a release 26.11.1 ainda falha na migração 26.11 de MySQL/MariaDB; a correção está mesclada, mas em nenhuma release)"
+  },
+  {
+   "op": "set_cell",
+   "table": 2,
+   "row": 5,
+   "col": 2,
+   "text": "Issue: https://github.com/usememos/memos/issues/6603\nPRs de correção: https://github.com/usememos/memos/pull/6571 e https://github.com/usememos/memos/pull/6572\nRelease: https://github.com/usememos/memos/releases/tag/26.11.2"
+  },
+  {
+   "op": "set_cell",
+   "table": 2,
+   "row": 6,
+   "col": 2,
+   "text": "22/11/2026 — 03:05 BRT (2026-11-22T06:05:09Z)"
+  },
+  {
+   "op": "set_cell",
+   "table": 2,
+   "row": 7,
+   "col": 2,
+   "text": "22/11/2026 — 22:14 BRT (2026-11-23T01:14:05Z)"
+  },
+  {
+   "op": "set_cell",
+   "table": 2,
+   "row": 8,
+   "col": 2,
+   "text": "Métrica usada: abertura → fechamento da issue. Fechamento − abertura = 01:14:05 de 23/11 − 06:05:09 de 22/11 (UTC) = **19 h 08 min 56 s ≈ 19,15 h**. Abertura até a release com a correção (26.11.2, 09:22:22Z): **3 h 17 min 13 s**. Exposição total (26.11.1 publicada em 15/11 22:12 BRT até 26.11.2 em 22/11 06:22 BRT): **6 d 8 h 9 min 57 s**"
+  },
+  {
+   "op": "set_cell",
+   "table": 2,
+   "row": 9,
+   "col": 2,
+   "text": "**Sev-2 (Alto)**. Para cada instância afetada o impacto é total (o serviço não sobe), mas o incidente atingiu só o subconjunto MariaDB que atualizou para 26.11.1, não houve perda de dados e existia contorno (manter `26.11.0`). Numa operação 24/7 sobre MariaDB, o mesmo evento seria Sev-1"
+  },
+  {
+   "op": "set_cell",
+   "table": 3,
+   "row": 1,
+   "col": 1,
+   "text": "A release [26.11.1](https://github.com/usememos/memos/releases/tag/26.11.1) (15/11/2026, 22:12 BRT) incluiu a migração `store/migration/mysql/26.11/00__add_attachment_memo_index.sql`, vinda do PR [#6536](https://github.com/usememos/memos/pull/6536). Para saber se o índice já existia, a migração consultava a coluna `information_schema.STATISTICS.IS_VISIBLE`, que, segundo a issue e o PR #6571, existe no MySQL 8 mas não no MariaDB. Em instâncias MariaDB 11.x, que usam o mesmo driver `mysql`, a migração abortava com `Error 1054 (42S22): Unknown column 'IS_VISIBLE'` e o memos encerrava na inicialização, antes de servir HTTP. A correção foi mesclada na `main` em 16/11 ([#6571](https://github.com/usememos/memos/pull/6571) e [#6572](https://github.com/usememos/memos/pull/6572), que também colocou MariaDB no CI), mas só foi publicada em release na [26.11.2](https://github.com/usememos/memos/releases/tag/26.11.2), em 22/11 06:22 BRT, 3 h 17 min depois da abertura do [#6603](https://github.com/usememos/memos/issues/6603). Um mantenedor reproduziu a falha no MariaDB 11.4.13, validou o upgrade para 26.11.2 sem reparo manual e fechou a issue em 22/11 22:14 BRT."
+  },
+  {
+   "op": "set_cell",
+   "table": 4,
+   "row": 1,
+   "col": 1,
+   "text": "• **Quem:** instâncias com banco **MariaDB 11.x** (driver `mysql`; a versão exata do relator não consta, o alvo de compatibilidade citado é 11.4.13) no schema 26.10.x que atualizaram para 26.11.1. As tags de imagem `neosmemo/memos:26.11.1`, `:26.11` e `:stable` apontavam para o mesmo digest, segundo a issue. Quem usa a tag `stable` recebeu a versão com defeito ao atualizar. MySQL 8.x não foi afetado, porque a coluna existe lá. **Os dados coletados não informam o número de instâncias afetadas**: a issue tem 1 comentário e 0 reações.\n• **Efeito:** **indisponibilidade total** da instância. O processo sai durante a migração (\"exits during startup — before it serves any HTTP\"), então nenhuma nota pode ser lida ou escrita e as integrações pela API param. Também ficou **bloqueado o caminho de upgrade**: até 22/11 não havia nenhuma imagem lançada capaz de aplicar a migração 26.11 em MariaDB; só a `canary`, gerada a partir da `main`, tinha a correção.\n• **Duração:** a imagem com defeito ficou publicada como `stable` por 6 d 8 h 9 min 57 s. Para cada instância, a indisponibilidade durava do upgrade até o operador voltar para `26.11.0` ou atualizar para 26.11.2.\n• **Risco a dados:** baixo. A falha ocorre no primeiro comando do arquivo, antes de qualquer DDL, e o marcador de schema permanece em 26.10.1, deixando o banco limpo (análise da própria issue). A issue alerta para um risco residual: como a `main` trocou a instrução protegida por um `CREATE INDEX` simples, uma migração parcialmente aplicada falharia com \"Duplicate key name\". Esse caso não é alcançável a partir desta falha.\n• **Relação com o SLO da Etapa 4:** o SLI 1, medido no proxy, conta todos os 502 desse período como eventos ruins. Considerando só o intervalo entre o log de falha do relator (22/11 02:40:30 BRT) e a publicação da 26.11.2 (06:22:22 BRT), são 3 h 41 min 52 s = **221,87 min** de indisponibilidade. Isso equivale a 221,87 ÷ 43,2 = **5,14 vezes o error budget mensal** do SLO de 99,9% e supera os 216 min do SLA. A disponibilidade do mês cairia para 1 − 221,87 ÷ 43.200 = **99,486%** (< 99,5%), o que daria crédito de 10% ao cliente e **Release Freeze** imediato pela política da Etapa 4."
+  },
+  {
+   "op": "fill_rows",
+   "table": 5,
+   "start_row": 2,
+   "rows": [
+    [
+     "08/11 07:16",
+     "Aberto o PR [#6536](https://github.com/usememos/memos/pull/6536) \"perf(store): index attachments by memo\", que cria a migração `mysql/26.11/00__add_attachment_memo_index.sql`"
+    ],
+    [
+     "15/11 00:44",
+     "#6536 mesclado na `main`. Nesse momento, o [upgrade-smoke.yml](https://github.com/usememos/memos/blob/938ceae84223a0a7be77720359f2dabdacf97bb8/.github/workflows/upgrade-smoke.yml) testava `driver: [sqlite, mysql, postgres]` (MySQL = contêiner `mysql:8.4`), sem MariaDB"
+    ],
+    [
+     "15/11 22:01 / 22:12",
+     "Tag `26.11.1` criada e release [26.11.1](https://github.com/usememos/memos/releases/tag/26.11.1) publicada pelo release.yml (imagens `26.11.1`, `26.11` e `stable`); não houve rc para 26.11.x"
+    ],
+    [
+     "16/11 01:40",
+     "**Detecção:** um contribuidor abre o PR [#6571](https://github.com/usememos/memos/pull/6571) com o erro `Unknown column 'IS_VISIBLE'` reproduzido no MariaDB e a correção de 1 linha (remove `IS_VISIBLE <> 'YES'`), cerca de 3 h 28 min após a publicação"
+    ],
+    [
+     "16/11 10:13",
+     "#6571 mesclado na `main` (commit [`bdc41c23`](https://github.com/usememos/memos/commit/bdc41c2362b6e77eba49602018c081154243a50a))"
+    ],
+    [
+     "16/11 10:46 → 12:03",
+     "PR [#6572](https://github.com/usememos/memos/pull/6572) aberto e mesclado (28 arquivos, +532/−185): migração vira `CREATE INDEX` simples, correções de JSON e `ONLY_FULL_GROUP_BY`, e **MariaDB 11.4.13 entra nas suítes de store e no Upgrade Smoke** (4 alvos)"
+    ],
+    [
+     "16/11 a 22/11",
+     "A correção fica na `main` sem tag: 26.11.1 continua sendo a `stable`; entram mais 22 commits até a próxima tag (intervalo de 5 d 18 h 19 min entre o merge do #6572 e a 26.11.2)"
+    ],
+    [
+     "22/11 02:40",
+     "Log de falha do relator: `start migration currentSchemaVersion=26.10.1 targetSchemaVersion=26.11.1` → `memos failed … Error 1054`"
+    ],
+    [
+     "22/11 03:05",
+     "Aberta a issue [#6603](https://github.com/usememos/memos/issues/6603), já com causa raiz, verificação das imagens publicadas (26.11.1 contém `IS_VISIBLE`; `canary` não) e o contorno (fixar `26.11.0`)"
+    ],
+    [
+     "22/11 06:02 / 06:22",
+     "Tag `26.11.2` criada e release [26.11.2](https://github.com/usememos/memos/releases/tag/26.11.2) publicada, com a nota \"The 26.11.1 attachment index migration failed on MariaDB … MariaDB 11.4 is part of the store and upgrade test suites\" (em tradução livre: \"a migração do índice de anexos da 26.11.1 falhava no MariaDB … o MariaDB 11.4 faz parte das suítes de teste do store e de upgrade\")"
+    ],
+    [
+     "22/11 22:14",
+     "Mantenedor confirma: reproduziu no MariaDB 11.4.13, validou o upgrade para 26.11.2 sem reparo manual e fecha a issue (*completed*)"
+    ]
+   ],
+   "trim": true
+  },
+  {
+   "op": "set_cell",
+   "table": 5,
+   "row": 1,
+   "col": 1,
+   "text": "Data / Hora (BRT)"
+  },
+  {
+   "op": "set_cell",
+   "table": 6,
+   "row": 1,
+   "col": 1,
+   "text": "1. **Migração dependente de um dialeto específico num caminho compartilhado.** O MariaDB usa o mesmo driver e o mesmo diretório de migrações do MySQL (`driver=mysql`). A migração da 26.11 usava um recurso exclusivo do MySQL 8 (`information_schema.STATISTICS.IS_VISIBLE`; segundo a issue, o MariaDB expõe `IGNORED` no lugar) para uma verificação de idempotência. O código foi revisado e testado contra MySQL 8.4, onde funciona; o processo não tinha regra nem teste que impedisse metadados específicos de versão nas migrações compartilhadas ([diff do #6571](https://github.com/usememos/memos/pull/6571/files); arquivo na tag [26.11.1](https://github.com/usememos/memos/blob/938ceae84223a0a7be77720359f2dabdacf97bb8/store/migration/mysql/26.11/00__add_attachment_memo_index.sql)).\n2. **Matriz de CI sem MariaDB.** O pipeline permitiu o merge e a release porque nenhum job exercitava MariaDB. Na tag 26.11.1, o gate que roda antes de toda release, estável ou rc ([upgrade-smoke.yml](https://github.com/usememos/memos/blob/938ceae84223a0a7be77720359f2dabdacf97bb8/.github/workflows/upgrade-smoke.yml), chamado pelo release.yml) rodava `driver: [sqlite, mysql, postgres]`, e o `store/test` subia só `mysql:8.4`. O design doc, criado no próprio #6572 para descrever a situação anterior à correção, registra o mesmo: \"Upgrade Smoke has a three-driver matrix\" ([docs/design/mariadb-compatibility-testing.md](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/docs/design/mariadb-compatibility-testing.md)). O gate estava verde e mesmo assim deixava passar uma falha num banco usado por parte dos operadores.\n3. **Corte de release sem verificar correções pendentes e sem trilha de hotfix.** A criação da tag é manual (o release.yml só publica em push de tag) e não existe passo automático que bloqueie ou dispare uma release quando uma correção de migração/inicialização entra na `main`. Por isso a correção ficou 5 d 18 h 19 min na `main` enquanto `stable` seguia com o defeito, e acabou saindo numa release de patch junto com funcionalidades novas (26 commits entre 26.11.1 e 26.11.2). As versões 26.11.x também não passaram por rc.\n4. **Detecção dependente de usuários.** Não havia sinal automático (telemetria opcional, teste de upgrade num ambiente MariaDB real) que avisasse os mantenedores. A detecção chegou por um PR de contribuidor 3 h 28 min após a release, mas esse sinal não virou aviso aos operadores nem patch imediato."
+  },
+  {
+   "op": "fill_rows",
+   "table": 7,
+   "start_row": 2,
+   "rows": [
+    [
+     "1",
+     "Tornar obrigatórios (*required status check*) os jobs MariaDB do Upgrade Smoke e do Backend Tests para todo PR que toque `store/migration/**` (o alvo já existe desde o [#6572](https://github.com/usememos/memos/pull/6572)) e adicionar um teste/lint que rejeite referências a colunas de `information_schema` exclusivas de uma versão nas migrações `mysql/`",
+     "Prevenção",
+     "Dev / QA (mantenedores do store)",
+     "Alta"
+    ],
+    [
+     "2",
+     "Alerta pós-upgrade: no ambiente operado, readiness probe em `/healthz` com pager se a instância não ficar pronta em 5 min após trocar a imagem; no projeto, um job agendado que suba a imagem `stable` contra cada banco suportado e abra issue automaticamente se ela não iniciar",
+     "Detecção",
+     "SRE",
+     "Alta"
+    ],
+    [
+     "3",
+     "Rollout com rollback automático: nos exemplos de deploy (Compose/Kubernetes), fixar a imagem por digest, fazer backup do banco antes da migração e voltar para o digest anterior quando a migração falhar (a issue mostra que `26.11.0` era um alvo seguro)",
+     "Mitigação",
+     "DevOps / SRE",
+     "Média"
+    ],
+    [
+     "4",
+     "Política de release: correção de falha de inicialização ou migração recebe label `release-blocker` e exige release de patch em até 24 h, só com a correção; checklist de corte de tag pergunta \"há `fix` em `store/migration/**` mesclado e ainda não lançado?\"; enquanto o patch não sai, publicar aviso na página da release afetada; versões com migração nova passam por rc",
+     "Processo",
+     "Equipe de mantenedores (papel de release manager)",
+     "Alta"
+    ]
+   ],
+   "trim": true
+  },
+  {
+   "op": "fill_rows",
+   "table": 8,
+   "start_row": 2,
+   "rows": [
+    [
+     "A comunidade detectou e corrigiu rápido: o PR #6571 chegou cerca de 3 h 28 min após a release e foi mesclado em 8 h 33 min",
+     "A matriz de CI não cobria MariaDB, embora o driver `mysql` seja compartilhado; a lacuna só foi fechada depois do incidente (#6572)",
+     "A falha ocorre no primeiro comando da migração, antes de qualquer DDL: o banco ficou limpo e no schema 26.10.1, sem perda ou corrupção de dados"
+    ],
+    [
+     "A correção veio com engenharia, não só com remendo: o #6572 colocou MariaDB 11.4.13 nas suítes de store e no gate de release (Upgrade Smoke com 4 alvos)",
+     "Correção crítica pronta ficou ~6 dias sem tag; não há trilha de hotfix nem gatilho de release para falhas de inicialização",
+     "Existia contorno simples: `26.11.0` não tinha o diretório `26.11/` e iniciava sem tentar a migração; a imagem `canary` já trazia a correção"
+    ],
+    [
+     "A issue trouxe causa raiz, logs, passos de reprodução e inspeção das imagens publicadas; a 26.11.2 saiu 3 h 17 min depois, com nota explícita, e o mantenedor validou o upgrade em MariaDB antes de fechar",
+     "Releases de patch misturam funcionalidades e correções (26 commits entre 26.11.1 e 26.11.2), o que aumenta o risco de cada patch; a detecção depende de usuários",
+     "MySQL 8.x, o alvo principal, não foi afetado porque a coluna existe nele"
+    ]
+   ],
+   "trim": true
+  },
+  {
+   "op": "allow_row_break",
+   "tables": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "op": "repeat_header",
+   "tables": [
+    5,
+    7,
+    8
+   ]
+  },
+  {
+   "op": "drop_empty_before_breaks"
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+﻿FILE C:\Users\Lucas Ribeiro\analise-sre-memos\relatorio\_tmp_aux\02_Template_Mapeamento_Automacao_e_Amostragem_SRE.docx  tables=5 paras=274 pages=3
+   1            col=326400 it=0 b=-1 sz=15 pbb=0 st=Normal :: TEMPLATE AUXILIAR — ETAPAS 2 E 3|
+   2            col=666666 it=-1 b=0 sz=10,5 pbb=0 st=Normal :: Mapeamento de Automação (Toil), Amostragem de Issues/PRs e Kanban SRE|
+   3 T1r1c1     col=FFFFFF it=0 b=-1 sz=9 pbb=0 st=Normal :: Aluno(s)||
+   4 T1r1c2     col=FFFFFF it=0 b=-1 sz=9 pbb=0 st=Normal :: Projeto GitHub||
+   5 T1r1c3     col=FFFFFF it=0 b=-1 sz=9 pbb=0 st=Normal :: Link do Repositório||
+   6 T1r1c4     col=FFFFFF it=0 b=-1 sz=9 pbb=0 st=Normal :: Data||
+   7 T1eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+   8 T1r2c1     col=666666 it=-1 b=0 sz=9 pbb=0 st=Normal :: [Nome(s)]||
+   9 T1r2c2     col=666666 it=-1 b=0 sz=9 pbb=0 st=Normal :: [owner/repo]||
+  10 T1r2c3     col=666666 it=-1 b=0 sz=9 pbb=0 st=Normal :: [https://github.com/...]||
+  11 T1r2c4     col=666666 it=-1 b=0 sz=9 pbb=0 st=Normal :: [DD/MM/AAAA]||
+  12 T1eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+  13            col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: |
+  14            col=326400 it=0 b=-1 sz=13 pbb=0 st=Normal :: 1. Mapeamento de Automações (.github/workflows e Actions)|
+  15 T2r1c1     col=FFFFFF it=0 b=-1 sz=9 pbb=0 st=Normal :: #||
+  16 T2r1c2     col=FFFFFF it=0 b=-1 sz=9 pbb=0 st=Normal :: Arquivo / Workflow (Link)||
+  17 T2r1c3     col=FFFFFF it=0 b=-1 sz=9 pbb=0 st=Normal :: Gatilho (Trigger)||
+  18 T2r1c4     col=FFFFFF it=0 b=-1 sz=9 pbb=0 st=Normal :: O que Executa||
+  19 T2r1c5     col=FFFFFF it=0 b=-1 sz=9 pbb=0 st=Normal :: Toil Substituído||
+  20 T2eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+  21 T2r2c1     col=222222 it=0 b=0 sz=9 pbb=0 st=Normal :: 1||
+  22 T2r2c2     col=666666 it=-1 b=0 sz=9 pbb=0 st=Normal :: [nome.yml — link]||
+  23 T2r2c3     col=666666 it=-1 b=0 sz=9 pbb=0 st=Normal :: [push / PR / cron]||
+  24 T2r2c4     col=666666 it=-1 b=0 sz=9 pbb=0 st=Normal :: [Resumo das etapas]||
+  25 T2r2c5     col=666666 it=-1 b=0 sz=9 pbb=0 st=Normal :: [Trabalho manual eliminado]||
+  26 T2eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+  27 T2r3c1     col=222222 it=0 b=0 sz=9 pbb=0 st=Normal :: 2||
+  28 T2r3c2     col=666666 it=-1 b=0 sz=9 pbb=0 st=Normal :: [nome.yml — link]||
+  29 T2r3c3     col=666666 it=-1 b=0 sz=9 pbb=0 st=Normal :: [push / PR / cron]||
+  30 T2r3c4     col=666666 it=-1 b=0 sz=9 pbb=0 st=Normal :: [Resumo das etapas]||
+  31 T2r3c5     col=666666 it=-1 b=0 sz=9 pbb=0 st=Normal :: [Trabalho manual eliminado]||
+  32 T2eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+  33 T2r4c1     col=222222 it=0 b=0 sz=9 pbb=0 st=Normal :: 3||
+  34 T2r4c2     col=666666 it=-1 b=0 sz=9 pbb=0 st=Normal :: [nome.yml — link]||
+  35 T2r4c3     col=666666 it=-1 b=0 sz=9 pbb=0 st=Normal :: [push / PR / cron]||
+  36 T2r4c4     col=666666 it=-1 b=0 sz=9 pbb=0 st=Normal :: [Resumo das etapas]||
+  37 T2r4c5     col=666666 it=-1 b=0 sz=9 pbb=0 st=Normal :: [Trabalho manual eliminado]||
+  38 T2eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+  39 T2r5c1     col=222222 it=0 b=0 sz=9 pbb=0 st=Normal :: 4||
+  40 T2r5c2     col=666666 it=-1 b=0 sz=9 pbb=0 st=Normal :: [nome.yml — link]||
+  41 T2r5c3     col=666666 it=-1 b=0 sz=9 pbb=0 st=Normal :: [push / PR / cron]||
+  42 T2r5c4     col=666666 it=-1 b=0 sz=9 pbb=0 st=Normal :: [Resumo das etapas]||
+  43 T2r5c5     col=666666 it=-1 b=0 sz=9 pbb=0 st=Normal :: [Trabalho manual eliminado]||
+  44 T2eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+  45 T2r6c1     col=222222 it=0 b=0 sz=9 pbb=0 st=Normal :: 5||
+  46 T2r6c2     col=666666 it=-1 b=0 sz=9 pbb=0 st=Normal :: [nome.yml — link]||
+  47 T2r6c3     col=666666 it=-1 b=0 sz=9 pbb=0 st=Normal :: [push / PR / cron]||
+  48 T2r6c4     col=666666 it=-1 b=0 sz=9 pbb=0 st=Normal :: [Resumo das etapas]||
+  49 T2r6c5     col=666666 it=-1 b=0 sz=9 pbb=0 st=Normal :: [Trabalho manual eliminado]||
+  50 T2eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+  51 T2r7c1     col=222222 it=0 b=0 sz=9 pbb=0 st=Normal :: 6||
+  52 T2r7c2     col=666666 it=-1 b=0 sz=9 pbb=0 st=Normal :: [nome.yml — link]||
+  53 T2r7c3     col=666666 it=-1 b=0 sz=9 pbb=0 st=Normal :: [push / PR / cron]||
+  54 T2r7c4     col=666666 it=-1 b=0 sz=9 pbb=0 st=Normal :: [Resumo das etapas]||
+  55 T2r7c5     col=666666 it=-1 b=0 sz=9 pbb=0 st=Normal :: [Trabalho manual eliminado]||
+  56 T2eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+  57            col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: |
+  58            col=326400 it=0 b=-1 sz=13 pbb=0 st=Normal :: 2. Ficha de Amostragem Real (25 Itens Recentes — Issues / PRs)|
+  59 T3r1c1     col=FFFFFF it=0 b=-1 sz=8,5 pbb=0 st=Normal :: #||
+  60 T3r1c2     col=FFFFFF it=0 b=-1 sz=8,5 pbb=0 st=Normal :: Item Real (Número, Título e Link)||
+  61 T3r1c3     col=FFFFFF it=0 b=-1 sz=8,5 pbb=0 st=Normal :: Tipo||
+  62 T3r1c4     col=FFFFFF it=0 b=-1 sz=8,5 pbb=0 st=Normal :: Classificação SRE (Marque X)||
+  63 T3r1c5     col=FFFFFF it=0 b=-1 sz=8,5 pbb=0 st=Normal :: Status||
+  64 T3eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+  65 T3r2c1     col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: 1||
+  66 T3r2c2     col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [#ID — Título e link]||
+  67 T3r2c3     col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Issue / PR]||
+  68 T3r2c4     col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: [ ] Ops/Bug (Toil)   [ ] Eng/Automação||
+  69 T3r2c5     col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Aberta / Fechada]||
+  70 T3eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+  71 T3r3c1     col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: 2||
+  72 T3r3c2     col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [#ID — Título e link]||
+  73 T3r3c3     col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Issue / PR]||
+  74 T3r3c4     col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: [ ] Ops/Bug (Toil)   [ ] Eng/Automação||
+  75 T3r3c5     col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Aberta / Fechada]||
+  76 T3eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+  77 T3r4c1     col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: 3||
+  78 T3r4c2     col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [#ID — Título e link]||
+  79 T3r4c3     col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Issue / PR]||
+  80 T3r4c4     col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: [ ] Ops/Bug (Toil)   [ ] Eng/Automação||
+  81 T3r4c5     col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Aberta / Fechada]||
+  82 T3eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+  83 T3r5c1     col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: 4||
+  84 T3r5c2     col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [#ID — Título e link]||
+  85 T3r5c3     col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Issue / PR]||
+  86 T3r5c4     col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: [ ] Ops/Bug (Toil)   [ ] Eng/Automação||
+  87 T3r5c5     col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Aberta / Fechada]||
+  88 T3eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+  89 T3r6c1     col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: 5||
+  90 T3r6c2     col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [#ID — Título e link]||
+  91 T3r6c3     col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Issue / PR]||
+  92 T3r6c4     col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: [ ] Ops/Bug (Toil)   [ ] Eng/Automação||
+  93 T3r6c5     col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Aberta / Fechada]||
+  94 T3eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+  95 T3r7c1     col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: 6||
+  96 T3r7c2     col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [#ID — Título e link]||
+  97 T3r7c3     col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Issue / PR]||
+  98 T3r7c4     col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: [ ] Ops/Bug (Toil)   [ ] Eng/Automação||
+  99 T3r7c5     col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Aberta / Fechada]||
+ 100 T3eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+ 101 T3r8c1     col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: 7||
+ 102 T3r8c2     col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [#ID — Título e link]||
+ 103 T3r8c3     col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Issue / PR]||
+ 104 T3r8c4     col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: [ ] Ops/Bug (Toil)   [ ] Eng/Automação||
+ 105 T3r8c5     col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Aberta / Fechada]||
+ 106 T3eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+ 107 T3r9c1     col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: 8||
+ 108 T3r9c2     col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [#ID — Título e link]||
+ 109 T3r9c3     col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Issue / PR]||
+ 110 T3r9c4     col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: [ ] Ops/Bug (Toil)   [ ] Eng/Automação||
+ 111 T3r9c5     col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Aberta / Fechada]||
+ 112 T3eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+ 113 T3r10c1    col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: 9||
+ 114 T3r10c2    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [#ID — Título e link]||
+ 115 T3r10c3    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Issue / PR]||
+ 116 T3r10c4    col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: [ ] Ops/Bug (Toil)   [ ] Eng/Automação||
+ 117 T3r10c5    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Aberta / Fechada]||
+ 118 T3eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+ 119 T3r11c1    col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: 10||
+ 120 T3r11c2    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [#ID — Título e link]||
+ 121 T3r11c3    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Issue / PR]||
+ 122 T3r11c4    col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: [ ] Ops/Bug (Toil)   [ ] Eng/Automação||
+ 123 T3r11c5    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Aberta / Fechada]||
+ 124 T3eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+ 125 T3r12c1    col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: 11||
+ 126 T3r12c2    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [#ID — Título e link]||
+ 127 T3r12c3    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Issue / PR]||
+ 128 T3r12c4    col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: [ ] Ops/Bug (Toil)   [ ] Eng/Automação||
+ 129 T3r12c5    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Aberta / Fechada]||
+ 130 T3eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+ 131 T3r13c1    col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: 12||
+ 132 T3r13c2    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [#ID — Título e link]||
+ 133 T3r13c3    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Issue / PR]||
+ 134 T3r13c4    col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: [ ] Ops/Bug (Toil)   [ ] Eng/Automação||
+ 135 T3r13c5    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Aberta / Fechada]||
+ 136 T3eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+ 137 T3r14c1    col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: 13||
+ 138 T3r14c2    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [#ID — Título e link]||
+ 139 T3r14c3    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Issue / PR]||
+ 140 T3r14c4    col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: [ ] Ops/Bug (Toil)   [ ] Eng/Automação||
+ 141 T3r14c5    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Aberta / Fechada]||
+ 142 T3eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+ 143 T3r15c1    col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: 14||
+ 144 T3r15c2    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [#ID — Título e link]||
+ 145 T3r15c3    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Issue / PR]||
+ 146 T3r15c4    col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: [ ] Ops/Bug (Toil)   [ ] Eng/Automação||
+ 147 T3r15c5    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Aberta / Fechada]||
+ 148 T3eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+ 149 T3r16c1    col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: 15||
+ 150 T3r16c2    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [#ID — Título e link]||
+ 151 T3r16c3    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Issue / PR]||
+ 152 T3r16c4    col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: [ ] Ops/Bug (Toil)   [ ] Eng/Automação||
+ 153 T3r16c5    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Aberta / Fechada]||
+ 154 T3eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+ 155 T3r17c1    col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: 16||
+ 156 T3r17c2    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [#ID — Título e link]||
+ 157 T3r17c3    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Issue / PR]||
+ 158 T3r17c4    col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: [ ] Ops/Bug (Toil)   [ ] Eng/Automação||
+ 159 T3r17c5    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Aberta / Fechada]||
+ 160 T3eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+ 161 T3r18c1    col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: 17||
+ 162 T3r18c2    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [#ID — Título e link]||
+ 163 T3r18c3    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Issue / PR]||
+ 164 T3r18c4    col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: [ ] Ops/Bug (Toil)   [ ] Eng/Automação||
+ 165 T3r18c5    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Aberta / Fechada]||
+ 166 T3eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+ 167 T3r19c1    col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: 18||
+ 168 T3r19c2    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [#ID — Título e link]||
+ 169 T3r19c3    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Issue / PR]||
+ 170 T3r19c4    col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: [ ] Ops/Bug (Toil)   [ ] Eng/Automação||
+ 171 T3r19c5    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Aberta / Fechada]||
+ 172 T3eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+ 173 T3r20c1    col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: 19||
+ 174 T3r20c2    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [#ID — Título e link]||
+ 175 T3r20c3    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Issue / PR]||
+ 176 T3r20c4    col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: [ ] Ops/Bug (Toil)   [ ] Eng/Automação||
+ 177 T3r20c5    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Aberta / Fechada]||
+ 178 T3eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+ 179 T3r21c1    col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: 20||
+ 180 T3r21c2    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [#ID — Título e link]||
+ 181 T3r21c3    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Issue / PR]||
+ 182 T3r21c4    col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: [ ] Ops/Bug (Toil)   [ ] Eng/Automação||
+ 183 T3r21c5    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Aberta / Fechada]||
+ 184 T3eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+ 185 T3r22c1    col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: 21||
+ 186 T3r22c2    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [#ID — Título e link]||
+ 187 T3r22c3    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Issue / PR]||
+ 188 T3r22c4    col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: [ ] Ops/Bug (Toil)   [ ] Eng/Automação||
+ 189 T3r22c5    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Aberta / Fechada]||
+ 190 T3eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+ 191 T3r23c1    col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: 22||
+ 192 T3r23c2    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [#ID — Título e link]||
+ 193 T3r23c3    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Issue / PR]||
+ 194 T3r23c4    col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: [ ] Ops/Bug (Toil)   [ ] Eng/Automação||
+ 195 T3r23c5    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Aberta / Fechada]||
+ 196 T3eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+ 197 T3r24c1    col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: 23||
+ 198 T3r24c2    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [#ID — Título e link]||
+ 199 T3r24c3    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Issue / PR]||
+ 200 T3r24c4    col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: [ ] Ops/Bug (Toil)   [ ] Eng/Automação||
+ 201 T3r24c5    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Aberta / Fechada]||
+ 202 T3eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+ 203 T3r25c1    col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: 24||
+ 204 T3r25c2    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [#ID — Título e link]||
+ 205 T3r25c3    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Issue / PR]||
+ 206 T3r25c4    col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: [ ] Ops/Bug (Toil)   [ ] Eng/Automação||
+ 207 T3r25c5    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Aberta / Fechada]||
+ 208 T3eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+ 209 T3r26c1    col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: 25||
+ 210 T3r26c2    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [#ID — Título e link]||
+ 211 T3r26c3    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Issue / PR]||
+ 212 T3r26c4    col=222222 it=0 b=0 sz=8,5 pbb=0 st=Normal :: [ ] Ops/Bug (Toil)   [ ] Eng/Automação||
+ 213 T3r26c5    col=666666 it=-1 b=0 sz=8,5 pbb=0 st=Normal :: [Aberta / Fechada]||
+ 214 T3eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+ 215            col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: |
+ 216            col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: |
+ 217            col=326400 it=0 b=-1 sz=13 pbb=0 st=Normal :: 3. Consolidação da Regra dos 50% (Ops Cap)|
+ 218 T4r1c1     col=FFFFFF it=0 b=-1 sz=9 pbb=0 st=Normal :: Métrica SRE||
+ 219 T4r1c2     col=FFFFFF it=0 b=-1 sz=9 pbb=0 st=Normal :: Fórmula||
+ 220 T4r1c3     col=FFFFFF it=0 b=-1 sz=9 pbb=0 st=Normal :: Valor Encontrado||
+ 221 T4eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+ 222 T4r2c1     col=254B00 it=0 b=-1 sz=9 pbb=0 st=Normal :: Total de Itens (N)||
+ 223 T4r2c2     col=222222 it=0 b=0 sz=9 pbb=0 st=Normal :: Contagem de itens válidos amostrados (mín. 20)||
+ 224 T4r2c3     col=666666 it=-1 b=0 sz=9 pbb=0 st=Normal :: [ ___ itens ]||
+ 225 T4eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+ 226 T4r3c1     col=254B00 it=0 b=-1 sz=9 pbb=0 st=Normal :: Carga de Ops / Bugs / Toil (%)||
+ 227 T4r3c2     col=222222 it=0 b=0 sz=9 pbb=0 st=Normal :: (Itens Ops/Bug ÷ N) × 100||
+ 228 T4r3c3     col=666666 it=-1 b=0 sz=9 pbb=0 st=Normal :: [ ___ % ]||
+ 229 T4eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+ 230 T4r4c1     col=254B00 it=0 b=-1 sz=9 pbb=0 st=Normal :: Carga de Engenharia / Automação (%)||
+ 231 T4r4c2     col=222222 it=0 b=0 sz=9 pbb=0 st=Normal :: (Itens Eng/Automação ÷ N) × 100||
+ 232 T4r4c3     col=666666 it=-1 b=0 sz=9 pbb=0 st=Normal :: [ ___ % ]||
+ 233 T4eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+ 234 T4r5c1     col=254B00 it=0 b=-1 sz=9 pbb=0 st=Normal :: Limite de 50% Ultrapassado?||
+ 235 T4r5c2     col=222222 it=0 b=0 sz=9 pbb=0 st=Normal :: Ops (%) > 50%||
+ 236 T4r5c3     col=666666 it=-1 b=0 sz=9 pbb=0 st=Normal :: [ Sim / Não ]||
+ 237 T4eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+ 238 T4r6c1     col=254B00 it=0 b=-1 sz=9 pbb=0 st=Normal :: Cenário SRE Identificado||
+ 239 T4r6c2     col=222222 it=0 b=0 sz=9 pbb=0 st=Normal :: Cenário 1 (<20%) | Cenário 2 (>50%) | Cenário 3 (~50/50)||
+ 240 T4r6c3     col=666666 it=-1 b=0 sz=9 pbb=0 st=Normal :: [ Cenário ___ ]||
+ 241 T4eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+ 242 T4r7c1     col=254B00 it=0 b=-1 sz=9 pbb=0 st=Normal :: Ação da Válvula de Segurança||
+ 243 T4r7c2     col=222222 it=0 b=0 sz=9 pbb=0 st=Normal :: Devolver excesso de Ops para Dev se Ops > 50%||
+ 244 T4r7c3     col=666666 it=-1 b=0 sz=9 pbb=0 st=Normal :: [ Justifique ]||
+ 245 T4eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+ 246            col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: |
+ 247            col=326400 it=0 b=-1 sz=13 pbb=0 st=Normal :: 4. Quadro Kanban SRE (Preenchido com Itens da Amostragem)|
+ 248            col=666666 it=-1 b=0 sz=9,5 pbb=0 st=Normal :: Legenda sugerida: identifique cada cartão com [OPS] (Bugs/Suporte/Toil) ou [ENG] (Engenharia/Automação/Melhoria).|
+ 249 T5r1c1     col=FFFFFF it=0 b=-1 sz=9 pbb=0 st=Normal :: Backlog||
+ 250 T5r1c2     col=FFFFFF it=0 b=-1 sz=9 pbb=0 st=Normal :: Em Progresso||
+ 251 T5r1c3     col=FFFFFF it=0 b=-1 sz=9 pbb=0 st=Normal :: Em Revisão||
+ 252 T5r1c4     col=FFFFFF it=0 b=-1 sz=9 pbb=0 st=Normal :: Concluído||
+ 253 T5eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+ 254 T5r2c1     col=222222 it=0 b=0 sz=9 pbb=0 st=Normal :: [ENG] #___ — ...||
+ 255 T5r2c2     col=222222 it=0 b=0 sz=9 pbb=0 st=Normal :: [ENG] #___ — ...||
+ 256 T5r2c3     col=222222 it=0 b=0 sz=9 pbb=0 st=Normal :: [ENG] #___ — ...||
+ 257 T5r2c4     col=222222 it=0 b=0 sz=9 pbb=0 st=Normal :: [ENG] #___ — ...||
+ 258 T5eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+ 259 T5r3c1     col=222222 it=0 b=0 sz=9 pbb=0 st=Normal :: [OPS] #___ — ...||
+ 260 T5r3c2     col=222222 it=0 b=0 sz=9 pbb=0 st=Normal :: [OPS] #___ — ...||
+ 261 T5r3c3     col=222222 it=0 b=0 sz=9 pbb=0 st=Normal :: [OPS] #___ — ...||
+ 262 T5r3c4     col=222222 it=0 b=0 sz=9 pbb=0 st=Normal :: [OPS] #___ — ...||
+ 263 T5eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+ 264 T5r4c1     col=222222 it=0 b=0 sz=9 pbb=0 st=Normal :: [ENG] #___ — ...||
+ 265 T5r4c2     col=222222 it=0 b=0 sz=9 pbb=0 st=Normal :: [OPS] #___ — ...||
+ 266 T5r4c3     col=222222 it=0 b=0 sz=9 pbb=0 st=Normal :: [ENG] #___ — ...||
+ 267 T5r4c4     col=222222 it=0 b=0 sz=9 pbb=0 st=Normal :: [OPS] #___ — ...||
+ 268 T5eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+ 269 T5r5c1     col=222222 it=0 b=0 sz=9 pbb=0 st=Normal :: [OPS] #___ — ...||
+ 270 T5r5c2     col=222222 it=0 b=0 sz=9 pbb=0 st=Normal :: [ENG] #___ — ...||
+ 271 T5r5c3     col=222222 it=0 b=0 sz=9 pbb=0 st=Normal :: [OPS] #___ — ...||
+ 272 T5r5c4     col=222222 it=0 b=0 sz=9 pbb=0 st=Normal :: [ENG] #___ — ...||
+ 273 T5eor      col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: ||
+ 274            col=222222 it=0 b=0 sz=10,5 pbb=0 st=Normal :: |
+TABLE 1 rows=2 cols=4
+  colw 1 = 128.05
+  colw 2 = 103.9
+  colw 3 = 168.85
+  colw 4 = 69.8
+TABLE 2 rows=7 cols=5
+  colw 1 = 22.5
+  colw 2 = 117.5
+  colw 3 = 70
+  colw 4 = 120.6
+  colw 5 = 140
+TABLE 3 rows=26 cols=5
+  colw 1 = 22.5
+  colw 2 = 173.1
+  colw 3 = 50
+  colw 4 = 160
+  colw 5 = 65
+TABLE 4 rows=7 cols=3
+  colw 1 = 150
+  colw 2 = 180.6
+  colw 3 = 140
+TABLE 5 rows=5 cols=4
+  colw 1 = 117.65
+  colw 2 = 117.65
+  colw 3 = 117.65
+  colw 4 = 117.65
+HEADER: /||Trabalho Prático N3 — Etapas 2 e 3 (Toil & Kanban)|Me. Sergio Souza Novak|Processo de Software — Engenharia de Software (UniRV)||||
+FOOTER: Página 1 de 3|
+SHAPES: 0 INLINE: 0

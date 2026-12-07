@@ -1,0 +1,719 @@
+{
+ "pf": {
+  "body": 13,
+  "h2": 14,
+  "h3": 13
+ },
+ "keep_gray": [
+  "Mapeamento de Automação (Toil), Amostragem"
+ ],
+ "ops": [
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_paragraph": "1. Mapeamento de Automações"
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "Workflows do GitHub Actions (todos os 8 do repositório):"
+    }
+   ]
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_table": 2
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "Automações fora de `.github/workflows`:",
+     "keep_with_next": true
+    }
+   ]
+  },
+  {
+   "op": "clone_table",
+   "from": 2,
+   "as": 6,
+   "target": {
+    "after_table": 2
+   },
+   "rows": 5
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_table": 2
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "Não existem no clone: `Makefile`, `.goreleaser*`, `dependabot.yml` ou `renovate.json`, nem template de PR ([dados/COLETA.md](https://github.com/LcAllmeida/analise-sre-memos/blob/main/dados/COLETA.md), seção 1). A ausência de bot de dependências significa que atualizações como [#6558](https://github.com/usememos/memos/pull/6558) (golang.org/x/net) e [#6453](https://github.com/usememos/memos/pull/6453) (Go 1.27.2 e CVEs) são PRs abertos manualmente."
+    }
+   ]
+  },
+  {
+   "op": "replace_text",
+   "find": "(25 Itens Recentes",
+   "replace": "(30 Itens Recentes"
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_paragraph": "2. Ficha de Amostragem Real"
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "Amostra sistemática de 30 itens (23 PRs e 7 issues) dos 248 criados em 07/10/2026–06/12/2026, classificados pela regra definida antes da classificação (seção 3.0 do Relatório Completo (01)). Dados estruturados: [analise/amostra.json](https://github.com/LcAllmeida/analise-sre-memos/blob/main/analise/amostra.json)."
+    }
+   ]
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_paragraph": "2. Ficha de Amostragem Real"
+   },
+   "paragraphs": [
+    {
+     "style": "bullet",
+     "text": "**População:** os 248 itens dos últimos 60 dias, ordenados por data de criação crescente (desempate pelo número); posição 1 = [#6439](https://github.com/usememos/memos/pull/6439) (07/10), posição 248 = item mais recente."
+    },
+    {
+     "style": "bullet",
+     "text": "**Técnica:** amostragem **sistemática** de n = 30. Passo k = 248 ÷ 30 = **8,2667**. Ponto inicial **4** (centro do primeiro intervalo, arredonda(k ÷ 2) = 4), fixado antes de ver os itens. Posição do i-ésimo item: arredonda(4 + (i − 1) × 8,2667), para i = 1…30. Resultado: posições 4, 12, 21, 29, 37, … , 235, 244. O passo fracionário espalha a amostra pelos 60 dias inteiros (primeiro item em 07/10, último em 05/12) sem escolher itens \"interessantes\"."
+    },
+    {
+     "style": "bullet",
+     "text": "**Substituições:** a regra era trocar pelo item seguinte se o sorteado fosse spam ou duplicata sem conteúdo. **Nenhuma troca foi necessária.** O caso mais próximo, o PR [#6486](https://github.com/usememos/memos/pull/6486) (sem descrição), tem 3 commits de código e continua o PR [#6473](https://github.com/usememos/memos/pull/6473) (bridge AppPort). Por isso foi mantido."
+    },
+    {
+     "style": "bullet",
+     "text": "**Composição obtida:** 23 PRs e 7 issues (23 ÷ 30 = 76,7% PR; na população, 163 ÷ 248 = 65,7% são PRs)."
+    }
+   ]
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_table": 3
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "**Nota sobre o tamanho da ficha.** O modelo traz 25 linhas; a amostra oficial do trabalho tem **30 itens** (o enunciado admite de 20 a 30), por isso a ficha foi estendida para 30 linhas e o título passou de \"25 Itens\" para \"30 Itens\". É a mesma amostra, com a mesma classificação, da tabela 3.1 do Relatório Completo (01), onde está também a justificativa de cada item."
+    }
+   ]
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_table": 4
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "Contagem: Ops/Bug = itens 2, 3, 5, 7, 8, 10, 12, 13, 14, 15, 16, 17, 19, 20, 22, 23, 25, 27, 29, 30 = **20**; Engenharia = itens 1, 4, 6, 9, 11, 18, 21, 24, 26, 28 = **10**."
+    },
+    {
+     "style": "body",
+     "text": "**Sensibilidade às decisões ambíguas.** Se as duas traduções (#6523, #6541) fossem Engenharia, Ops = 18 ÷ 30 = 60,00%. Se, além delas, a correção de teste (#6584) e o bump de dependência (#6558) também fossem, Ops = 16 ÷ 30 = 53,33%. Há ainda o [#6711](https://github.com/usememos/memos/issues/6711): foi aberto no modelo de bug, mas o PR ligado ([#6714](https://github.com/usememos/memos/pull/6714)) acrescenta uma configuração nova de User-Agent. Reclassificado sozinho como Engenharia, Ops = 19 ÷ 30 = 63,33%. Só no cenário extremo de inverter **as cinco** decisões ambíguas ao mesmo tempo (#6523, #6541, #6584, #6558 e #6711) Ops chegaria a 15 ÷ 30 = 50,00%, exatamente no limite (Cenário 3: Equilíbrio Ideal 50/50, limítrofe). Em qualquer combinação menor, Ops fica acima de 50%. A conclusão (Cenário 2) se sustenta pela regra definida antes da classificação, e a margem não é folgada."
+    },
+    {
+     "style": "body",
+     "text": "**Válvula de Segurança: o que fazer.** Num projeto aberto não existe um time de Ops separado. A válvula aqui significa devolver a carga de correção a quem produz a mudança, em vez de deixar os poucos mantenedores (um único time em [CODEOWNERS](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/CODEOWNERS)) absorverem tudo:"
+    },
+    {
+     "style": "num",
+     "text": "1. O autor de uma funcionalidade fica responsável pelos bugs dela por um período após o merge (ex.: bugs de editor após [#6466](https://github.com/usememos/memos/pull/6466), como [#6480](https://github.com/usememos/memos/issues/6480))."
+    },
+    {
+     "style": "num",
+     "text": "2. PRs de nova funcionalidade só são aceitos se trouxerem testes de regressão e, quando mexem em banco, passarem no [upgrade-smoke.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/upgrade-smoke.yml)."
+    },
+    {
+     "style": "num",
+     "text": "3. Parte do tempo de engenharia vai para eliminar as fontes de toil vistas na amostra: plataforma de tradução para os PRs de i18n (#6523, #6541), Dependabot/Renovate para bumps (#6558) e triagem automática por label para os 41 itens sem Issue Type."
+    },
+    {
+     "style": "body",
+     "text": "Quando a fração de Ops cair abaixo de 50%, a Válvula de Segurança é desligada."
+    }
+   ]
+  },
+  {
+   "op": "replace_placeholder_paragraph",
+   "match": "Legenda sugerida",
+   "text": "**Legenda dos cartões:** [OPS] = Ops / Bugs / Suporte (toil), fundo laranja; [ENG] = Engenharia / Automação, fundo verde, as mesmas cores da Figura {{fig:f_kanban}}."
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_paragraph": "4. Quadro Kanban SRE"
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "Imagem: Figura {{fig:f_kanban}} (gerada de [analise/kanban.html](https://github.com/LcAllmeida/analise-sre-memos/blob/main/analise/kanban.html)). Regra objetiva de coluna, baseada no estado real em 06/12/2026:"
+    },
+    {
+     "style": "bullet",
+     "text": "**Backlog** = issue aberta sem PR aberto ligado a ela."
+    },
+    {
+     "style": "bullet",
+     "text": "**Em Progresso** = issue aberta com PR aberto que a referencia (verificado na página da issue)."
+    },
+    {
+     "style": "bullet",
+     "text": "**Em Revisão** = PR aberto."
+    },
+    {
+     "style": "bullet",
+     "text": "**Concluído** = PR mesclado ou issue fechada como *completed*. Para não passar de 16 cartões, entram os **8 concluídos mais recentes** da amostra. Itens fechados sem merge ou *not planned* (#6443, #6470, #6486, #6668) foram descartados e não aparecem no quadro."
+    }
+   ]
+  },
+  {
+   "op": "insert_paragraphs",
+   "target": {
+    "after_table": 5
+   },
+   "paragraphs": [
+    {
+     "style": "body",
+     "text": "Total: 16 cartões (12 [OPS], 4 [ENG]). O quadro repete o diagnóstico da Regra dos 50%: o fluxo recente, sobretudo a coluna Concluído (7 de 8 cartões são OPS), é dominado por correções."
+    }
+   ]
+  },
+  {
+   "op": "insert_image",
+   "target": {
+    "after_table": 5
+   },
+   "path": "../evidencias/13_kanban_sre.png",
+   "width_cm": 13,
+   "id": "f_kanban",
+   "caption": "Quadro Kanban SRE ilustrativo com 16 cartões da amostra (12 [OPS] e 4 [ENG]), estado real em 06/12/2026.",
+   "source": "https://github.com/LcAllmeida/analise-sre-memos/blob/main/analise/kanban.html",
+   "source_label": "analise/kanban.html (repositório do trabalho)",
+   "crop": {
+    "x0": 12,
+    "x1": 1588,
+    "y0": 10,
+    "y1": 1170
+   }
+  },
+  {
+   "op": "set_cell",
+   "table": 1,
+   "row": 2,
+   "col": 1,
+   "text": "Lucas Ribeiro de Almeida Marques"
+  },
+  {
+   "op": "set_cell",
+   "table": 1,
+   "row": 2,
+   "col": 2,
+   "text": "usememos/memos"
+  },
+  {
+   "op": "set_cell",
+   "table": 1,
+   "row": 2,
+   "col": 3,
+   "text": "https://github.com/usememos/memos"
+  },
+  {
+   "op": "set_cell",
+   "table": 1,
+   "row": 2,
+   "col": 4,
+   "text": "06/12/2026"
+  },
+  {
+   "op": "fill_rows",
+   "table": 2,
+   "start_row": 2,
+   "rows": [
+    [
+     "1",
+     "[backend-tests.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/backend-tests.yml) — \"Backend Tests\"",
+     "`push` na `main`; `pull_request` para `main` quando mudam `**.go`, `go.mod/go.sum`, `store/migration/**`, `.golangci.yaml`, a action `setup-go` ou o próprio workflow",
+     "Job *Static Checks*: `go mod tidy` + `git diff --exit-code`, `go fix -diff`, golangci-lint v2.14.0. Job *tests* em matriz (store, server, internal, other): `go test` (com `-race` exceto store); a suíte store roda em SQLite, MySQL, MariaDB e PostgreSQL; cobertura enviada ao Codecov só em push na `main`",
+     "Rodar à mão testes unitários e de integração em 4 bancos a cada PR, revisar dependências sujas e estilo Go linha a linha. Print: Figura 5 do Relatório Completo (01)"
+    ],
+    [
+     "2",
+     "[frontend-tests.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/frontend-tests.yml) — \"Frontend Tests\"",
+     "`push` na `main`; `pull_request` para `main` com mudanças em `web/**`, `server/frontend/**` ou na action `setup-web`",
+     "Jobs *Lint* (`pnpm lint` + `pnpm test`), *Build* (`pnpm build`) e *Offline* (compila o binário Go e roda `pnpm test:offline` com Playwright/Chromium)",
+     "Instalar dependências, rodar lint, testes e build do frontend manualmente e abrir o navegador para testar o modo offline"
+    ],
+    [
+     "3",
+     "[proto-linter.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/proto-linter.yml) — \"Proto Linter\"",
+     "`push` na `main`; `pull_request` com mudanças em `proto/**`",
+     "`buf lint` e `buf format -d` nos arquivos `.proto` da API",
+     "Revisar à mão o contrato da API (nomes, formatação, regras de estilo dos Protocol Buffers) em cada PR"
+    ],
+    [
+     "4",
+     "[upgrade-smoke.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/upgrade-smoke.yml) — \"Upgrade Smoke\"",
+     "`pull_request` para `main` com mudanças em migrações, `store/db/**`, Dockerfile, scripts de release etc.; `workflow_call` (chamado pelo release.yml); `workflow_dispatch` (manual)",
+     "Matriz *Upgrade from previous stable* em **sqlite, mysql, mariadb, postgres** (`TestMigration`, `TestUpgrade`, `TestFreshInstall`); *release-smoke* (instalação nova e upgrade pela imagem de release, `release_smoke_test.sh`); teste do `entrypoint.sh`",
+     "Subir manualmente uma instância da versão estável anterior em cada banco, atualizar e conferir se a migração roda — exatamente a verificação que faltou para MariaDB no [#6603](https://github.com/usememos/memos/issues/6603). Print: Figura 4 do Relatório Completo (01)"
+    ],
+    [
+     "5",
+     "[release.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/release.yml) — \"Release\"",
+     "`push` de tag `[1-9][0-9].*` (ex.: `26.11.2`); `workflow_dispatch` (só build, sem publicar)",
+     "Gate `upgrade-smoke` (instalação nova e upgrade da estável anterior; roda antes de toda release, estável ou rc) → `prepare` (versão e tag anterior) → build do frontend → **7 binários** (linux amd64/arm64/armv7, darwin amd64/arm64, windows amd64/arm64) → `checksums.txt` → GitHub Release (notas geradas, `prerelease` para rc, `make_latest` só estável) → imagens Docker linux/amd64, arm/v7, arm64 → tags `<versão>`, `YY.MM` e `stable` no Docker Hub (`neosmemo/memos`) e GHCR",
+     "Compilar para 7 plataformas, calcular hashes, criar a página de release, construir e enviar imagens multi-arquitetura e reapontar a tag `stable` à mão a cada versão. Print: Figura 3 do Relatório Completo (01)"
+    ],
+    [
+     "6",
+     "[build-canary-image.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/build-canary-image.yml) — \"Build Canary Image\"",
+     "`push` na `main`",
+     "Build do frontend e imagem linux/amd64 + arm64 com versão de desenvolvimento pela data do commit; publica `neosmemo/memos:canary` e `ghcr.io/usememos/memos:canary`",
+     "Gerar e publicar manualmente builds de teste para quem quer validar a `main` antes da release. Print: Figura 6 do Relatório Completo (01)"
+    ],
+    [
+     "7",
+     "[stale.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/stale.yml) — \"Manage Stale Issues and Pull Requests\"",
+     "`schedule` cron `17 2 * * *` (diário, 02:17 UTC); `workflow_dispatch`",
+     "`actions/stale` v11: marca issues/PRs com label `Stale` após 30 dias sem atividade e fecha após mais 7; remove o label se houver atualização; até 100 operações por execução",
+     "Triagem manual de itens abandonados (ler, comentar e fechar um a um). Ex.: [#6470](https://github.com/usememos/memos/issues/6470) recebeu `Stale` e foi fechada como *not planned*"
+    ],
+    [
+     "8",
+     "[demo-deploy.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/demo-deploy.yml) — \"Demo Deploy\"",
+     "Somente `workflow_dispatch` (manual)",
+     "`curl -X POST` no deploy hook do Render (segredo `RENDER_DEPLOY_HOOK`)",
+     "Entrar no painel do provedor para reimplantar a demo. Automação parcial: o disparo continua humano (3 execuções manuais entre 02 e 06/12/2026, datas em UTC, na página de runs coletada)"
+    ]
+   ],
+   "trim": true
+  },
+  {
+   "op": "repeat_header",
+   "tables": [
+    6
+   ]
+  },
+  {
+   "op": "set_col_widths",
+   "table": 6,
+   "widths": [
+    22.5,
+    117.5,
+    70,
+    120.6,
+    140
+   ]
+  },
+  {
+   "op": "set_cell",
+   "table": 6,
+   "row": 1,
+   "col": 2,
+   "text": "Arquivo (Link)"
+  },
+  {
+   "op": "set_cell",
+   "table": 6,
+   "row": 1,
+   "col": 3,
+   "text": "Evento"
+  },
+  {
+   "op": "fill_rows",
+   "table": 6,
+   "start_row": 2,
+   "rows": [
+    [
+     "9",
+     "[scripts/Dockerfile](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/scripts/Dockerfile)",
+     "Usado pelo release.yml e pelo build-canary-image.yml",
+     "Build multi-stage (golang:1.27.4-alpine → alpine:3.21), binário estático, `VOLUME /var/opt/memos`, porta 5230; o `entrypoint.sh` inicia como root, ajusta as permissões do volume e roda o memos como usuário não-root (UID 10001) via `su-exec`",
+     "Instalar Go/dependências e configurar servidor à mão (fim do servidor *snowflake*)"
+    ],
+    [
+     "10",
+     "[CODEOWNERS](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/CODEOWNERS)",
+     "Abertura de PR",
+     "Atribui o time de moderadores como revisor padrão de todo o repositório",
+     "Escolher manualmente quem revisa cada PR"
+    ],
+    [
+     "11",
+     "[.github/ISSUE_TEMPLATE](https://github.com/usememos/memos/tree/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/ISSUE_TEMPLATE)",
+     "Abertura de issue",
+     "Formulários `bug_report.yml` e `feature_request.yml`; issue em branco desativada; dúvidas redirecionadas para Discussions/docs",
+     "Pedir ao relator versão, passos e logs em cada issue; separar suporte de bug"
+    ],
+    [
+     "12",
+     "[.github/actions](https://github.com/usememos/memos/tree/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/actions) (`setup-go`, `setup-web`)",
+     "Reutilizadas pelos workflows",
+     "Instalação padronizada de Go (versão do `go.mod`, cache) e de pnpm/Node 24 com `--frozen-lockfile`",
+     "Manter a mesma configuração de ambiente copiada em vários workflows"
+    ]
+   ],
+   "trim": true
+  },
+  {
+   "op": "fill_rows",
+   "table": 3,
+   "start_row": 2,
+   "rows": [
+    [
+     "1",
+     "[#6443](https://github.com/usememos/memos/pull/6443) — Adicionar campo de filtro `has_attachment` aos memos",
+     "PR",
+     "[ ] Ops/Bug (Toil)   **[X] Eng/Automação**",
+     "Fechado sem merge"
+    ],
+    [
+     "2",
+     "[#6452](https://github.com/usememos/memos/pull/6452) — API: token de página só quando há mais resultados",
+     "PR",
+     "**[X] Ops/Bug (Toil)**   [ ] Eng/Automação",
+     "Mesclado"
+    ],
+    [
+     "3",
+     "[#6461](https://github.com/usememos/memos/pull/6461) — Auth: expor falhas do store de PAT em vez de 401 silencioso",
+     "PR",
+     "**[X] Ops/Bug (Toil)**   [ ] Eng/Automação",
+     "Mesclado"
+    ],
+    [
+     "4",
+     "[#6470](https://github.com/usememos/memos/issues/6470) — Controles centralizados de Spaces para administradores",
+     "Issue",
+     "[ ] Ops/Bug (Toil)   **[X] Eng/Automação**",
+     "Fechada (*not planned*, após `Stale`)"
+    ],
+    [
+     "5",
+     "[#6478](https://github.com/usememos/memos/pull/6478) — Store: um PAT corrompido não deve invalidar todos os tokens",
+     "PR",
+     "**[X] Ops/Bug (Toil)**   [ ] Eng/Automação",
+     "Aberto"
+    ],
+    [
+     "6",
+     "[#6486](https://github.com/usememos/memos/pull/6486) — Atributos de manifesto do bridge AppPort",
+     "PR",
+     "[ ] Ops/Bug (Toil)   **[X] Eng/Automação**",
+     "Fechado sem merge"
+    ],
+    [
+     "7",
+     "[#6497](https://github.com/usememos/memos/pull/6497) — Servidor: tirar 404 de *well-known* da política de cache",
+     "PR",
+     "**[X] Ops/Bug (Toil)**   [ ] Eng/Automação",
+     "Mesclado"
+    ],
+    [
+     "8",
+     "[#6506](https://github.com/usememos/memos/pull/6506) — Web: codificar nomes de arquivo nas URLs de anexos",
+     "PR",
+     "**[X] Ops/Bug (Toil)**   [ ] Eng/Automação",
+     "Mesclado"
+    ],
+    [
+     "9",
+     "[#6514](https://github.com/usememos/memos/pull/6514) — Exportação de memos como download em streaming, só admin",
+     "PR",
+     "[ ] Ops/Bug (Toil)   **[X] Eng/Automação**",
+     "Mesclado"
+    ],
+    [
+     "10",
+     "[#6523](https://github.com/usememos/memos/pull/6523) — i18n: traduzir textos de limites de uso para turco",
+     "PR",
+     "**[X] Ops/Bug (Toil)**   [ ] Eng/Automação",
+     "Mesclado"
+    ],
+    [
+     "11",
+     "[#6533](https://github.com/usememos/memos/pull/6533) — Adicionar desenhos com `@usememos/canvas`",
+     "PR",
+     "[ ] Ops/Bug (Toil)   **[X] Eng/Automação**",
+     "Mesclado"
+    ],
+    [
+     "12",
+     "[#6541](https://github.com/usememos/memos/pull/6541) — i18n: traduzir textos de limites de uso para espanhol",
+     "PR",
+     "**[X] Ops/Bug (Toil)**   [ ] Eng/Automação",
+     "Mesclado"
+    ],
+    [
+     "13",
+     "[#6550](https://github.com/usememos/memos/issues/6550) — Listas numeradas acima de 10 quebram de linha",
+     "Issue",
+     "**[X] Ops/Bug (Toil)**   [ ] Eng/Automação",
+     "Fechada (*completed*)"
+    ],
+    [
+     "14",
+     "[#6558](https://github.com/usememos/memos/pull/6558) — Atualizar golang.org/x/net para v0.62.0 (DoS no parse de HTML)",
+     "PR",
+     "**[X] Ops/Bug (Toil)**   [ ] Eng/Automação",
+     "Mesclado"
+    ],
+    [
+     "15",
+     "[#6567](https://github.com/usememos/memos/pull/6567) — Editor: preservar código inline ao colar URL",
+     "PR",
+     "**[X] Ops/Bug (Toil)**   [ ] Eng/Automação",
+     "Mesclado"
+    ],
+    [
+     "16",
+     "[#6576](https://github.com/usememos/memos/pull/6576) — Web: copiar link de compartilhamento sem a Clipboard API",
+     "PR",
+     "**[X] Ops/Bug (Toil)**   [ ] Eng/Automação",
+     "Mesclado"
+    ],
+    [
+     "17",
+     "[#6584](https://github.com/usememos/memos/pull/6584) — Teste web: fixtures de estatísticas ao meio-dia local",
+     "PR",
+     "**[X] Ops/Bug (Toil)**   [ ] Eng/Automação",
+     "Mesclado"
+    ],
+    [
+     "18",
+     "[#6594](https://github.com/usememos/memos/issues/6594) — Abrir o menu de contexto com clique direito",
+     "Issue",
+     "[ ] Ops/Bug (Toil)   **[X] Eng/Automação**",
+     "Fechada (*completed*)"
+    ],
+    [
+     "19",
+     "[#6608](https://github.com/usememos/memos/pull/6608) — Servidor: InvalidArgument para áudio que o Gemini não aceita",
+     "PR",
+     "**[X] Ops/Bug (Toil)**   [ ] Eng/Automação",
+     "Mesclado"
+    ],
+    [
+     "20",
+     "[#6623](https://github.com/usememos/memos/pull/6623) — Fileserver: cookie de sessão expirado vira anônimo, não 500",
+     "PR",
+     "**[X] Ops/Bug (Toil)**   [ ] Eng/Automação",
+     "Mesclado"
+    ],
+    [
+     "21",
+     "[#6640](https://github.com/usememos/memos/issues/6640) — Anexos Excalidraw editáveis com prévia PNG",
+     "Issue",
+     "[ ] Ops/Bug (Toil)   **[X] Eng/Automação**",
+     "Aberta"
+    ],
+    [
+     "22",
+     "[#6651](https://github.com/usememos/memos/pull/6651) — SSO: plural da contagem de escopos por idioma e traduções erradas",
+     "PR",
+     "**[X] Ops/Bug (Toil)**   [ ] Eng/Automação",
+     "Mesclado"
+    ],
+    [
+     "23",
+     "[#6659](https://github.com/usememos/memos/issues/6659) — Assunto ASCII longo de e-mail passa de 998 caracteres",
+     "Issue",
+     "**[X] Ops/Bug (Toil)**   [ ] Eng/Automação",
+     "Aberta"
+    ],
+    [
+     "24",
+     "[#6668](https://github.com/usememos/memos/pull/6668) — Docs: GIF de demonstração no README",
+     "PR",
+     "[ ] Ops/Bug (Toil)   **[X] Eng/Automação**",
+     "Fechado sem merge"
+    ],
+    [
+     "25",
+     "[#6676](https://github.com/usememos/memos/pull/6676) — Web: traduzir título do diálogo de usuário e Quick Find como frases",
+     "PR",
+     "**[X] Ops/Bug (Toil)**   [ ] Eng/Automação",
+     "Mesclado"
+    ],
+    [
+     "26",
+     "[#6685](https://github.com/usememos/memos/pull/6685) — Spaces: admins podem editar memos compartilhados",
+     "PR",
+     "[ ] Ops/Bug (Toil)   **[X] Eng/Automação**",
+     "Aberto"
+    ],
+    [
+     "27",
+     "[#6693](https://github.com/usememos/memos/pull/6693) — Markdown: manter autolinks `www` como escritos nos snippets",
+     "PR",
+     "**[X] Ops/Bug (Toil)**   [ ] Eng/Automação",
+     "Aberto"
+    ],
+    [
+     "28",
+     "[#6702](https://github.com/usememos/memos/issues/6702) — Reordenar Spaces no seletor",
+     "Issue",
+     "[ ] Ops/Bug (Toil)   **[X] Eng/Automação**",
+     "Aberta"
+    ],
+    [
+     "29",
+     "[#6711](https://github.com/usememos/memos/issues/6711) — OAuth2 do SSO não define User-Agent e quebra provedores",
+     "Issue",
+     "**[X] Ops/Bug (Toil)**   [ ] Eng/Automação",
+     "Aberta"
+    ],
+    [
+     "30",
+     "[#6721](https://github.com/usememos/memos/pull/6721) — Exportação deve funcionar com media type inválido de anexo",
+     "PR",
+     "**[X] Ops/Bug (Toil)**   [ ] Eng/Automação",
+     "Aberto"
+    ]
+   ],
+   "trim": true
+  },
+  {
+   "op": "fill_rows",
+   "table": 4,
+   "start_row": 2,
+   "rows": [
+    [
+     null,
+     null,
+     "30 itens (23 PRs, 7 issues)\nPeríodo observado: últimos 60 dias (07/10 a 06/12/2026); amostra sistemática sobre 248 itens"
+    ],
+    [
+     null,
+     null,
+     "(20 ÷ 30) × 100 = **66,67%**\nRegra SRE: no máximo 50% → **ultrapassado**"
+    ],
+    [
+     null,
+     null,
+     "(10 ÷ 30) × 100 = **33,33%**\nRegra SRE: no mínimo 50% → **abaixo**"
+    ],
+    [
+     null,
+     null,
+     "**Sim**: 66,67% > 50% → **limite ultrapassado em 16,67 pontos percentuais**."
+    ],
+    [
+     null,
+     null,
+     "**Cenário 2: Sobrecarga de Ops**\nRegra: < 20% Ops = Cenário 1: Sistema Maduro; ≈ 50/50 = Cenário 3: Equilíbrio Ideal 50/50; > 50% Ops = Cenário 2: Sobrecarga de Ops. Com 66,67%, o projeto está fora da faixa de equilíbrio e longe do Cenário 1"
+    ],
+    [
+     null,
+     null,
+     "**Sim**\nCom Ops acima de 50%, o Google SRE manda devolver o excesso de trabalho operacional aos desenvolvedores do produto até a carga voltar ao limite. Detalhe abaixo"
+    ]
+   ],
+   "trim": false
+  },
+  {
+   "op": "fill_rows",
+   "table": 5,
+   "start_row": 2,
+   "rows": [
+    [
+     "[ENG] [#6702](https://github.com/usememos/memos/issues/6702) — Reordenar Spaces no seletor",
+     "[ENG] [#6640](https://github.com/usememos/memos/issues/6640) — Anexos Excalidraw editáveis (PR aberto [#6663](https://github.com/usememos/memos/pull/6663))",
+     "[OPS] [#6478](https://github.com/usememos/memos/pull/6478) — PAT corrompido invalida todos os tokens",
+     "[OPS] [#6567](https://github.com/usememos/memos/pull/6567) — Preservar código inline ao colar URL"
+    ],
+    [
+     "",
+     "[OPS] [#6659](https://github.com/usememos/memos/issues/6659) — Assunto de e-mail > 998 caracteres (PR aberto [#6661](https://github.com/usememos/memos/pull/6661))",
+     "[ENG] [#6685](https://github.com/usememos/memos/pull/6685) — Admins editam memos compartilhados",
+     "[OPS] [#6576](https://github.com/usememos/memos/pull/6576) — Copiar link sem Clipboard API"
+    ],
+    [
+     "",
+     "[OPS] [#6711](https://github.com/usememos/memos/issues/6711) — User-Agent no OAuth2 do SSO (PR aberto [#6714](https://github.com/usememos/memos/pull/6714))",
+     "[OPS] [#6693](https://github.com/usememos/memos/pull/6693) — Autolinks `www` nos snippets",
+     "[OPS] [#6584](https://github.com/usememos/memos/pull/6584) — Teste de estatísticas dependente de fuso"
+    ],
+    [
+     "",
+     "",
+     "[OPS] [#6721](https://github.com/usememos/memos/pull/6721) — Exportação com media type inválido",
+     "[ENG] [#6594](https://github.com/usememos/memos/issues/6594) — Menu de contexto com clique direito"
+    ],
+    [
+     "",
+     "",
+     "",
+     "[OPS] [#6608](https://github.com/usememos/memos/pull/6608) — Áudio não suportado pelo Gemini dava 500"
+    ],
+    [
+     "",
+     "",
+     "",
+     "[OPS] [#6623](https://github.com/usememos/memos/pull/6623) — Cookie expirado dava 500"
+    ],
+    [
+     "",
+     "",
+     "",
+     "[OPS] [#6651](https://github.com/usememos/memos/pull/6651) — Plural e traduções do SSO"
+    ],
+    [
+     "",
+     "",
+     "",
+     "[OPS] [#6676](https://github.com/usememos/memos/pull/6676) — Traduções como frases inteiras"
+    ]
+   ],
+   "trim": true
+  },
+  {
+   "op": "shade_tags",
+   "table": 5,
+   "empty": "FFFFFF",
+   "rules": [
+    {
+     "tag": "[OPS]",
+     "fill": "FFD8C2",
+     "color": "B23A06"
+    },
+    {
+     "tag": "[ENG]",
+     "fill": "CDECCF",
+     "color": "1F6F30"
+    }
+   ]
+  },
+  {
+   "op": "allow_row_break",
+   "tables": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "op": "repeat_header",
+   "tables": [
+    2,
+    3,
+    5
+   ]
+  },
+  {
+   "op": "drop_empty_before_breaks"
+  }
+ ]
+}

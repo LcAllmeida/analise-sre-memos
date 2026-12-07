@@ -1,13 +1,14 @@
 <#
 .SYNOPSIS
   Monta o relatorio a partir do modelo do professor + um JSON de conteudo.
-  Uso:  powershell -NoProfile -ExecutionPolicy Bypass -File montar.ps1 -Content conteudo.json [-Output saida.docx] [-NoPdf] [-Strict]
+  Uso:  powershell -NoProfile -ExecutionPolicy Bypass -File montar.ps1 -Content conteudo.json [-Output saida.docx] [-Template modelo.docx] [-NoPdf] [-Strict]
+  -Template (alias de -Model): modelo de origem; padrao = modelo 01. Para outros modelos, o JSON pode trazer "pf" e "keep_gray" (ver FORMATO_CONTEUDO.md).
   Formato do JSON: ver FORMATO_CONTEUDO.md. Este arquivo e' ASCII de proposito (PowerShell 5.1).
 #>
 param(
   [Parameter(Mandatory=$true)][string]$Content,
   [string]$Output = '',
-  [string]$Model = 'C:\Users\Lucas Ribeiro\Downloads\Trabalho Sergio\01_Modelo_Relatorio_Completo_Trabalho_N3.docx',
+  [Alias('Template')][string]$Model = 'C:\Users\Lucas Ribeiro\Downloads\Trabalho Sergio\01_Modelo_Relatorio_Completo_Trabalho_N3.docx',
   [switch]$NoPdf,
   [switch]$Strict
 )
@@ -424,7 +425,9 @@ function Scan-Leftovers($doc) {
   $found = New-Object System.Collections.Generic.List[string]
   foreach ($p in $doc.Paragraphs) {
     $r = $p.Range; $t = $r.Text
-    if ($t.Length -lt 2 -or $t.Contains('em Projeto Real do GitHub')) { continue }   # subtitulo do modelo e' cinza itálico legitimo
+    if ($t.Length -lt 2) { continue }
+    $skip = $false; foreach ($k in $script:keepGray) { if ($t.Contains($k)) { $skip = $true } }   # subtitulos do modelo sao cinza italico legitimo
+    if ($skip) { continue }
     $c = $doc.Range($r.Start, $r.Start + 1)
     if (($c.Font.Color -eq $GRAY -and $c.Font.Italic -ne 0) -or $t.Contains('___')) {
       $short = ($t -replace '[\r\a]', ' '); if ($short.Length -gt 70) { $short = $short.Substring(0, 70) + '...' }
@@ -436,6 +439,7 @@ function Scan-Leftovers($doc) {
 
 # ================= principal =================
 $spec = [IO.File]::ReadAllText($Content, [Text.Encoding]::UTF8) | ConvertFrom-Json
+$script:keepGray = @('em Projeto Real do GitHub'); if ($spec.keep_gray) { $script:keepGray += @($spec.keep_gray) }
 if (-not (Test-Path -LiteralPath $Model)) { throw "Modelo nao encontrado: $Model" }
 Copy-Item -LiteralPath $Model -Destination $Output -Force
 Log "Modelo copiado para $Output"
@@ -452,7 +456,10 @@ try {
   foreach ($t in $doc.Tables) { $i++; $tables[$i] = $t }
   Log "Documento aberto: $($doc.Tables.Count) tabelas, $($doc.Paragraphs.Count) paragrafos"
   # modelos de formato de paragrafo (do modelo intacto)
-  $script:PF = @{ body = $doc.Paragraphs.Item(8).Format.Duplicate; h2 = $doc.Paragraphs.Item(9).Format.Duplicate; h3 = $doc.Paragraphs.Item(30).Format.Duplicate }
+  # indices dos paragrafos-modelo: 8/9/30 no modelo 01; outros modelos informam "pf": {"body":n,"h2":n,"h3":n} no JSON
+  $pfi = @{ body = 8; h2 = 9; h3 = 30 }
+  if ($spec.pf) { foreach ($k in 'body', 'h2', 'h3') { if ($null -ne $spec.pf.$k) { $pfi[$k] = [int]$spec.pf.$k } } }
+  $script:PF = @{ body = $doc.Paragraphs.Item($pfi.body).Format.Duplicate; h2 = $doc.Paragraphs.Item($pfi.h2).Format.Duplicate; h3 = $doc.Paragraphs.Item($pfi.h3).Format.Duplicate }
   Normalize-PageBreaks $doc
   $opN = 0
   foreach ($op in $spec.ops) {
@@ -506,6 +513,11 @@ try {
         'clone_table' { Op-CloneTable $doc $tables $op }
         'delete_instruction_box' { $tables[1].Delete() }
         'replace_header' { Op-ReplaceHeader $doc $op }
+        'replace_text' {
+          # troca texto no corpo mantendo a formatacao original (ex.: titulo do modelo)
+          $r = $doc.Content; $f = $r.Find; $f.ClearFormatting(); $f.Replacement.ClearFormatting()
+          if (-not $f.Execute([string]$op.find, $true, $false, $false, $false, $false, $true, 0, $false, [string]$op.replace, 1)) { throw "replace_text: '$($op.find)' nao encontrado" }
+        }
         'page_break_before' { $p = Find-BodyPara $doc ([string]$op.match) $(if ($op.occurrence) { [int]$op.occurrence } else { 1 }); $p.Format.PageBreakBefore = $(if ($op.value -eq $false) { 0 } else { -1 }) }
         default { throw "operacao desconhecida: $name" }
       }
