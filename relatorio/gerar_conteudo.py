@@ -202,7 +202,7 @@ for r in tabs21[0][2]:
 rows = [[x if i == 0 else fx(x) if i < 3 else x for i, x in enumerate(r)] for r in rows]
 OPS_FILL.append(fill(5, rows))
 OPS_FILL.append({'op': 'set_col_widths', 'table': 5, 'widths': [24, 116, 98, 233]})
-OPS_FILL.append(setc(5, 1, 4, 'O que executa e toil eliminado (o que evita fazer manualmente)'))
+OPS_FILL.append(setc(5, 1, 4, 'O que Executa e Toil Eliminado (O que Evita Fazer Manualmente)'))
 # paragrafo "Automacoes fora..." + tabela extra
 tk = tgt_table(5)
 ps = [b for b in s21 if b[0] == 'p']
@@ -211,7 +211,7 @@ ops, fixes = clone(5, 16, tk, 5, [24, 116, 98, 233])
 OPS_FIRST += ops; OPS_FILL += fixes
 rows = [[r[0], fx(r[1]), fx(r[2]), '**O que executa:** %s\n**Toil eliminado:** %s' % (fx(r[3]), fx(r[4]))] for r in tabs21[1][2]]
 OPS_FILL.append(fill(16, rows))
-OPS_FILL.append(setc(16, 1, 4, 'O que executa e toil eliminado'))
+OPS_FILL.append(setc(16, 1, 4, 'O que Executa e Toil Eliminado'))
 OPS_FIRST.append(P(tk, fx(ps[2][1])))
 # figuras de workflows
 OPS_FIRST.append(fig(tk, '02_workflows_pasta',
@@ -282,7 +282,7 @@ s32 = sec(E3, '3.2', '3.3')
 tk32h = tgt_par('3.2 Cálculo da Regra')
 OPS_FIRST.append(paras_from([b for b in s32 if b[0] in ('p', 'ul')][:2], tk32h))
 t32 = [b for b in s32 if b[0] == 'table'][0]
-OPS_FILL.append(fill(8, [[r[0], fx(r[1]), fx(r[2])] for r in t32[2]], start=2, trim=False))
+OPS_FILL.append(fill(8, [[None, fx(r[1]), fx(r[2])] for r in t32[2]], start=2, trim=False))  # coluna 1 = rotulos do modelo 01
 tk8 = tgt_table(8)
 rest = []
 tb_seen = 0; collecting = False
@@ -306,16 +306,19 @@ pre33 = []
 for b in s33:
     if b[0] == 'table': break
     pre33.append(b)
-OPS_FIRST.append(paras_from(pre33, tgt_par('3.3 Quadro Kanban')))
+_k = paras_from(pre33, tgt_par('3.3 Quadro Kanban'))
+_k['paragraphs'].append({'style': 'body', 'text': '**Legenda dos cartões:** [OPS] = Ops / Bugs / Suporte (toil), fundo laranja; [ENG] = Engenharia / Automação, fundo verde, as mesmas cores da Figura {{fig:f_kanban}}.'})
+OPS_FIRST.append(_k)
 t33 = [b for b in s33 if b[0] == 'table'][0]
 ncol = 4
 rows33 = []
 for r in t33[2]:
     rows33.append([fx(c) for c in r])
 OPS_FILL.append(fill(9, rows33, start=2))
+OPS_FILL.append({'op': 'shade_tags', 'table': 9, 'empty': 'FFFFFF', 'rules': [{'tag': '[OPS]', 'fill': 'FFD8C2', 'color': 'B23A06'}, {'tag': '[ENG]', 'fill': 'CDECCF', 'color': '1F6F30'}]})
 tk9 = tgt_table(9)
 OPS_FIRST.append(fig(tk9, '13_kanban_sre', 'Quadro Kanban SRE ilustrativo com 16 cartões da amostra (12 [OPS] e 4 [ENG]), estado real em 06/12/2026.',
-                     OWN + '/analise/kanban.html', label='analise/kanban.html (repositório do trabalho)', width=15, crop={'x0': 12, 'x1': 1588, 'y0': 10, 'y1': 1170}))
+                     OWN + '/analise/kanban.html', label='analise/kanban.html (repositório do trabalho)', width=13, crop={'x0': 12, 'x1': 1588, 'y0': 10, 'y1': 1170}))
 lastp = [b for b in s33 if b[0] == 'p'][-1]
 OPS_FIRST.append(P(tk9, fx(lastp[1])))
 
@@ -330,10 +333,10 @@ for b in E4:
 OPS_FIRST.append(paras_from(pre, tE4))
 s41 = sec(E4, '4.1', '4.2')
 tabs41 = [b for b in s41 if b[0] == 'table']
-OPS_FILL.append(fill(10, [[r[0], fx(r[1])] for r in tabs41[0][2]], start=2, trim=False))
+OPS_FILL.append(fill(10, [[None, fx(r[1])] for r in tabs41[0][2]], start=2, trim=False))  # coluna 1 = rotulos do modelo 01
 tk10 = tgt_table(10)
 OPS_FIRST.append(H3(tk10, 'Detalhamento das definições (SLI, SLO e SLA)'))
-ops, fixes = clone(4, 20, tk10, len(tabs41[1][2]) + 1, [88, 240, 143], header=['Nível', 'Indicador / meta definida', 'Justificativa para o domínio do projeto'])
+ops, fixes = clone(4, 20, tk10, len(tabs41[1][2]) + 1, [88, 240, 143], header=['Nível', 'Indicador / Meta Definida', 'Justificativa para o Domínio do Projeto'])
 OPS_FIRST += ops; OPS_FILL += fixes
 OPS_FILL.append(fill(20, [[fx(c) for c in r] for r in tabs41[1][2]]))
 ps41 = [b for b in s41 if b[0] == 'p']
@@ -341,32 +344,41 @@ OPS_FIRST.append(P(tk10, fx(ps41[-1][1])))
 # 4.2
 s42 = sec(E4, '4.2', '4.3')
 t42 = [b for b in s42 if b[0] == 'table']
-rows42 = [[r[0], '**Fórmula:** %s\n**Desenvolvimento:** %s' % (fx(r[1]), fx(r[2]))] for r in t42[0][2]]
+ROT42 = ['Error Budget Mensal (%)', 'Error Budget Mensal (minutos)', 'Simulação 1ª Semana (40% consumido)',
+         'Taxa de Queima (Burn Rate)', 'Projeção de Esgotamento', 'Saldo após a 1ª Semana']  # rotulos do modelo 01 (+ linhas extras)
+assert len(ROT42) == len(t42[0][2]), len(t42[0][2])
+rows42 = [[ROT42[i], '**Fórmula:** %s\n**Desenvolvimento:** %s' % (fx(r[1]), fx(r[2]))] for i, r in enumerate(t42[0][2])]
 frz = t42[1][2][2]  # linha 100%
-rows42.append(['Política de Release Freeze', '**Ao esgotar 100%% do budget:** %s' % fx(frz[1]) + chr(10) + '**Política por faixa de consumo (0–50%, 51–99%, 100%):** ver tabela a seguir.'])
+rows42.append(['Política de Release Freeze', '**Ao esgotar 100%% do budget:** %s' % fx(frz[1]) + chr(10) + '**Política por faixa de consumo (0–50%, 51–99%, 100%):** tabela a seguir.'])
 OPS_FILL.append(fill(11, rows42, start=2))
 tk11 = tgt_table(11)
 p42 = [b for b in s42 if b[0] == 'p']
 OPS_FIRST.append(P(tk11, fx(p42[0][1])))
 OPS_FIRST.append(H3(tk11, 'Política por faixa de consumo (ações no pipeline real do memos)'))
-ops, fixes = clone(3, 21, tk11, len(t42[1][2]) + 1, [120, 351], header=['Consumo do Error Budget', 'Ação obrigatória no pipeline de lançamentos'])
+ops, fixes = clone(3, 21, tk11, len(t42[1][2]) + 1, [120, 351], header=['Consumo do Error Budget', 'Ação Obrigatória no Pipeline de Lançamentos'])
 OPS_FIRST += ops; OPS_FILL += fixes
-OPS_FILL.append(fill(21, [[fx(c) for c in r] for r in t42[1][2]]))
+rows21 = [[fx(c) for c in r] for r in t42[1][2]]
+# sem repetir o texto do freeze: ele ja esta completo na linha 'Politica de Release Freeze' da tabela 11
+rows21[2][1] = '**Release Freeze:** congelamento total de novas funcionalidades; 100% do esforço vai para correções de confiabilidade e automação. As regras completas (tags, rc, PRs aceitos, rollback e critério de saída) estão na linha "Política de Release Freeze" da tabela anterior.'
+OPS_FILL.append(fill(21, rows21))
 # 4.3
 s43 = sec(E4, '4.3')
 p43 = [b for b in s43 if b[0] == 'p']
 OPS_FIRST.append(P(tgt_par('4.3 Matriz de Alertas'), fx(p43[0][1])))
 t43 = [b for b in s43 if b[0] == 'table'][0]
 OPS_FILL.append(fill(12, [[r[0], fx(r[1]), fx(r[2]).replace('**', ''), fx(r[3])] for r in t43[2]], start=2))
-OPS_FILL.append({'op': 'set_col_widths', 'table': 12, 'widths': [20, 185, 60, 206]})
-OPS_FILL.append(setc(12, 1, 3, 'Destino (Pager / Ticket / Log)'))
-OPS_FILL.append(setc(12, 1, 4, 'Ação esperada e justificativa SRE (regra de ouro do pager)'))
+OPS_FILL.append({'op': 'set_col_widths', 'table': 12, 'widths': [20, 172, 80, 199]})
+OPS_FILL.append(setc(12, 1, 3, 'Classificação (Pager / Ticket / Log)'))
+OPS_FILL.append(setc(12, 1, 4, 'Justificativa Técnica (Regra de Ouro do Pager) e Ação Esperada'))
 OPS_FILL.append(setc(13, 1, 1, fx(p43[1][1])))
+OPS_FILL.append({'op': 'tight_after_table', 'tables': [12]})  # espacador vazio do modelo entre a matriz e o quadro de plantao
 
 # ======================= ETAPA 5 =======================
 tE5 = tgt_par('Etapa 5 — Relatório Postmortem')
 p5 = [b for b in E5 if b[0] == 'p'][0][1]
-OPS_FIRST.append(P(tE5, fx(p5).replace('Figura {{fig:f_pm_issue}},', 'Figuras {{fig:f_pm_issue}} e {{fig:f_pm_issue2}},', 1)))
+_p5 = re.sub(r'Prints: Figura \{\{fig:f_pm_issue\}\},.*$', 'Prints: Figuras {{fig:f_pm_issue}} a {{fig:f_pm_rel}}.', fx(p5))
+assert 'Figuras {{fig:f_pm_issue}} a' in _p5, _p5
+OPS_FIRST.append(P(tE5, _p5))
 sid = sec(E5, 'Identificação', '1.')
 tid = [b for b in sid if b[0] == 'table'][0][2]
 d = {r[0]: r[1] for r in tid}
@@ -399,17 +411,17 @@ OPS_FILL.append(setc(15, 7, 2, 'O que funcionou bem, o que precisa melhorar e on
 tk15 = tgt_table(15)
 OPS_FIRST.append(H3(tk15, 'Cronologia detalhada (3)'))
 t3 = [b for b in s3 if b[0] == 'table'][0]
-ops, fixes = clone(3, 22, tk15, len(t3[2]) + 1, [105, 366], header=['Data / hora (BRT)', 'Evento registrado (com base na issue, nos PRs e nas releases)'])
+ops, fixes = clone(3, 22, tk15, len(t3[2]) + 1, [105, 366], header=['Data / Hora (BRT)', 'Evento Registrado (com base na Issue / PR / Release)'])
 OPS_FIRST += ops; OPS_FILL += fixes
 OPS_FILL.append(fill(22, [[fx(c) for c in r] for r in t3[2]]))
 OPS_FIRST.append(H3(tk15, 'Ações corretivas e preventivas (5)'))
 t5 = [b for b in s5 if b[0] == 'table'][0]
-ops, fixes = clone(7, 23, tk15, len(t5[2]) + 1, [18, 245, 55, 95, 58], header=t5[1])
+ops, fixes = clone(7, 23, tk15, len(t5[2]) + 1, [18, 245, 55, 95, 58], header=['#', 'Ação de Engenharia / Automação Proposta', 'Tipo', 'Responsável (Papel)', 'Prioridade'])
 OPS_FIRST += ops; OPS_FILL += fixes
 OPS_FILL.append(fill(23, [[fx(c) for c in r] for r in t5[2]]))
 OPS_FIRST.append(H3(tk15, 'Lições aprendidas (6)'))
 t6 = [b for b in s6 if b[0] == 'table'][0]
-ops, fixes = clone(4, 24, tk15, len(t6[2]) + 1, [157, 157, 157], header=t6[1])
+ops, fixes = clone(4, 24, tk15, len(t6[2]) + 1, [157, 157, 157], header=['O que Funcionou Bem', 'O que Precisa Melhorar', 'Onde Tivemos Sorte'])
 OPS_FIRST += ops; OPS_FILL += fixes
 OPS_FILL.append(fill(24, [[fx(c) for c in r] for r in t6[2]]))
 OPS_FIRST.append(H3(tk15, 'Evidências do incidente'))
@@ -437,6 +449,9 @@ for h in ['Etapa 2 — Mapeamento', 'Etapa 3 — Carga', 'Etapa 4 — Contrato',
     LAYOUT.append({'op': 'page_break_before', 'match': h, 'value': True})
 LAYOUT.append({'op': 'allow_row_break', 'tables': [3, 4, 5, 6, 8, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]})
 LAYOUT.append({'op': 'repeat_header', 'tables': [5, 7]})
+# paragrafo vazio do modelo depois do quadro de plantao (tabela 13) gerava uma pagina em branco antes da Etapa 5
+LAYOUT.append({'op': 'tight_after_table', 'tables': [13], 'delete_before_break': True})
+LAYOUT.append({'op': 'drop_empty_before_breaks'})  # evita paginas em branco antes das Etapas
 
 OPS = [o for o in OPS_FIRST if o] + OPS_FILL + LAYOUT
 json.dump({'ops': OPS}, open(os.path.join(BASE, 'conteudo.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

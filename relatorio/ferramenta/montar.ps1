@@ -162,6 +162,9 @@ function Write-ParaText($doc, $paraRange, [string]$text, $spec, [bool]$inCell, $
     $pr.Format.LeftIndent = 0; $pr.Format.FirstLineIndent = 0
     if ($spec.bullet) { $pr.Format.LeftIndent = 14; $pr.Format.FirstLineIndent = -10 }
     if ($spec.hang) { $pr.Format.LeftIndent = 16; $pr.Format.FirstLineIndent = -14 }
+    # paragrafo logo abaixo de uma tabela: garante respiro (o estilo do modelo tem SpaceBefore 0)
+    $pv = $pr.Previous(1)
+    if ($pv -and [bool]$pv.Range.Information(12) -and $pr.Format.SpaceBefore -lt 8) { $pr.Format.SpaceBefore = 8 }
     $fr = $pr.Range
     $fr.Font.Size = [single]$spec.size; $fr.Font.Color = $spec.color; $fr.Font.Bold = $spec.bold; $fr.Font.Italic = $spec.italic
   } else {
@@ -337,6 +340,25 @@ function Op-AddColumn($tables, $op) {
   for ($r = 2; $r -le $tbl.Rows.Count; $r++) { $tbl.Cell($r, $nc).Range.Text = '' }
   if ($op.widths) { Op-ColWidths $tables $op }
 }
+# sombreia celulas cujo texto comeca com uma etiqueta (ex.: [OPS]/[ENG] no Kanban) e colore/negrita a etiqueta
+function Op-ShadeTags($tables, $op) {
+  $tbl = $tables[[int]$op.table]
+  for ($r = 2; $r -le $tbl.Rows.Count; $r++) {
+    $cells = $tbl.Rows.Item($r).Cells
+    for ($c = 1; $c -le $cells.Count; $c++) {
+      $cell = $cells.Item($c); $t = $cell.Range.Text.Trim([char]13, [char]7, ' ')
+      if ($t.Length -eq 0) { if ($op.empty) { $cell.Shading.BackgroundPatternColor = (Hex2Bgr ([string]$op.empty)) }; continue }
+      foreach ($rule in @($op.rules)) {
+        $tag = [string]$rule.tag
+        if ($t.StartsWith($tag)) {
+          $cell.Shading.BackgroundPatternColor = (Hex2Bgr ([string]$rule.fill))
+          $s = $cell.Range.Start; $tr = $cell.Range; $tr.SetRange($s, $s + $tag.Length)
+          $tr.Font.Bold = -1; $tr.Font.Color = (Hex2Bgr ([string]$rule.color))
+        }
+      }
+    }
+  }
+}
 function Op-SetCellRaw($tbl, $r, $c, [string]$t) { $cr = $tbl.Cell($r, $c).Range; $cr.MoveEnd(1, -1) | Out-Null; $cr.Text = $t }
 function Op-ColWidths($tables, $op) {
   $tbl = $tables[[int]$op.table]; $tbl.AllowAutoFit = $false
@@ -459,7 +481,26 @@ try {
         'insert_paragraphs' { Op-Paragraphs $doc $tables $op }
         'insert_image' { Op-Image $doc $tables $op }
         'allow_row_break' { foreach ($tn in @($op.tables)) { $tables[[int]$tn].Rows.AllowBreakAcrossPages = -1 } }
-        'repeat_header' { foreach ($tn in @($op.tables)) { $tables[[int]$tn].Rows.Item(1).HeadingFormat = -1 } }
+        'repeat_header' { foreach ($tn in @($op.tables)) { $tables[[int]$tn].Rows.Item(1).HeadingFormat = -1; $tables[[int]$tn].Rows.Item(1).Range.ParagraphFormat.KeepWithNext = -1 } }
+        'shade_tags' { Op-ShadeTags $tables $op }
+        'drop_empty_before_breaks' {
+          # paragrafo vazio (fora de tabela) logo antes de um titulo com quebra de pagina pode virar uma pagina em branco
+          $paras = @($doc.Paragraphs); $nd = 0
+          for ($i = $paras.Count - 2; $i -ge 0; $i--) {
+            $p = $paras[$i]; $nx = $paras[$i + 1]
+            if ($p.Range.Text -eq "`r" -and -not [bool]$p.Range.Information(12) -and $nx.Format.PageBreakBefore -ne 0 -and -not [bool]$nx.Range.Information(12) -and $p.Range.InlineShapes.Count -eq 0) {
+              $pv = $p.Previous(1)
+              if ($pv -and [bool]$pv.Range.Information(12)) { $p.Range.Font.Size = 1; $p.Format.SpaceBefore = 0; $p.Format.SpaceAfter = 0; $p.Format.LineSpacingRule = 0 }  # nao pode apagar a marca logo apos tabela sem colar a tabela no titulo
+              else { $p.Range.Delete() | Out-Null }
+              $nd++
+            }
+          }
+          Log "Paragrafos vazios antes de quebra tratados: $nd"
+        }
+        'tight_after_table' { foreach ($tn in @($op.tables)) { $tr = $tables[[int]$tn].Range; $tr.Collapse(0); $p = $tr.Paragraphs.Item(1); if ($p.Range.Text -eq "`r" -and -not [bool]$p.Range.Information(12)) {
+            $nx = $p.Next(1)
+            if ($op.delete_before_break -and $nx -and $nx.Format.PageBreakBefore -ne 0 -and -not [bool]$nx.Range.Information(12)) { $p.Range.Delete() | Out-Null }
+            else { $p.Range.Font.Size = 4; $p.Format.SpaceBefore = 0; $p.Format.SpaceAfter = 0; $p.Format.LineSpacingRule = 0 } } } }
         'add_column' { Op-AddColumn $tables $op }
         'set_col_widths' { Op-ColWidths $tables $op }
         'clone_table' { Op-CloneTable $doc $tables $op }

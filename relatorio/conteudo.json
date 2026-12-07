@@ -59,7 +59,7 @@
    "paragraphs": [
     {
      "style": "body",
-     "text": "Fonte: pasta [.github/workflows](https://github.com/usememos/memos/tree/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows) no commit `16bcfc31` (8 arquivos YAML; a aba Actions, no print 03, lista também workflows dinâmicos do GitHub que não têm arquivo no repositório: Copilot, Copilot cloud agent, Copilot code review, Dependency Graph e um AppPort bridge desativado. Eles não entram no inventário abaixo), aba [Actions](https://github.com/usememos/memos/actions) e [Releases](https://github.com/usememos/memos/releases), coletados em 06/12/2026. Prints: Figura {{fig:f_pasta}} (os 8 arquivos), Figura {{fig:f_actions}} (execuções recentes), Figuras {{fig:f_wrel}} a {{fig:f_wcanary}} (código dos workflows)."
+     "text": "Fonte: pasta [.github/workflows](https://github.com/usememos/memos/tree/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows) no commit `16bcfc31` (8 arquivos YAML), aba [Actions](https://github.com/usememos/memos/actions) e [Releases](https://github.com/usememos/memos/releases), coletados em 06/12/2026. A aba Actions lista também workflows dinâmicos do GitHub que não têm arquivo no repositório (Copilot, Copilot cloud agent, Copilot code review, Dependency Graph e um AppPort bridge desativado); eles não entram no inventário abaixo. Prints: Figura {{fig:f_pasta}} (os 8 arquivos), Figura {{fig:f_actions}} (execuções recentes), Figuras {{fig:f_wrel}} a {{fig:f_wcanary}} (código dos workflows)."
     }
    ]
   },
@@ -445,7 +445,7 @@
    "paragraphs": [
     {
      "style": "body",
-     "text": "**Sensibilidade às decisões ambíguas.** Se as duas traduções (#6523, #6541) fossem Engenharia, Ops = 18 ÷ 30 = 60,00%. Se, além delas, a correção de teste (#6584) e o bump de dependência (#6558) também fossem, Ops = 16 ÷ 30 = 53,33%. Há ainda o [#6711](https://github.com/usememos/memos/issues/6711): foi aberto no modelo de bug, mas o PR ligado ([#6714](https://github.com/usememos/memos/pull/6714)) acrescenta uma configuração nova de User-Agent. Reclassificado sozinho como Engenharia, Ops = 19 ÷ 30 = 63,33%. Só no cenário extremo de inverter **as cinco** decisões ambíguas ao mesmo tempo (#6523, #6541, #6584, #6558 e #6711) Ops chegaria a 15 ÷ 30 = 50,00%, exatamente no limite (Cenário 3 limítrofe). Em qualquer combinação menor, Ops fica acima de 50%. A conclusão (Cenário 2) se sustenta pela regra definida antes da classificação, e a margem não é folgada."
+     "text": "**Sensibilidade às decisões ambíguas.** Se as duas traduções (#6523, #6541) fossem Engenharia, Ops = 18 ÷ 30 = 60,00%. Se, além delas, a correção de teste (#6584) e o bump de dependência (#6558) também fossem, Ops = 16 ÷ 30 = 53,33%. Há ainda o [#6711](https://github.com/usememos/memos/issues/6711): foi aberto no modelo de bug, mas o PR ligado ([#6714](https://github.com/usememos/memos/pull/6714)) acrescenta uma configuração nova de User-Agent. Reclassificado sozinho como Engenharia, Ops = 19 ÷ 30 = 63,33%. Só no cenário extremo de inverter **as cinco** decisões ambíguas ao mesmo tempo (#6523, #6541, #6584, #6558 e #6711) Ops chegaria a 15 ÷ 30 = 50,00%, exatamente no limite (Cenário 3: Equilíbrio Ideal 50/50, limítrofe). Em qualquer combinação menor, Ops fica acima de 50%. A conclusão (Cenário 2) se sustenta pela regra definida antes da classificação, e a margem não é folgada."
     }
    ]
   },
@@ -490,7 +490,7 @@
    "paragraphs": [
     {
      "style": "body",
-     "text": "**Válvula de segurança: o que fazer.** Num projeto aberto não existe um time de Ops separado. A válvula aqui significa devolver a carga de correção a quem produz a mudança, em vez de deixar os poucos mantenedores (um único time em [CODEOWNERS](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/CODEOWNERS)) absorverem tudo:"
+     "text": "**Válvula de Segurança: o que fazer.** Num projeto aberto não existe um time de Ops separado. A válvula aqui significa devolver a carga de correção a quem produz a mudança, em vez de deixar os poucos mantenedores (um único time em [CODEOWNERS](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/CODEOWNERS)) absorverem tudo:"
     }
    ]
   },
@@ -522,7 +522,7 @@
    "paragraphs": [
     {
      "style": "body",
-     "text": "Quando a fração de Ops cair abaixo de 50%, a válvula é desligada."
+     "text": "Quando a fração de Ops cair abaixo de 50%, a Válvula de Segurança é desligada."
     }
    ]
   },
@@ -555,6 +555,10 @@
     {
      "style": "bullet",
      "text": "**Concluído** = PR mesclado ou issue fechada como *completed*. Para não passar de 16 cartões, entram os **8 concluídos mais recentes** da amostra. Itens fechados sem merge ou *not planned* (#6443, #6470, #6486, #6668) foram descartados e não aparecem no quadro."
+    },
+    {
+     "style": "body",
+     "text": "**Legenda dos cartões:** [OPS] = Ops / Bugs / Suporte (toil), fundo laranja; [ENG] = Engenharia / Automação, fundo verde, as mesmas cores da Figura {{fig:f_kanban}}."
     }
    ]
   },
@@ -564,7 +568,7 @@
     "after_table": 9
    },
    "path": "../evidencias/13_kanban_sre.png",
-   "width_cm": 15,
+   "width_cm": 13,
    "id": "f_kanban",
    "caption": "Quadro Kanban SRE ilustrativo com 16 cartões da amostra (12 [OPS] e 4 [ENG]), estado real em 06/12/2026.",
    "source": "https://github.com/LcAllmeida/analise-sre-memos/blob/main/analise/kanban.html",
@@ -700,7 +704,7 @@
    "paragraphs": [
     {
      "style": "body",
-     "text": "Regra de ouro do pager (Beyer et al., 2016, cap. 6): **só acorda alguém o que exige ação humana imediata e afeta, ou vai afetar logo, o usuário**. O resto vira ticket (ação em horário comercial) ou log (registro sem ação)."
+     "text": "Regra de ouro do pager (Beyer et al., 2016, cap. 6): **só acorda alguém o que exige ação humana imediata e afeta, ou vai afetar logo, o usuário**. O resto vira **Alerta Informativo (Ticket/E-mail)** (horário comercial) ou **Registro de Log** (sem ação)."
     }
    ]
   },
@@ -712,7 +716,7 @@
    "paragraphs": [
     {
      "style": "body",
-     "text": "Incidente escolhido: **#6603**, o candidato recomendado em [dados/candidatos_postmortem.md](https://github.com/LcAllmeida/analise-sre-memos/blob/main/dados/candidatos_postmortem.md). A escolha foi mantida porque os dados não mostram falha: issue, PRs, tags e release conferem entre si, e no clone a tag `26.11.1` (commit [`938ceae`](https://github.com/usememos/memos/tree/938ceae84223a0a7be77720359f2dabdacf97bb8)) contém a migração com `IS_VISIBLE`, enquanto o intervalo `26.11.1..26.11.2` contém os commits do [#6571](https://github.com/usememos/memos/pull/6571) e do [#6572](https://github.com/usememos/memos/pull/6572). Horários em Brasília (BRT = UTC−3), convertidos dos timestamps UTC da API. Prints: Figuras {{fig:f_pm_issue}} e {{fig:f_pm_issue2}}, Figura {{fig:f_pm_pr}}, Figura {{fig:f_pm_pr2}}, Figura {{fig:f_pm_rel}}."
+     "text": "Incidente escolhido: **#6603**, o candidato recomendado em [dados/candidatos_postmortem.md](https://github.com/LcAllmeida/analise-sre-memos/blob/main/dados/candidatos_postmortem.md). A escolha foi mantida porque os dados não mostram falha: issue, PRs, tags e release conferem entre si, e no clone a tag `26.11.1` (commit [`938ceae`](https://github.com/usememos/memos/tree/938ceae84223a0a7be77720359f2dabdacf97bb8)) contém a migração com `IS_VISIBLE`, enquanto o intervalo `26.11.1..26.11.2` contém os commits do [#6571](https://github.com/usememos/memos/pull/6571) e do [#6572](https://github.com/usememos/memos/pull/6572). Horários em Brasília (BRT = UTC−3), convertidos dos timestamps UTC da API. Prints: Figuras {{fig:f_pm_issue}} a {{fig:f_pm_rel}}."
     }
    ]
   },
@@ -1091,7 +1095,7 @@
     ],
     [
      null,
-     "**Muralha da confusão**: o desenvolvedor entrega o código e \"joga por cima do muro\"; Ops, medido por estabilidade, resiste a mudanças e cria gates burocráticos; Dev, medido por features, procura atalhos. Uma migração que só falha em MariaDB vira briga sobre \"de quem é a culpa\".",
+     "**Muralha da Confusão**: o desenvolvedor entrega o código e \"joga por cima do muro\"; Ops, medido por estabilidade, resiste a mudanças e cria gates burocráticos; Dev, medido por features, procura atalhos. Uma migração que só falha em MariaDB vira briga sobre \"de quem é a culpa\".",
      "**Responsabilidade compartilhada**: os testes, o gate de upgrade e a publicação estão no mesmo repositório e são mantidos pelos mesmos desenvolvedores; a correção do [#6603](https://github.com/usememos/memos/issues/6603) veio acompanhada de **novo alvo MariaDB no CI** ([#6572](https://github.com/usememos/memos/pull/6572)). No modelo SRE, o conflito é resolvido por dados: o **error budget** (100% − SLO) diz quando se pode lançar features e quando se deve congelar e estabilizar (ver Etapa 4)."
     ]
    ],
@@ -1114,7 +1118,7 @@
     [
      "1",
      "[backend-tests.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/backend-tests.yml) — \"Backend Tests\"",
-     "`push` na `main`; `pull_request` para `main` quando mudam `**.go`, `go.mod/go.sum`, `store/migration/**`, `.golangci.yaml` ou o próprio workflow",
+     "`push` na `main`; `pull_request` para `main` quando mudam `**.go`, `go.mod/go.sum`, `store/migration/**`, `.golangci.yaml`, a action `setup-go` ou o próprio workflow",
      "**O que executa:** Job *Static Checks*: `go mod tidy` + `git diff --exit-code`, `go fix -diff`, golangci-lint v2.14.0. Job *tests* em matriz (store, server, internal, other): `go test` (com `-race` exceto store); a suíte store roda em SQLite, MySQL, MariaDB e PostgreSQL; cobertura enviada ao Codecov só em push na `main`\n**Toil eliminado:** Rodar à mão testes unitários e de integração em 4 bancos a cada PR, revisar dependências sujas e estilo Go linha a linha. Print: Figura {{fig:f_wback}}"
     ],
     [
@@ -1139,7 +1143,7 @@
      "5",
      "[release.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/release.yml) — \"Release\"",
      "`push` de tag `[1-9][0-9].*` (ex.: `26.11.2`); `workflow_dispatch` (só build, sem publicar)",
-     "**O que executa:** Gate `upgrade-smoke` (instalação nova e upgrade da estável anterior; roda antes de toda release, estável ou rc) → `prepare` (versão e tag anterior) → build do frontend → **7 binários** (linux amd64/arm64/armv7, darwin amd64/arm64, windows amd64/arm64) → `checksums.txt` → GitHub Release (notas geradas, `prerelease` para rc, `make_latest` só estável) → imagens Docker linux/amd64, arm/v7, arm64 → tags `<versão>`, `YY.MM` e `stable` no Docker Hub (`neosmemo/memos`) e GHCR\n**Toil eliminado:** Compilar para 7 plataformas, calcular hashes, criar a página de release, construir e enviar imagens multi-arquitetura e retaguear `stable` à mão a cada versão. Print: Figura {{fig:f_wrel}}"
+     "**O que executa:** Gate `upgrade-smoke` (instalação nova e upgrade da estável anterior; roda antes de toda release, estável ou rc) → `prepare` (versão e tag anterior) → build do frontend → **7 binários** (linux amd64/arm64/armv7, darwin amd64/arm64, windows amd64/arm64) → `checksums.txt` → GitHub Release (notas geradas, `prerelease` para rc, `make_latest` só estável) → imagens Docker linux/amd64, arm/v7, arm64 → tags `<versão>`, `YY.MM` e `stable` no Docker Hub (`neosmemo/memos`) e GHCR\n**Toil eliminado:** Compilar para 7 plataformas, calcular hashes, criar a página de release, construir e enviar imagens multi-arquitetura e reapontar a tag `stable` à mão a cada versão. Print: Figura {{fig:f_wrel}}"
     ],
     [
      "6",
@@ -1157,7 +1161,7 @@
      "8",
      "[demo-deploy.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/demo-deploy.yml) — \"Demo Deploy\"",
      "Somente `workflow_dispatch` (manual)",
-     "**O que executa:** `curl -X POST` no deploy hook do Render (segredo `RENDER_DEPLOY_HOOK`)\n**Toil eliminado:** Entrar no painel do provedor para reimplantar a demo. Automação parcial: o disparo continua humano (3 execuções manuais entre 02 e 06/12/2026 na página de runs coletada)"
+     "**O que executa:** `curl -X POST` no deploy hook do Render (segredo `RENDER_DEPLOY_HOOK`)\n**Toil eliminado:** Entrar no painel do provedor para reimplantar a demo. Automação parcial: o disparo continua humano (3 execuções manuais entre 02 e 06/12/2026, datas em UTC, na página de runs coletada)"
     ]
    ],
    "trim": true
@@ -1177,7 +1181,7 @@
    "table": 5,
    "row": 1,
    "col": 4,
-   "text": "O que executa e toil eliminado (o que evita fazer manualmente)"
+   "text": "O que Executa e Toil Eliminado (O que Evita Fazer Manualmente)"
   },
   {
    "op": "set_col_widths",
@@ -1204,7 +1208,7 @@
      "9",
      "[scripts/Dockerfile](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/scripts/Dockerfile)",
      "Usado pelo release.yml e pelo build-canary-image.yml",
-     "**O que executa:** Build multi-stage (golang:1.27.4-alpine → alpine:3.21), binário estático, usuário não-root UID 10001, `VOLUME /var/opt/memos`, porta 5230, `entrypoint.sh`\n**Toil eliminado:** Instalar Go/dependências e configurar servidor à mão (fim do servidor *snowflake*)"
+     "**O que executa:** Build multi-stage (golang:1.27.4-alpine → alpine:3.21), binário estático, `VOLUME /var/opt/memos`, porta 5230; o `entrypoint.sh` inicia como root, ajusta as permissões do volume e roda o memos como usuário não-root (UID 10001) via `su-exec`\n**Toil eliminado:** Instalar Go/dependências e configurar servidor à mão (fim do servidor *snowflake*)"
     ],
     [
      "10",
@@ -1232,14 +1236,14 @@
    "table": 16,
    "row": 1,
    "col": 4,
-   "text": "O que executa e toil eliminado"
+   "text": "O que Executa e Toil Eliminado"
   },
   {
    "op": "set_cell",
    "table": 6,
    "row": 1,
    "col": 1,
-   "text": "**Frequência.** De 06/06/2026 a 06/12/2026 foram publicadas **14 releases**: 7 estáveis e 7 *pre-releases* (rc) ([Releases](https://github.com/usememos/memos/releases)). O intervalo médio entre releases consecutivas é de **10,8 dias** (13 intervalos); só entre estáveis, **20,8 dias** (intervalos de 55,0; 41,9; 0,9; 14,5; 6,3 e 5,9 dias). A cadência acelerou após a troca para versionamento por calendário `YY.MM.N` ([#6469](https://github.com/usememos/memos/pull/6469); notas da [26.10.0](https://github.com/usememos/memos/releases/tag/26.10.0)): só em novembro saíram [26.11.0](https://github.com/usememos/memos/releases/tag/26.11.0) (01/11), [26.11.1](https://github.com/usememos/memos/releases/tag/26.11.1) (15/11, 22:12 BRT), [26.11.2](https://github.com/usememos/memos/releases/tag/26.11.2) (22/11) e [26.11.3](https://github.com/usememos/memos/releases/tag/26.11.3) (28/11). Conclusão: **sim, entregas frequentes**. Prints: Figura {{fig:f_rel}} e Figura {{fig:f_tags}}.\n**Pre-releases e canary.** O projeto usa rc como *pre-release* antes das versões de mês: [26.10-rc.1](https://github.com/usememos/memos/releases/tag/26.10-rc.1) → [26.10.0-rc.2](https://github.com/usememos/memos/releases/tag/26.10.0-rc.2) → [26.10.0](https://github.com/usememos/memos/releases/tag/26.10.0) (a `26.10-rc.1` ainda não seguia o padrão `YY.MM.N-rc.K` documentado no README), e a mais recente é [26.12.0-rc.1](https://github.com/usememos/memos/releases/tag/26.12.0-rc.1) (02/12, marcada *Pre-release* em Figura {{fig:f_rel}}). O release.yml marca `prerelease` e só faz `make_latest`/tag `stable` em versões estáveis. Além disso existe **canary contínuo**: não é uma release do GitHub, e sim a imagem Docker `canary` reconstruída a cada push na `main` pelo [build-canary-image.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/build-canary-image.yml) (4 execuções com sucesso entre 02 e 06/12/2026 na página de runs coletada; o README documenta que \"`canary` follows development builds\").\n**Hotfixes.** Não há um padrão de hotfix isolado na janela. As versões de patch 26.11.1, 26.11.2 e 26.11.3 **misturam funcionalidades e correções**: a 26.11.1 traz Markup/desenhos ([#6533](https://github.com/usememos/memos/pull/6533)); a 26.11.2 contém a correção de MariaDB ([#6571](https://github.com/usememos/memos/pull/6571), [#6572](https://github.com/usememos/memos/pull/6572)), mas também comentários em listas, largura total da timeline e reordenação de Views, além de uma mudança incompatível de API (26 commits entre as tags 26.11.1 e 26.11.2 no clone); a 26.11.3 traz sugestão de tags por IA e mudanças em Spaces. Nenhuma das 26.11.x é, portanto, um hotfix. O caso [#6603](https://github.com/usememos/memos/issues/6603) mostra a consequência: a correção de uma falha que impedia instâncias MariaDB de iniciar ficou **mesclada na main sem tag por cerca de 6 dias** (#6572 mesclado em 16/11 12:03 BRT; 26.11.2 publicada em 22/11 06:22 BRT), e nesse intervalo entraram 22 outros commits na `main`. Ou seja, não existe um fluxo de hotfix (branch de manutenção ou patch só com a correção); a correção espera a próxima release de patch. Hotfix rápido só aparece antes da janela (v0.27.0 → v0.27.1 em ~9 h, abril/2026)."
+   "text": "**Frequência.** De 06/06/2026 a 06/12/2026 foram publicadas **14 releases**: 7 estáveis e 7 *pre-releases* (rc) ([Releases](https://github.com/usememos/memos/releases)). O intervalo médio entre releases consecutivas é de **10,8 dias** (13 intervalos); só entre estáveis, **20,8 dias** (intervalos de 55,0; 41,9; 0,9; 14,5; 6,3 e 5,9 dias). A cadência acelerou após a troca para versionamento por calendário `YY.MM.N` ([#6469](https://github.com/usememos/memos/pull/6469); notas da [26.10.0](https://github.com/usememos/memos/releases/tag/26.10.0)): só em novembro saíram [26.11.0](https://github.com/usememos/memos/releases/tag/26.11.0) (01/11), [26.11.1](https://github.com/usememos/memos/releases/tag/26.11.1) (15/11, 22:12 BRT), [26.11.2](https://github.com/usememos/memos/releases/tag/26.11.2) (22/11) e [26.11.3](https://github.com/usememos/memos/releases/tag/26.11.3) (28/11). Conclusão: **sim, entregas frequentes**. Prints: Figura {{fig:f_rel}} e Figura {{fig:f_tags}}.\n**Pre-releases e canary.** O projeto usa rc como *pre-release* antes das versões de mês: [26.10-rc.1](https://github.com/usememos/memos/releases/tag/26.10-rc.1) → [26.10.0-rc.2](https://github.com/usememos/memos/releases/tag/26.10.0-rc.2) → [26.10.0](https://github.com/usememos/memos/releases/tag/26.10.0) (a `26.10-rc.1` ainda não seguia o padrão `YY.MM.N-rc.K` documentado no README), e a mais recente é [26.12.0-rc.1](https://github.com/usememos/memos/releases/tag/26.12.0-rc.1) (02/12, marcada como *Pre-release*; ver Figura {{fig:f_rel}}). O release.yml marca `prerelease` e só faz `make_latest`/tag `stable` em versões estáveis. Além disso existe **canary contínuo**: não é uma release do GitHub, e sim a imagem Docker `canary` reconstruída a cada push na `main` pelo [build-canary-image.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/build-canary-image.yml) (4 execuções com sucesso entre 02 e 06/12/2026, datas em UTC, na página de runs coletada; o README documenta que \"`canary` follows development builds\").\n**Hotfixes.** Não há um padrão de hotfix isolado na janela. As versões de patch 26.11.1, 26.11.2 e 26.11.3 **misturam funcionalidades e correções**: a 26.11.1 traz Markup/desenhos ([#6533](https://github.com/usememos/memos/pull/6533)); a 26.11.2 contém a correção de MariaDB ([#6571](https://github.com/usememos/memos/pull/6571), [#6572](https://github.com/usememos/memos/pull/6572)), mas também comentários em listas, largura total da timeline e reordenação de Views, além de uma mudança incompatível de API (26 commits entre as tags 26.11.1 e 26.11.2 no clone); a 26.11.3 traz sugestão de tags por IA e mudanças em Spaces. Nenhuma das 26.11.x é, portanto, um hotfix. O caso [#6603](https://github.com/usememos/memos/issues/6603) mostra a consequência: a correção de uma falha que impedia instâncias MariaDB de iniciar ficou **mesclada na main sem tag por cerca de 6 dias** (#6572 mesclado em 16/11 12:03 BRT; 26.11.2 publicada em 22/11 06:22 BRT), e nesse intervalo entraram 22 outros commits na `main`. Ou seja, não existe um fluxo de hotfix (branch de manutenção ou patch só com a correção); a correção espera a próxima release de patch. Hotfix rápido só aparece antes da janela (v0.27.0 → v0.27.1 em ~9 h, abril/2026)."
   },
   {
    "op": "set_col_widths",
@@ -1287,7 +1291,7 @@
      "Notas da [26.11.2](https://github.com/usememos/memos/releases/tag/26.11.2) (Figura {{fig:f_pm_rel}})"
     ],
     [
-     "Aprovar a execução de workflows em PRs de colaboradores externos: na página de 100 execuções coletada (01 a 06/12/2026), **43 ficaram em action_required** (Backend Tests 16, Frontend Tests 15, Proto Linter 7, Upgrade Smoke 5)",
+     "Aprovar a execução de workflows em PRs de colaboradores externos: na página de 100 execuções coletada (01 a 06/12/2026, UTC), **43 ficaram em action_required** (Backend Tests 16, Frontend Tests 15, Proto Linter 7, Upgrade Smoke 5)",
      "[Actions](https://github.com/usememos/memos/actions), Figura {{fig:f_actions}}"
     ],
     [
@@ -1351,12 +1355,12 @@
    "start_row": 2,
    "rows": [
     [
-     "**Ops / Bug / Suporte (Toil)**",
+     "**Operação / Correção de Bugs / Suporte (Toil)**",
      "Relato de bug (issue); PR de correção (`fix`); pergunta de suporte; bump de dependência ou correção de segurança reativa; correção de teste/CI quebrado; correção de tradução; tradução manual de strings já existentes (`chore(i18n)`)",
      "Trabalho reativo e tático, que mantém o serviço como está: é repetitivo, não deixa valor duradouro e cresce com o tamanho do produto. Tradução manual por idioma escala linearmente e poderia ser automatizada"
     ],
     [
-     "**Engenharia / Automação / Novas funcionalidades**",
+     "**Engenharia / Automação / Novas Funcionalidades**",
      "Pedido de funcionalidade (issue); PR `feat`; refatoração estrutural; `perf`; melhoria de CI, testes ou automação (nova capacidade, não conserto); nova integração; documentação nova",
      "Trabalho proativo, que muda o sistema de forma duradoura ou reduz toil futuro"
     ],
@@ -1395,7 +1399,7 @@
      "1",
      "[#6443](https://github.com/usememos/memos/pull/6443) — Adicionar campo de filtro `has_attachment` aos memos",
      "PR",
-     "Engenharia",
+     "Engenharia/Automação",
      "Nova funcionalidade (`feat`)",
      "Fechado sem merge"
     ],
@@ -1419,7 +1423,7 @@
      "4",
      "[#6470](https://github.com/usememos/memos/issues/6470) — Controles centralizados de Spaces para administradores",
      "Issue",
-     "Engenharia",
+     "Engenharia/Automação",
      "Pedido de funcionalidade (Issue Type Feature)",
      "Fechada (*not planned*, após `Stale`)"
     ],
@@ -1435,7 +1439,7 @@
      "6",
      "[#6486](https://github.com/usememos/memos/pull/6486) — Atributos de manifesto do bridge AppPort",
      "PR",
-     "Engenharia",
+     "Engenharia/Automação",
      "Nova integração externa (continuação do #6473)",
      "Fechado sem merge"
     ],
@@ -1459,7 +1463,7 @@
      "9",
      "[#6514](https://github.com/usememos/memos/pull/6514) — Exportação de memos como download em streaming, só admin",
      "PR",
-     "Engenharia",
+     "Engenharia/Automação",
      "Mudança estrutural de API e nova rota (`feat`)",
      "Mesclado"
     ],
@@ -1475,7 +1479,7 @@
      "11",
      "[#6533](https://github.com/usememos/memos/pull/6533) — Adicionar desenhos com `@usememos/canvas`",
      "PR",
-     "Engenharia",
+     "Engenharia/Automação",
      "Nova funcionalidade (entrou na 26.11.1)",
      "Mesclado"
     ],
@@ -1531,7 +1535,7 @@
      "18",
      "[#6594](https://github.com/usememos/memos/issues/6594) — Abrir o menu de contexto com clique direito",
      "Issue",
-     "Engenharia",
+     "Engenharia/Automação",
      "Pedido de funcionalidade (Issue Type Feature)",
      "Fechada (*completed*)"
     ],
@@ -1555,7 +1559,7 @@
      "21",
      "[#6640](https://github.com/usememos/memos/issues/6640) — Anexos Excalidraw editáveis com prévia PNG",
      "Issue",
-     "Engenharia",
+     "Engenharia/Automação",
      "Pedido de funcionalidade (sem Issue Type; decidido pelo texto)",
      "Aberta"
     ],
@@ -1579,7 +1583,7 @@
      "24",
      "[#6668](https://github.com/usememos/memos/pull/6668) — Docs: GIF de demonstração no README",
      "PR",
-     "Engenharia",
+     "Engenharia/Automação",
      "Documentação nova (não é correção)",
      "Fechado sem merge"
     ],
@@ -1595,7 +1599,7 @@
      "26",
      "[#6685](https://github.com/usememos/memos/pull/6685) — Spaces: admins podem editar memos compartilhados",
      "PR",
-     "Engenharia",
+     "Engenharia/Automação",
      "Nova funcionalidade (`feat`)",
      "Aberto"
     ],
@@ -1611,7 +1615,7 @@
      "28",
      "[#6702](https://github.com/usememos/memos/issues/6702) — Reordenar Spaces no seletor",
      "Issue",
-     "Engenharia",
+     "Engenharia/Automação",
      "Pedido de funcionalidade (sem Issue Type; decidido pelo texto)",
      "Aberta"
     ],
@@ -1640,27 +1644,27 @@
    "start_row": 2,
    "rows": [
     [
-     "Total de itens amostrados",
+     null,
      "30 itens (23 PRs, 7 issues)",
      "Período observado: últimos 60 dias (07/10 a 06/12/2026); amostra sistemática sobre 248 itens"
     ],
     [
-     "Itens de Ops / Bugs / Suporte (Toil)",
+     null,
      "20 itens = 20 ÷ 30 = **66,67%**",
      "Regra SRE: no máximo 50% → **ultrapassado**"
     ],
     [
-     "Itens de Engenharia / Automação",
+     null,
      "10 itens = 10 ÷ 30 = **33,33%**",
      "Regra SRE: no mínimo 50% → **abaixo**"
     ],
     [
-     "Cenário de enquadramento",
-     "**Cenário 2 — Sobrecarga de Ops**",
-     "Regra: < 20% Ops = Cenário 1; ≈ 50/50 = Cenário 3; > 50% Ops = Cenário 2. Com 66,67%, o projeto está fora da faixa de equilíbrio e longe do Cenário 1"
+     null,
+     "**Cenário 2: Sobrecarga de Ops**",
+     "Regra: < 20% Ops = Cenário 1: Sistema Maduro; ≈ 50/50 = Cenário 3: Equilíbrio Ideal 50/50; > 50% Ops = Cenário 2: Sobrecarga de Ops. Com 66,67%, o projeto está fora da faixa de equilíbrio e longe do Cenário 1"
     ],
     [
-     "Acionar válvula de segurança?",
+     null,
      "**Sim**",
      "Com Ops acima de 50%, o Google SRE manda devolver o excesso de trabalho operacional aos desenvolvedores do produto até a carga voltar ao limite. Detalhe abaixo"
     ]
@@ -1805,28 +1809,45 @@
    "trim": true
   },
   {
+   "op": "shade_tags",
+   "table": 9,
+   "empty": "FFFFFF",
+   "rules": [
+    {
+     "tag": "[OPS]",
+     "fill": "FFD8C2",
+     "color": "B23A06"
+    },
+    {
+     "tag": "[ENG]",
+     "fill": "CDECCF",
+     "color": "1F6F30"
+    }
+   ]
+  },
+  {
    "op": "fill_rows",
    "table": 10,
    "start_row": 2,
    "rows": [
     [
-     "SLI 1 (Disponibilidade)",
+     null,
      "% de requisições válidas à API (`/api/*`, `/memos.api.*/*`) e a `/file/attachments/*` respondidas **sem erro 5xx nem timeout**, medidas no proxy reverso, em janela de 30 dias. Exclui 4xx (erros do cliente), `/healthz` e o stream `/api/sse`."
     ],
     [
-     "SLI 2 (Latência / Desempenho)",
+     null,
      "% de requisições válidas a ListMemos, GetMemo e CreateMemo (REST e Connect) respondidas com sucesso em **< 300 ms**, medidas no proxy reverso, em janela de 30 dias."
     ],
     [
-     "SLO Interno (Meta da Equipe)",
+     null,
      "Disponibilidade **≥ 99,9%** em 30 dias; latência: **≥ 95%** das requisições de memo em < 300 ms (equivale a p95 < 300 ms). SLO ≥ SLA."
     ],
     [
-     "SLA Contratual (Clientes)",
+     null,
      "Disponibilidade **≥ 99,5%** mensal. Se violado, crédito na fatura: 10% (99,0% a < 99,5%), 25% (95,0% a < 99,0%), 50% (< 95,0%)."
     ],
     [
-     "Por que 100% é a meta errada?",
+     null,
      "O usuário acessa por Wi-Fi doméstico, 4G, ISP, DNS e provedor de nuvem, que falham com mais frequência do que 0,01% do tempo; ele não perceberia a diferença entre 99,99% e 100%. Cada \"9\" a mais custa muito mais (redundância, plantão, lentidão de mudanças), e 100% zera o error budget, travando qualquer release."
     ]
    ],
@@ -1859,14 +1880,14 @@
    "table": 20,
    "row": 1,
    "col": 2,
-   "text": "Indicador / meta definida"
+   "text": "Indicador / Meta Definida"
   },
   {
    "op": "set_cell",
    "table": 20,
    "row": 1,
    "col": 3,
-   "text": "Justificativa para o domínio do projeto"
+   "text": "Justificativa para o Domínio do Projeto"
   },
   {
    "op": "fill_rows",
@@ -1891,7 +1912,7 @@
     [
      "SLA Contratual",
      "**Disponibilidade ≥ 99,5%** mensal (até 216 min de indisponibilidade). Crédito: 10% da mensalidade entre 99,0% e < 99,5%; 25% entre 95,0% e < 99,0%; 50% abaixo de 95,0%. Latência não entra no SLA.",
-     "Margem de 0,4 ponto entre SLO e SLA (43,2 min × 5 = 216 min): a equipe é alertada e congela releases muito antes de dever crédito ao cliente. SLO 99,9% ≥ SLA 99,5%."
+     "Margem de 0,4 ponto percentual entre SLO e SLA (43,2 min × 5 = 216 min): a equipe é alertada e congela releases muito antes de dever crédito ao cliente. SLO 99,9% ≥ SLA 99,5%."
     ]
    ],
    "trim": true
@@ -1902,32 +1923,32 @@
    "start_row": 2,
    "rows": [
     [
-     "Error Budget (%)",
+     "Error Budget Mensal (%)",
      "**Fórmula:** 100% − SLO\n**Desenvolvimento:** 100% − 99,9% = **0,1%**"
     ],
     [
-     "Downtime mensal permitido (min)",
+     "Error Budget Mensal (minutos)",
      "**Fórmula:** 43.200 min × (Error Budget %)\n**Desenvolvimento:** 43.200 × 0,001 = **43,2 min** em 30 dias (≈ 43 min 12 s)"
     ],
     [
-     "Simulação semana 1 (40% gasto)",
+     "Simulação 1ª Semana (40% consumido)",
      "**Fórmula:** 0,40 × Downtime mensal permitido\n**Desenvolvimento:** 0,40 × 43,2 = **17,28 min consumidos em 7 dias** (≈ 17 min 17 s)"
     ],
     [
-     "Taxa de queima (Burn Rate)",
+     "Taxa de Queima (Burn Rate)",
      "**Fórmula:** 40% ÷ (7/30 × 100%) = 40% ÷ 23,33%\n**Desenvolvimento:** 7 ÷ 30 = 0,2333 → esperado 23,33%. 40 ÷ 23,33 = **1,714 ≈ 1,71x** (acima do ritmo sustentável de 1,0x)"
     ],
     [
-     "Projeção de esgotamento",
+     "Projeção de Esgotamento",
      "**Fórmula:** 30 dias ÷ Burn Rate\n**Desenvolvimento:** 30 ÷ 1,714 = **17,5 dias** (conferência: 7 dias ÷ 0,40 = 17,5 dias). Mantido o ritmo, o budget acaba no dia 17,5, faltando 12,5 dias para fechar a janela"
     ],
     [
-     "Saldo após a semana 1",
+     "Saldo após a 1ª Semana",
      "**Fórmula:** Budget − consumido\n**Desenvolvimento:** 43,2 − 17,28 = **25,92 min (60%)** para os 23 dias restantes = 25,92 ÷ 23 = **1,127 min/dia**, contra 17,28 ÷ 7 = **2,469 min/dia** gastos na semana 1 e 43,2 ÷ 30 = 1,44 min/dia do ritmo nominal"
     ],
     [
      "Política de Release Freeze",
-     "**Ao esgotar 100% do budget:** Congelamento: nenhuma tag nova com funcionalidade; rc pendentes (ex.: [26.12.0-rc.1](https://github.com/usememos/memos/releases/tag/26.12.0-rc.1)) **não** são promovidas a estável nem a `stable`; na `main` só entram PRs de correção, testes e confiabilidade (`fix`, `test`, `ci`); release só de patch com correção, após upgrade-smoke verde; rollback para o digest da imagem estável anterior se a versão atual for a causa. 100% do esforço vai para confiabilidade e automação, até a janela móvel de 30 dias voltar abaixo de 100% **e** as ações de prevenção do postmortem estarem concluídas.\n**Política por faixa de consumo (0–50%, 51–99%, 100%):** ver tabela a seguir."
+     "**Ao esgotar 100% do budget:** Congelamento: nenhuma tag nova com funcionalidade; rc pendentes (ex.: [26.12.0-rc.1](https://github.com/usememos/memos/releases/tag/26.12.0-rc.1)) **não** são promovidas a estável nem a `stable`; na `main` só entram PRs de correção, testes e confiabilidade (`fix`, `test`, `ci`); release só de patch com correção, após upgrade-smoke verde; rollback para o digest da imagem estável anterior se a versão atual for a causa. 100% do esforço vai para confiabilidade e automação, até a janela móvel de 30 dias voltar abaixo de 100% **e** as ações de prevenção do postmortem estarem concluídas.\n**Política por faixa de consumo (0–50%, 51–99%, 100%):** tabela a seguir."
     ]
    ],
    "trim": true
@@ -1958,7 +1979,7 @@
    "table": 21,
    "row": 1,
    "col": 2,
-   "text": "Ação obrigatória no pipeline de lançamentos"
+   "text": "Ação Obrigatória no Pipeline de Lançamentos"
   },
   {
    "op": "fill_rows",
@@ -1974,8 +1995,8 @@
      "Revisão reforçada: só cortar tag depois que [backend-tests.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/backend-tests.yml) e [upgrade-smoke.yml](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/upgrade-smoke.yml) (disparado por `workflow_dispatch` no commit a ser lançado, nos 4 bancos) estiverem verdes; no máximo uma release por semana; upgrade aplicado primeiro numa réplica com cópia do banco de produção; investigação do burn rate com prioridade sobre features; postmortem de todo incidente que consumiu budget."
     ],
     [
-     "**100% esgotado (Release Freeze)**",
-     "Congelamento: nenhuma tag nova com funcionalidade; rc pendentes (ex.: [26.12.0-rc.1](https://github.com/usememos/memos/releases/tag/26.12.0-rc.1)) **não** são promovidas a estável nem a `stable`; na `main` só entram PRs de correção, testes e confiabilidade (`fix`, `test`, `ci`); release só de patch com correção, após upgrade-smoke verde; rollback para o digest da imagem estável anterior se a versão atual for a causa. 100% do esforço vai para confiabilidade e automação, até a janela móvel de 30 dias voltar abaixo de 100% **e** as ações de prevenção do postmortem estarem concluídas."
+     "**100% Esgotado (Release Freeze)**",
+     "**Release Freeze:** congelamento total de novas funcionalidades; 100% do esforço vai para correções de confiabilidade e automação. As regras completas (tags, rc, PRs aceitos, rollback e critério de saída) estão na linha \"Política de Release Freeze\" da tabela anterior."
     ]
    ],
    "trim": true
@@ -1988,37 +2009,37 @@
     [
      "1",
      "Após um upgrade, o memos sai na inicialização com `failed to migrate database` e o contêiner reinicia em loop; `/healthz` não responde e o proxy só devolve 502 (caso real do [#6603](https://github.com/usememos/memos/issues/6603): `Error 1054 … Unknown column 'IS_VISIBLE'`).",
-     "Pager",
+     "Alerta Urgente (Pager)",
      "Indisponibilidade total: 100% das requisições falham e o budget de 43,2 min acaba em menos de uma hora. Exige ação humana imediata (rollback para a imagem anterior, que não tenta a migração, como a issue sugeriu com `26.11.0`). Não se resolve sozinho."
     ],
     [
      "2",
      "Taxa de 5xx em `/api/*` acima de 2% por 5 min, ou burn rate rápido do SLI 1 (≥ 14,4x em 1 h, que gastaria 2% do budget mensal em uma hora), incluindo `/healthz` respondendo 503 \"Database unavailable.\"",
-     "Pager",
+     "Alerta Urgente (Pager)",
      "Usuários já recebem erro ao listar ou salvar notas, e nesse ritmo o budget acaba em cerca de 2 dias. Exige diagnóstico imediato (banco, disco, release recente)."
     ],
     [
      "3",
      "Volume de anexos (`/var/opt/memos` ou bucket de armazenamento) atinge 80% da capacidade, crescendo devagar.",
-     "Ticket",
+     "Alerta Informativo (Ticket/E-mail)",
      "Ainda não afeta o usuário; há dias de folga. Ação planejada em horário comercial (ampliar volume, revisar limites de uso por usuário, recurso do [#6456](https://github.com/usememos/memos/pull/6456)). Acordar alguém seria fadiga de alerta."
     ],
     [
      "4",
      "O workflow [Build Canary Image](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/.github/workflows/build-canary-image.yml) falha na `main`.",
-     "Ticket",
+     "Alerta Informativo (Ticket/E-mail)",
      "Produção roda a imagem `stable`; o canary quebrado não afeta usuários, mas bloqueia a validação da próxima release e precisa ser corrigido antes do próximo corte de tag. Ação em horário comercial. Caso análogo: certificado TLS do proxy vencendo em 15 dias (manutenção preventiva programada, também Ticket)."
     ],
     [
      "5",
      "Pico de respostas 401/429 em `POST /api/auth/signin` (senha errada, token expirado, limite de tentativas do rate limiter de [server/api/ratelimit.go](https://github.com/usememos/memos/blob/16bcfc31bb8e25a67ebcebcfbe1c6b21deb3b8b6/server/api/ratelimit.go)) sem aumento de 5xx.",
-     "Log",
+     "Registro de Log",
      "Comportamento esperado de defesa: o próprio serviço já bloqueia, e 4xx estão fora do SLI. Fica registrado para auditoria de segurança; vira ticket só se uma análise posterior mostrar ataque persistente."
     ],
     [
      "6",
      "Backup diário do banco e do volume de anexos concluído com sucesso.",
-     "Log",
+     "Registro de Log",
      "Rotina sem ação humana e sem impacto ao usuário; fica como histórico para auditoria e investigação. Só a **falha** do backup viraria Ticket. Outros exemplos de Log: login bem-sucedido e `/healthz` 200 \"Service ready.\"."
     ]
    ],
@@ -2029,9 +2050,9 @@
    "table": 12,
    "widths": [
     20,
-    185,
-    60,
-    206
+    172,
+    80,
+    199
    ]
   },
   {
@@ -2039,21 +2060,27 @@
    "table": 12,
    "row": 1,
    "col": 3,
-   "text": "Destino (Pager / Ticket / Log)"
+   "text": "Classificação (Pager / Ticket / Log)"
   },
   {
    "op": "set_cell",
    "table": 12,
    "row": 1,
    "col": 4,
-   "text": "Ação esperada e justificativa SRE (regra de ouro do pager)"
+   "text": "Justificativa Técnica (Regra de Ouro do Pager) e Ação Esperada"
   },
   {
    "op": "set_cell",
    "table": 13,
    "row": 1,
    "col": 1,
-   "text": "**Plantão sustentável.** O Google SRE limita a carga a **no máximo 2 incidentes graves por turno de 12 horas** (Beyer et al., 2016, cap. 11): 12 h ÷ 2 incidentes = **6 h por incidente**. Cada incidente consome em média **cerca de 6 horas** entre mitigação, investigação da causa, postmortem e ações de prevenção. Com mais de dois, não sobra tempo para fazer nenhum deles direito: o plantonista passa a só \"apagar incêndios\", pula o postmortem e a mesma falha volta. Por isso a matriz manda para o pager apenas os eventos 1 e 2. Paginar disco a 80%, canary quebrado ou picos de 401 geraria **fadiga de alertas**: o plantonista aprende a ignorar o pager e um alerta real (como uma migração que derruba a instância) pode passar despercebido. Somam-se interrupções de sono e estresse contínuo, que levam a **burnout**, erros humanos durante a resposta e saída de pessoas da equipe. Quando o limite é excedido de forma recorrente (por exemplo, mais de 2 páginas por turno em várias semanas), a resposta é estrutural: (1) revisar os alertas e rebaixar para ticket ou log os que não exigiram ação imediata; (2) acionar a **válvula de segurança** da Etapa 3, devolvendo parte da carga operacional aos desenvolvedores do produto; (3) congelar releases pela política de error budget até a causa ser eliminada; (4) automatizar a mitigação recorrente (ex.: rollback automático quando o `/healthz` não fica pronto após o upgrade). Também vale a regra de que no máximo 50% do tempo da equipe SRE vai para operação; o resto é engenharia."
+   "text": "**Plantão sustentável.** O Google SRE limita a carga a **no máximo 2 incidentes graves por turno de 12 horas** (Beyer et al., 2016, cap. 11): 12 h ÷ 2 incidentes = **6 h por incidente**, o tempo médio que cada um consome entre mitigação, investigação da causa, postmortem e ações de prevenção. Com mais de dois, não sobra tempo para fazer nenhum deles direito: o plantonista passa a só \"apagar incêndios\", pula o postmortem e a mesma falha volta. Por isso a matriz manda para o pager apenas os eventos 1 e 2. Paginar disco a 80%, canary quebrado ou picos de 401 geraria **fadiga de alertas**: o plantonista aprende a ignorar o pager e um alerta real (como uma migração que derruba a instância) pode passar despercebido. Somam-se interrupções de sono e estresse contínuo, que levam a **burnout**, erros humanos durante a resposta e saída de pessoas da equipe. Quando o limite é excedido de forma recorrente (ex.: mais de 2 páginas por turno em várias semanas), a resposta é estrutural: (1) revisar os alertas e rebaixar para ticket ou log os que não exigiram ação imediata; (2) acionar a **Válvula de Segurança** da Etapa 3, devolvendo parte da carga operacional aos desenvolvedores do produto; (3) congelar releases pela política de error budget até a causa ser eliminada; (4) automatizar a mitigação recorrente (ex.: rollback automático quando o `/healthz` não fica pronto após o upgrade). Também vale a regra de que no máximo 50% do tempo da equipe SRE vai para operação; o resto é engenharia."
+  },
+  {
+   "op": "tight_after_table",
+   "tables": [
+    12
+   ]
   },
   {
    "op": "fill_rows",
@@ -2149,14 +2176,14 @@
    "table": 22,
    "row": 1,
    "col": 1,
-   "text": "Data / hora (BRT)"
+   "text": "Data / Hora (BRT)"
   },
   {
    "op": "set_cell",
    "table": 22,
    "row": 1,
    "col": 2,
-   "text": "Evento registrado (com base na issue, nos PRs e nas releases)"
+   "text": "Evento Registrado (com base na Issue / PR / Release)"
   },
   {
    "op": "fill_rows",
@@ -2239,7 +2266,7 @@
    "table": 23,
    "row": 1,
    "col": 2,
-   "text": "Ação de engenharia / automação proposta"
+   "text": "Ação de Engenharia / Automação Proposta"
   },
   {
    "op": "set_cell",
@@ -2253,7 +2280,7 @@
    "table": 23,
    "row": 1,
    "col": 4,
-   "text": "Responsável (papel)"
+   "text": "Responsável (Papel)"
   },
   {
    "op": "set_cell",
@@ -2318,21 +2345,21 @@
    "table": 24,
    "row": 1,
    "col": 1,
-   "text": "O que funcionou bem"
+   "text": "O que Funcionou Bem"
   },
   {
    "op": "set_cell",
    "table": 24,
    "row": 1,
    "col": 2,
-   "text": "O que precisa melhorar"
+   "text": "O que Precisa Melhorar"
   },
   {
    "op": "set_cell",
    "table": 24,
    "row": 1,
    "col": 3,
-   "text": "Onde tivemos sorte"
+   "text": "Onde Tivemos Sorte"
   },
   {
    "op": "fill_rows",
@@ -2443,6 +2470,16 @@
     5,
     7
    ]
+  },
+  {
+   "op": "tight_after_table",
+   "tables": [
+    13
+   ],
+   "delete_before_break": true
+  },
+  {
+   "op": "drop_empty_before_breaks"
   }
  ]
 }

@@ -32,6 +32,11 @@ Texto preenchido sai em cor `222222`, sem itálico (os cinzas `666666` do modelo
 | `add_column` | `table, after_col, header, widths` (opcional) | insere coluna depois de `after_col` (0 = antes da primeira), com cabeçalho; as células novas ficam vazias; `widths` = larguras em pt de TODAS as colunas (somar ~471) |
 | `set_col_widths` | `table, widths` | ajusta larguras das colunas (pt) |
 | `clone_table` | `from, as, target, rows` (opcional) | copia a formatação e conteúdo da tabela `from` para o `target`, registrada como tabela `as` (use 16, 17, ...); depois use `set_cell`/`fill_rows` com `table: <as>`; `rows` = nº de linhas (cabeçalho incluso) |
+| `shade_tags` | `table, empty, rules:[{tag, fill, color}]` | sombreia as células (linha 2 em diante) cujo texto começa com `tag` (fundo `fill`; a etiqueta fica em negrito na cor `color`); células vazias recebem `empty` (ex.: cartões [OPS]/[ENG] do Kanban) |
+| `tight_after_table` | `tables:[n]`, `delete_before_break?` | reduz a 4 pt o parágrafo vazio logo após a tabela; com `delete_before_break:true`, apaga-o se o próximo parágrafo tiver quebra de página antes (evita página em branco) |
+| `drop_empty_before_breaks` | — | trata todo parágrafo vazio fora de tabela que precede um título com quebra de página (apaga, ou reduz a 1 pt se vier logo após tabela) |
+
+Automático: parágrafo de texto logo após uma tabela recebe 8 pt de espaço antes; `repeat_header` também mantém a 1ª linha junto da seguinte (evita cabeçalho órfão).
 
 ### Parágrafos
 | op | campos | efeito |
