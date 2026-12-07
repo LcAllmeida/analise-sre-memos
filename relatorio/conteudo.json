@@ -2228,7 +2228,7 @@
     ],
     [
      "22/11 06:02 / 06:22",
-     "Tag `26.11.2` criada e release [26.11.2](https://github.com/usememos/memos/releases/tag/26.11.2) publicada, com a nota \"The 26.11.1 attachment index migration failed on MariaDB … MariaDB 11.4 is part of the store and upgrade test suites\""
+     "Tag `26.11.2` criada e release [26.11.2](https://github.com/usememos/memos/releases/tag/26.11.2) publicada, com a nota \"The 26.11.1 attachment index migration failed on MariaDB … MariaDB 11.4 is part of the store and upgrade test suites\" (em tradução livre: \"a migração do índice de anexos da 26.11.1 falhava no MariaDB … o MariaDB 11.4 faz parte das suítes de teste do store e de upgrade\")"
     ],
     [
      "22/11 22:14",

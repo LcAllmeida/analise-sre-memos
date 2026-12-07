@@ -40,7 +40,7 @@ A release [26.11.1](https://github.com/usememos/memos/releases/tag/26.11.1) (15/
 | 16/11 a 22/11 | A correção fica na `main` sem tag: 26.11.1 continua sendo a `stable`; entram mais 22 commits até a próxima tag (intervalo de 5 d 18 h 19 min entre o merge do #6572 e a 26.11.2) |
 | 22/11 02:40 | Log de falha do relator: `start migration currentSchemaVersion=26.10.1 targetSchemaVersion=26.11.1` → `memos failed … Error 1054` |
 | 22/11 03:05 | Aberta a issue [#6603](https://github.com/usememos/memos/issues/6603), já com causa raiz, verificação das imagens publicadas (26.11.1 contém `IS_VISIBLE`; `canary` não) e o contorno (fixar `26.11.0`) |
-| 22/11 06:02 / 06:22 | Tag `26.11.2` criada e release [26.11.2](https://github.com/usememos/memos/releases/tag/26.11.2) publicada, com a nota "The 26.11.1 attachment index migration failed on MariaDB … MariaDB 11.4 is part of the store and upgrade test suites" |
+| 22/11 06:02 / 06:22 | Tag `26.11.2` criada e release [26.11.2](https://github.com/usememos/memos/releases/tag/26.11.2) publicada, com a nota "The 26.11.1 attachment index migration failed on MariaDB … MariaDB 11.4 is part of the store and upgrade test suites" (em tradução livre: "a migração do índice de anexos da 26.11.1 falhava no MariaDB … o MariaDB 11.4 faz parte das suítes de teste do store e de upgrade") |
 | 22/11 22:14 | Mantenedor confirma: reproduziu no MariaDB 11.4.13, validou o upgrade para 26.11.2 sem reparo manual e fecha a issue (*completed*) |
 
 ## 4. Causa raiz (análise sistêmica sem culpados)
